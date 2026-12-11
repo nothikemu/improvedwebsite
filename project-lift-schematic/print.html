@@ -1,0 +1,2687 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Project L.I.F.T. schematic set (print)</title>
+<style>
+@page{size:11in 8.5in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:Inter,'Liberation Sans',Arial,sans-serif;color:#10223a;-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+.page{width:11in;height:8.5in;padding:.35in .4in .32in;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:.14in;break-after:page;overflow:hidden}
+.page:last-child{break-after:auto}
+.ph{display:flex;align-items:baseline;gap:.16in;border-bottom:2px solid #10223a;padding-bottom:.07in}
+.ph .sn{font:700 17pt/1 'Inter Display',Inter,sans-serif;border:1.5pt solid #10223a;border-radius:3px;padding:.03in .07in}
+.ph h2{font:600 15pt/1.15 'Inter Display',Inter,sans-serif;margin:0;letter-spacing:-.01em}
+.pb{display:grid;grid-template-columns:minmax(0,1fr) 2.3in;gap:.25in;min-height:0}
+.dw{min-height:0;border:1px solid #c9d0d9;border-radius:4px;padding:.06in;display:flex}
+.dw svg{width:100%;height:100%;display:block}
+.nt{font-size:8.8pt;line-height:1.42;min-height:0}
+.nt p{margin:0 0 .1in}
+.nt .sname{font-weight:600;font-size:9.5pt;margin-bottom:.08in}
+code{font:8pt 'JetBrains Mono',monospace}
+.tb{display:grid;grid-template-columns:2.3fr 2.6fr 1fr 1.25fr;border:1.5pt solid #10223a;font-size:7.2pt;line-height:1.3}
+.tb>div{padding:.04in .08in;border-left:1px solid #10223a}
+.tb>div:nth-child(4n+1){border-left:0}
+.tb .r2{border-top:1px solid #10223a}
+.tb b{font-size:9pt}
+.tb .big{font:700 12pt/1.1 'Inter Display',Inter,sans-serif}
+.tb .s2{grid-column:span 2}
+.cover h1{font:700 30pt/1.05 'Inter Display',Inter,sans-serif;margin:0 0 .08in;letter-spacing:-.02em}
+.cover .lede{font-size:11pt;margin:0 0 .05in;max-width:8.5in}
+.cover .prog{font-size:9pt;color:#4b5b70;margin:0}
+.cbody{display:grid;grid-template-rows:auto auto minmax(0,1fr);gap:.16in;min-height:0}
+.band{background:#4fb3e8;color:#071f34;border-radius:6px;padding:.16in .2in}
+.cfig{display:grid;grid-template-columns:repeat(6,1fr);gap:.16in}
+.cfig b{display:block;font:700 15pt/1.1 'Inter Display',Inter,sans-serif;white-space:nowrap}
+.cfig span{font-size:7.6pt;line-height:1.3;display:block}
+.croute{border:1px solid #c9d0d9;border-radius:4px;padding:.04in;height:2.95in}
+.croute svg{width:100%;height:100%;display:block}
+.cidx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:.3in;align-content:start;font-size:8.4pt;line-height:1.3;margin:0;padding:0;list-style:none}
+.cidx li{padding:.035in 0;border-bottom:1px solid #d5dde7;display:grid;grid-template-columns:.4in 1fr}
+.cidx b{font-weight:700}
+.cidx small{display:block;color:#4b5b70;font-size:7.6pt}
+table{border-collapse:collapse;width:100%;font-size:7.9pt;line-height:1.28}
+th{text-align:left;border-bottom:1.5pt solid #10223a;padding:.03in .06in .03in 0;font-size:7.6pt}
+td{border-bottom:1px solid #d5dde7;padding:.028in .06in .028in 0;vertical-align:top}
+.cov{font-weight:700;white-space:nowrap}.cov.ok{color:#2e7d32}.cov.part{color:#8a5d00}.cov.gap{color:#c62828}
+.rq{display:grid;grid-template-rows:auto minmax(0,1fr);gap:.1in;min-height:0}
+.tally svg{width:100%;height:auto;display:block}
+.two{display:grid;grid-template-columns:1.35fr 1fr;gap:.3in;min-height:0;font-size:8.6pt}
+.two h3{font-size:10pt;margin:0 0 .06in}
+.src{padding-left:1em;margin:0;font-size:8pt;line-height:1.35}
+.src li{margin-bottom:.05in;overflow-wrap:anywhere}
+.src a{color:#0b5cad;text-decoration:none}
+.small{font-size:7.8pt;color:#4b5b70;margin:.06in 0 0}
+.tag{display:inline-block;border:1px solid #e8710a;color:#a04000;background:#fff4e5;border-radius:99px;padding:0 .06in;font-size:7.4pt;font-weight:400}
+
+.dwg .t{font-family:Inter,'Inter Display','Liberation Sans',Arial,sans-serif;font-size:13px;fill:#14181f;font-feature-settings:'tnum'}
+.dwg .ts{font-size:12px;fill:#4a5361}
+.dwg .tb{font-weight:600}
+.dwg .th{font-size:15px;font-weight:700}
+.dwg .tx{font-size:19px;font-weight:700}
+.dwg .tw{fill:#fff}
+.dwg .halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.dwg .tc-pwr{fill:#c62828}
+.dwg .tc-6v{fill:#d35400}
+.dwg .tc-5v{fill:#7b1fa2}
+.dwg .tc-3v{fill:#8d6e00}
+.dwg .tc-sig{fill:#1a4fc4}
+.dwg .tc-i2c{fill:#137a40}
+.dwg .tc-usb{fill:#00727d}
+.dwg .tc-mot{fill:#6d4c41}
+.dwg .tc-dim{fill:#4a5361}
+.dwg .box{fill:#fff;stroke:#14181f;stroke-width:1.4}
+.dwg .boxa{fill:#fff;stroke:#14181f;stroke-width:1.4;stroke-dasharray:6 4}
+.dwg .boxt{fill:#eef3f8;stroke:#14181f;stroke-width:1.2}
+.dwg .boxk{fill:#14181f;stroke:#14181f}
+.dwg .zone{fill:#f4f6f9;stroke:#c9d0d9;stroke-width:1}
+.dwg .w{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.dwg .w-pwr{stroke:#c62828;stroke-width:2.6}
+.dwg .w-6v{stroke:#e8710a;stroke-width:2.6}
+.dwg .w-5v{stroke:#8e24aa;stroke-width:2.2}
+.dwg .w-3v{stroke:#b08900;stroke-width:1.8}
+.dwg .w-gnd{stroke:#14181f;stroke-width:1.8}
+.dwg .w-sig{stroke:#1e5bd8;stroke-width:1.5}
+.dwg .w-i2c{stroke:#178a4c;stroke-width:2}
+.dwg .w-usb{stroke:#00838f;stroke-width:2.4}
+.dwg .w-mot{stroke:#6d4c41;stroke-width:2}
+.dwg .w-rf{stroke:#00838f;stroke-width:1.6;stroke-dasharray:2 5}
+.dwg .w-ink{stroke:#14181f;stroke-width:1.4}
+.dwg .w-thin{stroke:#14181f;stroke-width:1}
+.dwg .w-dim{stroke:#4a5361;stroke-width:1}
+.dwg .w-ph{stroke:#5f6b7a;stroke-width:1.4;stroke-dasharray:14 4 3 4}
+.dwg .w-route{stroke:#1e5bd8;stroke-width:2.4;stroke-dasharray:9 6}
+.dwg .f-pwr{fill:#c62828}
+.dwg .f-6v{fill:#e8710a}
+.dwg .f-5v{fill:#8e24aa}
+.dwg .f-3v{fill:#b08900}
+.dwg .f-gnd{fill:#14181f}
+.dwg .f-sig{fill:#1e5bd8}
+.dwg .f-i2c{fill:#178a4c}
+.dwg .f-usb{fill:#00838f}
+.dwg .f-mot{fill:#6d4c41}
+.dwg .f-ink{fill:#14181f}
+.dwg .f-dim{fill:#4a5361}
+.dwg .f-white{fill:#fff}
+.dwg .f-paper{fill:#f4f6f9}
+.dwg .f-ground{fill:#e9e4dc}
+.dwg .f-rock{fill:#cfc6b8;stroke:#8a7f70;stroke-width:1}
+.dwg .f-metal{fill:#d9dee5;stroke:#14181f;stroke-width:1.2}
+.dwg .f-body{fill:#e7ecf2;stroke:#14181f;stroke-width:1.4}
+.dwg .f-mod{fill:#fbfcfd;stroke:#14181f;stroke-width:1.4}
+.dwg .f-wheel{fill:#3a414c;stroke:#14181f;stroke-width:1}
+.dwg .f-hub{fill:#c9d0d9}
+.dwg .f-foam{fill:#f6d36b;stroke:#14181f;stroke-width:1}
+.dwg .f-ply{fill:#e3c79a;stroke:#14181f;stroke-width:1.2}
+.dwg .f-ok{fill:#2e7d32}
+.dwg .f-part{fill:#e8a400}
+.dwg .f-gap{fill:#c62828}
+.dwg .f-bar{fill:#1e5bd8}
+.dwg .f-barq{fill:#b9c6dc}
+.dwg .f-tag{fill:#fff4e5;stroke:#e8710a;stroke-width:1}</style></head>
+<body>
+<section class="page cover">
+<div><h1>Project L.I.F.T. schematic set</h1><p class="lede">A 1:12 rocker-bogie rover drives between the cargo module&#x27;s legs, lifts it about 1 in on a saddle, carries it over rocks and a 10° slope, and backs it into a sealed habitat port.</p>
+<p class="prog">NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</p></div>
+<div class="cbody">
+<div class="band"><div class="cfig"><div><b>3.74 kg</b><span>rover with electronics, CG 9.5 in from the rear</span></div><div><b>1.0 in</b><span>clearance each side: 15.7 in rover, legs ≥ 17.7 in apart</span></div><div><b>27°</b><span>worst tip angle with the module on the saddle</span></div><div><b>19 N</b><span>drive force against ≈ 6 N needed on loose sand</span></div><div><b>24.4 Wh</b><span>3S LiPo, ≈ 35 min of driving</span></div><div><b>13 of 22</b><span>HUNCH requirements covered by a design feature</span></div></div></div>
+<div class="croute dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 95 1000 375" width="1000" height="375" role="img" aria-label="Mission route from landing pad to habitat"><title>Mission route from landing pad to habitat</title>
+<polygon points="0,380 590,380 650,369.4 770,369.4 830,380 1000,380 1000,470 0,470" class="f-ground"/>
+<polyline points="0,380 590,380 650,369.4 770,369.4 830,380 1000,380" class="w w-ink"/>
+<ellipse cx="548" cy="376.7" rx="9" ry="6" class="f-rock"/>
+<ellipse cx="562" cy="377.8" rx="6" ry="4" class="f-rock"/>
+<ellipse cx="575" cy="375.6" rx="11" ry="8" class="f-rock"/>
+<ellipse cx="592" cy="377.2" rx="7" ry="5" class="f-rock"/>
+<rect x="20" y="374" width="180" height="9" rx="1" class="f-paper"/>
+<rect x="20" y="374" width="180" height="9" rx="1" class="w w-ink"/>
+<polyline points="84,300 54,373" fill="none" stroke="#14181f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="45" y="371" width="18" height="4" rx="1" class="f-metal"/>
+<polyline points="136,300 166,373" fill="none" stroke="#14181f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="157" y="371" width="18" height="4" rx="1" class="f-metal"/>
+<rect x="74" y="250" width="72" height="52" rx="4" class="f-metal"/>
+<path d="M80,250 Q110,222 140,250 Z" class="f-metal"/>
+<polygon points="98,302 122,302 129,322 91,322" class="f-metal"/>
+<text x="110" y="214" class="t ts tb" text-anchor="middle">Lander</text>
+<polyline points="235,370.2 255,361.5 275,370.2" fill="none" stroke="#14181f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="255,361.5 282.5,355 315,370.2" fill="none" stroke="#14181f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="347" width="90" height="11.5" rx="2" class="f-body"/>
+<circle cx="282.5" cy="355" r="1.8" class="f-hub"/>
+<circle cx="235" cy="370.2" r="9.8" class="f-wheel"/>
+<circle cx="235" cy="370.2" r="3" class="f-hub"/>
+<circle cx="275" cy="370.2" r="9.8" class="f-wheel"/>
+<circle cx="275" cy="370.2" r="3" class="f-hub"/>
+<circle cx="315" cy="370.2" r="9.8" class="f-wheel"/>
+<circle cx="315" cy="370.2" r="3" class="f-hub"/>
+<rect x="260" y="340" width="30" height="7" rx="1" class="f-metal"/>
+<rect x="302" y="343.5" width="15" height="3.5" rx="1" class="f-metal"/>
+<polyline points="309.5,342.2 294.5,341.8" fill="none" stroke="#14181f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="294.5,341.8 292,343" fill="none" stroke="#14181f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="320" y="351.5" width="7" height="3" rx="1" class="f-ink"/>
+<polyline points="418,333.5 408,378.5" fill="none" stroke="#5f6b7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405" y="378.5" width="6" height="1.5" rx="1" class="f-metal"/>
+<polyline points="512,333.5 522,378.5" fill="none" stroke="#5f6b7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="519" y="378.5" width="6" height="1.5" rx="1" class="f-metal"/>
+<rect x="408" y="298.5" width="117" height="40" rx="3.5" class="f-mod"/>
+<line x1="466.5" y1="298.5" x2="466.5" y2="338.5" class="w w-thin"/>
+<rect x="405" y="301.5" width="3" height="34" rx="0.8" class="f-metal"/>
+<rect x="430" y="314" width="9" height="9" rx="0" class="f-ink"/>
+<rect x="432.2" y="316.2" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="434.5" y="318.5" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="492.5" y="314" width="9" height="9" rx="0" class="f-ink"/>
+<rect x="494.8" y="316.2" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="497" y="318.5" width="2.2" height="2.2" rx="0" class="f-white"/>
+<polyline points="663,317.9 653,362.9" fill="none" stroke="#5f6b7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="650" y="362.9" width="6" height="1.5" rx="1" class="f-metal"/>
+<polyline points="757,317.9 767,362.9" fill="none" stroke="#5f6b7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="764" y="362.9" width="6" height="1.5" rx="1" class="f-metal"/>
+<polyline points="670,359.7 690,350.9 710,359.7" fill="none" stroke="#14181f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="690,350.9 717.5,344.4 750,359.7" fill="none" stroke="#14181f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="665" y="336.4" width="90" height="11.5" rx="2" class="f-body"/>
+<circle cx="717.5" cy="344.4" r="1.8" class="f-hub"/>
+<circle cx="670" cy="359.7" r="9.8" class="f-wheel"/>
+<circle cx="670" cy="359.7" r="3" class="f-hub"/>
+<circle cx="710" cy="359.7" r="9.8" class="f-wheel"/>
+<circle cx="710" cy="359.7" r="3" class="f-hub"/>
+<circle cx="750" cy="359.7" r="9.8" class="f-wheel"/>
+<circle cx="750" cy="359.7" r="3" class="f-hub"/>
+<rect x="695" y="322.9" width="30" height="13.5" rx="1" class="f-metal"/>
+<rect x="737" y="332.9" width="15" height="3.5" rx="1" class="f-metal"/>
+<polyline points="744.5,331.7 729.5,331.2" fill="none" stroke="#14181f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="729.5,331.2 727,332.4" fill="none" stroke="#14181f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="755" y="340.9" width="7" height="3" rx="1" class="f-ink"/>
+<rect x="653" y="282.9" width="117" height="40" rx="3.5" class="f-mod"/>
+<line x1="711.5" y1="282.9" x2="711.5" y2="322.9" class="w w-thin"/>
+<rect x="650" y="285.9" width="3" height="34" rx="0.8" class="f-metal"/>
+<rect x="675" y="298.4" width="9" height="9" rx="0" class="f-ink"/>
+<rect x="677.2" y="300.7" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="679.5" y="302.9" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="737.5" y="298.4" width="9" height="9" rx="0" class="f-ink"/>
+<rect x="739.8" y="300.7" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="742" y="302.9" width="2.2" height="2.2" rx="0" class="f-white"/>
+<rect x="862" y="250" width="128" height="130" rx="3" class="f-body"/>
+<polygon points="856,250 926,214 996,250" class="f-metal"/>
+<rect x="854" y="292" width="8" height="44" rx="1" class="f-metal"/>
+<rect x="860" y="304" width="4" height="20" rx="0" class="f-ink"/>
+<line x1="950" y1="214" x2="950" y2="186" class="w w-ink"/>
+<circle cx="950" cy="184" r="3" class="f-ink"/>
+<path d="M940,180.0 A10,10 0 0 1 960,180.0" class="w w-rf"/>
+<path d="M932,176.8 A18,18 0 0 1 968,176.8" class="w w-rf"/>
+<text x="964" y="190" class="t ts tc-usb tb">LoRa</text>
+<rect x="882" y="274" width="22" height="16" rx="2" class="f-paper"/>
+<rect x="918" y="274" width="22" height="16" rx="2" class="f-paper"/>
+<rect x="954" y="274" width="22" height="16" rx="2" class="f-paper"/>
+<text x="110" y="402" class="t ts tb" text-anchor="middle">Landing pad</text>
+<text x="275" y="402" class="t ts tb" text-anchor="middle">Rover starts</text>
+<text x="455" y="402" class="t ts tb" text-anchor="middle">Cargo module (1:12)</text>
+<text x="645" y="402" class="t ts tb" text-anchor="middle">Rocks and 10° slope</text>
+<text x="926" y="402" class="t ts tb" text-anchor="middle">Habitat supply building</text>
+<polyline points="250,236 850,236" class="w w-route"/>
+<polygon points="858,236 848,231.5 848,240.5" class="f-sig"/>
+<line x1="275" y1="236" x2="275" y2="260" class="w w-sig"/>
+<circle cx="275" cy="236" r="11" class="f-sig"/>
+<text x="275" y="240.5" class="t ts tw tb" text-anchor="middle">1</text>
+<text x="275" y="196" class="t ts tb" text-anchor="middle">Leave landing zone</text>
+<text x="275" y="211" class="t ts" text-anchor="middle">drive, turn, avoid lander</text>
+<line x1="385" y1="236" x2="385" y2="260" class="w w-sig"/>
+<circle cx="385" cy="236" r="11" class="f-sig"/>
+<text x="385" y="240.5" class="t ts tw tb" text-anchor="middle">2</text>
+<line x1="385" y1="225" x2="385" y2="172" class="w w-sig"/>
+<text x="385" y="150" class="t ts tb" text-anchor="middle">Find the cargo</text>
+<text x="385" y="165" class="t ts" text-anchor="middle">markers + lidar</text>
+<line x1="455" y1="236" x2="455" y2="260" class="w w-sig"/>
+<circle cx="455" cy="236" r="11" class="f-sig"/>
+<text x="455" y="240.5" class="t ts tw tb" text-anchor="middle">3</text>
+<text x="455" y="196" class="t ts tb" text-anchor="middle">Pick up, secure</text>
+<text x="455" y="211" class="t ts" text-anchor="middle">lift from underneath</text>
+<line x1="645" y1="236" x2="645" y2="260" class="w w-sig"/>
+<circle cx="645" cy="236" r="11" class="f-sig"/>
+<text x="645" y="240.5" class="t ts tw tb" text-anchor="middle">4</text>
+<line x1="645" y1="225" x2="645" y2="172" class="w w-sig"/>
+<text x="645" y="150" class="t ts tb" text-anchor="middle">Carry it over</text>
+<text x="645" y="165" class="t ts" text-anchor="middle">rocks and a 10° slope</text>
+<line x1="840" y1="236" x2="840" y2="260" class="w w-sig"/>
+<circle cx="840" cy="236" r="11" class="f-sig"/>
+<text x="840" y="240.5" class="t ts tw tb" text-anchor="middle">5</text>
+<text x="840" y="196" class="t ts tb" text-anchor="middle">Back into the port</text>
+<text x="840" y="211" class="t ts" text-anchor="middle">seal, then hatch opens</text>
+<polyline points="225,420 225,428 860,428 860,420" class="w w-sig"/>
+<circle cx="250" cy="448" r="11" class="f-sig"/>
+<text x="250" y="452.5" class="t ts tw tb" text-anchor="middle">6</text>
+<text x="268" y="452" class="t ts tb">Whole cycle logged: time, distance, energy and accuracy</text>
+<text x="990" y="462" class="t ts" text-anchor="end">not to scale</text>
+</svg></div>
+<ol class="cidx"><li><b>S1</b><span>System block diagram</span></li><li><b>S2</b><span>Power distribution</span></li><li><b>S3</b><span>Pico 2 pin map</span></li><li><b>S4</b><span>Motor drives</span></li><li><b>S5</b><span>Servos, arm and clamps</span></li><li><b>S6</b><span>Pi 5, cameras and radios</span></li><li><b>S7</b><span>Mechanical arrangement</span></li><li><b>S8</b><span>Loading from underneath</span></li><li><b>S9</b><span>Stability and drive physics</span></li><li><b>S10</b><span>Docking port and interlock</span></li><li><b>S11</b><span>Mission states and software</span></li><li><b>S12</b><span>Requirements coverage</span></li><li><b>S13</b><span>Items to confirm and sources</span></li></ol>
+</div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Mission route and sheet index</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">Cover</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S1</span><h2>Two computers split the work: the Pi 5 plans, the Pico 2 moves</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" width="1000" height="670" role="img" aria-label="System block diagram"><title>System block diagram</title>
+<rect x="20" y="30" width="190" height="50" rx="3" class="box"/>
+<text x="29" y="49" class="t tb">Solar panel · 10 W</text>
+<text x="29" y="66" class="t ts">stands upright</text>
+<rect x="20" y="104" width="190" height="50" rx="3" class="box"/>
+<text x="29" y="123" class="t tb">CN3722 MPPT charger</text>
+<text x="29" y="140" class="t ts">set to 12.6 V (3S)</text>
+<rect x="20" y="178" width="190" height="64" rx="3" class="box"/>
+<text x="29" y="197" class="t tb">3S LiPo + 3S BMS</text>
+<text x="29" y="214" class="t ts">11.1 V nominal, 12.6 V full</text>
+<text x="29" y="229" class="t ts">24.4 Wh</text>
+<rect x="20" y="266" width="190" height="64" rx="3" class="box"/>
+<text x="29" y="285" class="t tb">Fuse · INA226 shunt</text>
+<text x="29" y="302" class="t ts">kill switch</text>
+<text x="29" y="317" class="t ts">every amp is measured</text>
+<polyline points="115,80 115,104" class="w w-pwr"/>
+<polygon points="115,104 118.6,96 111.4,96" class="f-pwr"/>
+<polyline points="115,154 115,178" class="w w-pwr"/>
+<polygon points="115,178 118.6,170 111.4,170" class="f-pwr"/>
+<polyline points="115,242 115,266" class="w w-pwr"/>
+<polygon points="115,266 118.6,258 111.4,258" class="f-pwr"/>
+<polyline points="210,298 232,298" class="w w-pwr"/>
+<polyline points="232,124 232,616" class="w w-pwr"/>
+<circle cx="232" cy="298" r="3.2" class="f-pwr"/>
+<text x="224" y="470" class="t ts tc-pwr tb" text-anchor="middle" transform="rotate(-90 224 470)">12 V bus · 9.0–12.6 V</text>
+<rect x="255" y="98" width="170" height="52" rx="3" class="boxa"/>
+<text x="264" y="117" class="t tb">5 V · 5 A buck</text>
+<text x="264" y="134" class="t ts">for the Pi 5</text>
+<polyline points="232,124 255,124" class="w w-pwr"/>
+<polygon points="255,124 247,120.4 247,127.6" class="f-pwr"/>
+<polyline points="425,124 470,124" class="w w-5v"/>
+<polygon points="470,124 462,120.4 462,127.6" class="f-5v"/>
+<rect x="255" y="590" width="170" height="52" rx="3" class="box"/>
+<text x="264" y="609" class="t tb">6 V · 20 A buck</text>
+<text x="264" y="626" class="t ts">servo rail</text>
+<polyline points="232,616 255,616" class="w w-pwr"/>
+<polygon points="255,616 247,612.4 247,619.6" class="f-pwr"/>
+<polyline points="425,616 760,616" class="w w-6v"/>
+<polygon points="760,616 752,612.4 752,619.6" class="f-6v"/>
+<polyline points="232,548 470,548" class="w w-pwr"/>
+<polygon points="470,548 462,544.4 462,551.6" class="f-pwr"/>
+<circle cx="232" cy="548" r="3.2" class="f-pwr"/>
+<rect x="470" y="40" width="230" height="120" rx="3" class="box"/>
+<text x="479" y="59" class="t tb">Raspberry Pi 5</text>
+<text x="479" y="76" class="t ts">mission steps, marker reader</text>
+<text x="479" y="91" class="t ts">stereo hazard check, lidar</text>
+<text x="479" y="106" class="t ts">LoRa, habitat web page</text>
+<text x="479" y="121" class="t ts">data log</text>
+<rect x="470" y="300" width="230" height="110" rx="3" class="box"/>
+<text x="479" y="319" class="t tb">Raspberry Pi Pico 2</text>
+<text x="479" y="336" class="t ts">encoders counted by PIO</text>
+<text x="479" y="351" class="t ts">motor + servo commands</text>
+<text x="479" y="366" class="t ts">switches, tilt, current</text>
+<text x="479" y="381" class="t ts">STBY stop line</text>
+<polyline points="585,160 585,300" class="w w-usb"/>
+<polygon points="585,300 588.6,292 581.4,292" class="f-usb"/>
+<polygon points="585,160 581.4,168 588.6,168" class="f-usb"/>
+<text x="597" y="222" class="t ts tc-usb">USB serial</text>
+<text x="597" y="238" class="t ts tc-usb">commands down,</text>
+<text x="597" y="254" class="t ts tc-usb">sensor data up</text>
+<rect x="255" y="300" width="180" height="110" rx="3" class="boxt"/>
+<text x="264" y="319" class="t tb">Into the Pico</text>
+<text x="264" y="336" class="t ts">6 wheel encoders (A/B)</text>
+<text x="264" y="351" class="t ts">4 limit switches</text>
+<text x="264" y="366" class="t ts">2 nose bump switches</text>
+<text x="264" y="381" class="t ts">battery V, L16 position</text>
+<polyline points="435,355 470,355" class="w w-sig"/>
+<polygon points="470,355 462,351.4 462,358.6" class="f-sig"/>
+<rect x="760" y="290" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="312" class="t tb">BNO085 IMU</text>
+<text x="970" y="312" class="t ts tc-i2c tb" text-anchor="end">0x4A</text>
+<polyline points="730,307 760,307" class="w w-i2c"/>
+<circle cx="730" cy="307" r="3.2" class="f-i2c"/>
+<rect x="760" y="330" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="352" class="t tb">INA226 current</text>
+<text x="970" y="352" class="t ts tc-i2c tb" text-anchor="end">0x45</text>
+<polyline points="730,347 760,347" class="w w-i2c"/>
+<circle cx="730" cy="347" r="3.2" class="f-i2c"/>
+<rect x="760" y="370" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="392" class="t tb">PCA9685 #2</text>
+<text x="970" y="392" class="t ts tc-i2c tb" text-anchor="end">0x41</text>
+<polyline points="730,387 760,387" class="w w-i2c"/>
+<circle cx="730" cy="387" r="3.2" class="f-i2c"/>
+<rect x="760" y="410" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="432" class="t tb">PCA9685 #1</text>
+<text x="970" y="432" class="t ts tc-i2c tb" text-anchor="end">0x40</text>
+<polyline points="730,427 760,427" class="w w-i2c"/>
+<circle cx="730" cy="427" r="3.2" class="f-i2c"/>
+<polyline points="700,355 730,355" class="w w-i2c"/>
+<polyline points="730,307 730,427" class="w w-i2c"/>
+<text x="705" y="348" class="t ts tc-i2c tb">I2C</text>
+<rect x="760" y="30" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="50" class="t tb">Pi camera · CSI · turret</text>
+<polyline points="700,45 760,45" class="w w-sig"/>
+<rect x="760" y="68" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="88" class="t tb">Stereo camera · USB</text>
+<polyline points="730,83 760,83" class="w w-usb"/>
+<circle cx="730" cy="83" r="3.2" class="f-usb"/>
+<rect x="760" y="106" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="126" class="t tb">RPLIDAR C1 · USB</text>
+<polyline points="730,121 760,121" class="w w-usb"/>
+<circle cx="730" cy="121" r="3.2" class="f-usb"/>
+<rect x="760" y="144" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="164" class="t tb">LoRa radio #1 · USB</text>
+<polyline points="730,159 760,159" class="w w-usb"/>
+<circle cx="730" cy="159" r="3.2" class="f-usb"/>
+<polyline points="700,120 730,120" class="w w-usb"/>
+<polyline points="730,83 730,159" class="w w-usb"/>
+<rect x="760" y="196" width="220" height="64" rx="3" class="box"/>
+<text x="769" y="215" class="t tb">Habitat station</text>
+<text x="769" y="232" class="t ts">laptop: live view + override</text>
+<text x="769" y="247" class="t ts">LoRa radio #2</text>
+<polyline points="870,174 870,196" class="w w-rf"/>
+<text x="878" y="190" class="t ts tc-usb">LoRa</text>
+<polyline points="700,150 715,150 715,228 760,228" class="w w-rf"/>
+<text x="719" y="220" class="t ts tc-usb">Wi-Fi</text>
+<rect x="470" y="520" width="230" height="56" rx="3" class="box"/>
+<text x="479" y="539" class="t tb">4 × TB6612 drivers</text>
+<text x="479" y="556" class="t ts">12 V motor supply</text>
+<polyline points="520,410 520,520" class="w w-sig"/>
+<text x="526" y="470" class="t ts tc-sig tb">STBY</text>
+<polyline points="870,444 870,470 630,470" class="w w-sig"/>
+<polyline points="630,470 630,520" class="w w-sig"/>
+<polygon points="630,520 633.6,512 626.4,512" class="f-sig"/>
+<text x="640" y="492" class="t ts tc-sig">speed + direction</text>
+<rect x="760" y="490" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="512" class="t tb">6 wheel motors + encoders</text>
+<rect x="760" y="534" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="556" class="t tb">Actuonix L16 · saddle lift</text>
+<polyline points="700,535 730,535 730,507" class="w w-mot"/>
+<polyline points="730,507 760,507" class="w w-mot"/>
+<polygon points="760,507 752,503.4 752,510.6" class="f-mot"/>
+<polyline points="730,535 730,551" class="w w-mot"/>
+<polyline points="730,551 760,551" class="w w-mot"/>
+<polygon points="760,551 752,547.4 752,554.6" class="f-mot"/>
+<rect x="760" y="596" width="220" height="52" rx="3" class="box"/>
+<text x="769" y="615" class="t tb">8 servos</text>
+<text x="769" y="632" class="t ts">arm, claw, clamps</text>
+<polyline points="980,427 992,427 992,622" class="w w-sig"/>
+<polyline points="992,622 980,622" class="w w-sig"/>
+<polygon points="980,622 988,625.6 988,618.4" class="f-sig"/>
+<text x="20" y="372" class="t ts tb">Line key</text>
+<line x1="20" y1="387" x2="42" y2="387" class="w w-pwr"/>
+<text x="50" y="391" class="t ts">12 V battery bus</text>
+<line x1="20" y1="404" x2="42" y2="404" class="w w-6v"/>
+<text x="50" y="408" class="t ts">6 V servo rail</text>
+<line x1="20" y1="421" x2="42" y2="421" class="w w-5v"/>
+<text x="50" y="425" class="t ts">5 V</text>
+<line x1="20" y1="438" x2="42" y2="438" class="w w-3v"/>
+<text x="50" y="442" class="t ts">3.3 V logic</text>
+<line x1="20" y1="455" x2="42" y2="455" class="w w-gnd"/>
+<text x="50" y="459" class="t ts">ground</text>
+<line x1="20" y1="472" x2="42" y2="472" class="w w-sig"/>
+<text x="50" y="476" class="t ts">signal / PWM</text>
+<line x1="20" y1="489" x2="42" y2="489" class="w w-i2c"/>
+<text x="50" y="493" class="t ts">I2C</text>
+<line x1="20" y1="506" x2="42" y2="506" class="w w-usb"/>
+<text x="50" y="510" class="t ts">USB</text>
+<line x1="20" y1="523" x2="42" y2="523" class="w w-mot"/>
+<text x="50" y="527" class="t ts">motor leads</text>
+<line x1="20" y1="540" x2="42" y2="540" class="w w-rf"/>
+<text x="50" y="544" class="t ts">radio link</text>
+<rect x="20" y="551" width="22" height="12" rx="2" class="boxa"/>
+<text x="50" y="561" class="t ts">proposed, not in check</text>
+</svg></div>
+<div class="nt"><p class="sname">System block diagram</p><p>The <b>Pi 5</b> runs the mission steps, lidar, cameras, LoRa and the habitat web page, and sends targets to the Pico 2 over USB serial.</p><p>The <b>Pico 2</b> does everything that needs exact timing: encoder counting, motor and servo output through two PCA9685 boards, switches, tilt and current.</p><p>One battery feeds a 12 V bus, a 6 V 20 A converter for the servos and a 5 V converter for the Pi.</p><p>All four motor drivers share one standby line (GP20), so one pin stops every motor.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>System block diagram</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S1 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S2</span><h2>Every amp passes one fuse, one current sensor and one kill switch</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Power distribution schematic"><title>Power distribution schematic</title>
+<rect x="30" y="62" width="80" height="56" rx="2" class="f-paper"/>
+<line x1="56.7" y1="62" x2="56.7" y2="118" class="w w-thin"/>
+<line x1="83.3" y1="62" x2="83.3" y2="118" class="w w-thin"/>
+<line x1="30" y1="90" x2="110" y2="90" class="w w-thin"/>
+<rect x="30" y="62" width="80" height="56" rx="2" class="w w-ink"/>
+<text x="70" y="50" class="t ts tb" text-anchor="middle">PV1 · solar panel 10 W</text>
+<rect x="170" y="52" width="150" height="98" rx="3" class="box"/>
+<text x="179" y="71" class="t tb">U6 · CN3722</text>
+<text x="179" y="88" class="t ts">MPPT charger</text>
+<text x="245" y="168" class="t ts" text-anchor="middle">charge voltage set to 12.6 V (3S)</text>
+<text x="176" y="114" class="t ts ">VIN+</text>
+<text x="176" y="139" class="t ts ">VIN−</text>
+<text x="314" y="114" class="t ts " text-anchor="end">BAT+</text>
+<text x="314" y="139" class="t ts " text-anchor="end">BAT−</text>
+<polyline points="110,80 140,80 140,110 170,110" class="w w-pwr"/>
+<polyline points="110,105 128,105 128,135 170,135" class="w w-gnd"/>
+<polyline points="320,135 340,135" class="w w-gnd"/>
+<line x1="340" y1="135" x2="340" y2="141" class="w w-gnd"/>
+<line x1="331" y1="141" x2="349" y2="141" class="w w-gnd"/>
+<line x1="334" y1="145" x2="346" y2="145" class="w w-gnd"/>
+<line x1="337" y1="149" x2="343" y2="149" class="w w-gnd"/>
+<polyline points="320,110 560,110 560,255" class="w w-pwr"/>
+<circle cx="560" cy="255" r="3.2" class="f-pwr"/>
+<line x1="61" y1="285" x2="89" y2="285" class="w w-ink"/>
+<line x1="68" y1="292" x2="82" y2="292" class="w w-ink" style="stroke-width:4"/>
+<line x1="75" y1="292" x2="75" y2="301" class="w w-ink"/>
+<line x1="61" y1="301" x2="89" y2="301" class="w w-ink"/>
+<line x1="68" y1="308" x2="82" y2="308" class="w w-ink" style="stroke-width:4"/>
+<line x1="75" y1="308" x2="75" y2="317" class="w w-ink"/>
+<line x1="61" y1="317" x2="89" y2="317" class="w w-ink"/>
+<line x1="68" y1="324" x2="82" y2="324" class="w w-ink" style="stroke-width:4"/>
+<text x="93" y="291" class="t tb">+</text>
+<polyline points="75,285 75,275 150,275" class="w w-pwr"/>
+<polyline points="75,324 75,325 150,325" class="w w-gnd"/>
+<text x="70" y="352" class="t ts tb" text-anchor="middle">BT1 · 3S LiPo</text>
+<text x="70" y="367" class="t ts" text-anchor="middle">11.1 V nom, 12.6 V full</text>
+<text x="70" y="382" class="t ts" text-anchor="middle">24.4 Wh</text>
+<rect x="150" y="235" width="120" height="110" rx="3" class="box"/>
+<text x="159" y="254" class="t tb">3S BMS</text>
+<text x="156" y="279" class="t ts ">B+</text>
+<text x="156" y="329" class="t ts ">B−</text>
+<text x="264" y="279" class="t ts " text-anchor="end">P+</text>
+<text x="264" y="329" class="t ts " text-anchor="end">P−</text>
+<polyline points="270,325 290,325" class="w w-gnd"/>
+<line x1="290" y1="325" x2="290" y2="333" class="w w-gnd"/>
+<line x1="281" y1="333" x2="299" y2="333" class="w w-gnd"/>
+<line x1="284" y1="337" x2="296" y2="337" class="w w-gnd"/>
+<line x1="287" y1="341" x2="293" y2="341" class="w w-gnd"/>
+<text x="300" y="362" class="t ts">star ground at BMS P−</text>
+<polyline points="270,275 279,275 279,255 288,255" class="w w-pwr"/>
+<rect x="288" y="248" width="12" height="14" rx="1" class="box"/>
+<rect x="302" y="248" width="12" height="14" rx="1" class="box"/>
+<text x="301" y="238" class="t ts" text-anchor="middle">J1 XT60</text>
+<polyline points="314,255 335,255" class="w w-pwr"/>
+<line x1="335" y1="255" x2="347" y2="255" class="w w-pwr"/>
+<rect x="347" y="249" width="32" height="12" rx="2" class="box"/>
+<line x1="347" y1="255" x2="379" y2="255" class="w w-thin"/>
+<line x1="379" y1="255" x2="391" y2="255" class="w w-pwr"/>
+<text x="363" y="243" class="t ts" text-anchor="middle">F1 15 A</text>
+<rect x="292" y="293" width="146.8" height="15" rx="7" class="f-tag"/>
+<text x="297" y="304" class="t" style="font-size:11px;fill:#a04000">fuse + 14 AWG: proposed</text>
+<polyline points="391,255 420,255" class="w w-pwr"/>
+<line x1="420" y1="255" x2="440" y2="255" class="w w-pwr"/>
+<polyline points="440,255 445,261 450,249 455,261 460,249 465,261 470,255" class="w w-pwr"/>
+<line x1="470" y1="255" x2="490" y2="255" class="w w-pwr"/>
+<text x="455" y="278" class="t ts" text-anchor="middle">Rs 5 mΩ shunt</text>
+<polyline points="490,255 560,255" class="w w-pwr"/>
+<circle cx="430" cy="255" r="3.2" class="f-pwr"/>
+<circle cx="480" cy="255" r="3.2" class="f-pwr"/>
+<rect x="380" y="150" width="130" height="62" rx="3" class="box"/>
+<text x="389" y="169" class="t tb">U5 · INA226</text>
+<text x="389" y="186" class="t ts">0x45</text>
+<polyline points="430,255 430,212" class="w w-sig"/>
+<polyline points="480,255 480,212" class="w w-sig"/>
+<text x="430" y="206" class="t ts" text-anchor="middle">IN+</text>
+<text x="480" y="206" class="t ts" text-anchor="middle">IN−</text>
+<polyline points="400,150 400,132" class="w w-3v"/>
+<polygon points="400,132 408,123 452,123 452,141 408,141" class="box"/>
+<polygon points="400,132 408,123 452,123 452,141 408,141" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="411" y="136.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="455,150 455,132" class="w w-i2c"/>
+<polygon points="455,132 463,123 527.6,123 527.6,141 463,141" class="box"/>
+<polygon points="455,132 463,123 527.6,123 527.6,141 463,141" fill="none" class="w w-i2c" style="stroke-width:1.3"/>
+<text x="466" y="136.5" class="t ts tc-i2c tb">I2C → S3</text>
+<polyline points="510,181 528,181" class="w w-gnd"/>
+<line x1="528" y1="181" x2="528" y2="185" class="w w-gnd"/>
+<line x1="519" y1="185" x2="537" y2="185" class="w w-gnd"/>
+<line x1="522" y1="189" x2="534" y2="189" class="w w-gnd"/>
+<line x1="525" y1="193" x2="531" y2="193" class="w w-gnd"/>
+<line x1="580" y1="255" x2="590" y2="255" class="w w-pwr"/>
+<line x1="640" y1="255" x2="650" y2="255" class="w w-pwr"/>
+<circle cx="590" cy="255" r="2.6" class="box"/>
+<circle cx="640" cy="255" r="2.6" class="box"/>
+<line x1="592" y1="253" x2="638" y2="244" class="w w-ink"/>
+<text x="615" y="235" class="t ts" text-anchor="middle">SW1 kill switch</text>
+<polyline points="560,255 580,255" class="w w-pwr"/>
+<polyline points="650,255 680,255 680,430" class="w w-pwr"/>
+<polyline points="60,430 960,430" class="w w-pwr"/>
+<circle cx="680" cy="430" r="3.2" class="f-pwr"/>
+<text x="700" y="422" class="t ts tc-pwr tb">VBAT_SW bus · 9.0–12.6 V</text>
+<circle cx="90" cy="430" r="3.2" class="f-pwr"/>
+<line x1="90" y1="430" x2="90" y2="445" class="w w-sig"/>
+<polyline points="90,445 96,450 84,455 96,460 84,465 96,470 90,475" class="w w-sig"/>
+<line x1="90" y1="475" x2="90" y2="490" class="w w-sig"/>
+<text x="80" y="464" class="t ts" text-anchor="end">R1 100 kΩ</text>
+<line x1="90" y1="490" x2="90" y2="505" class="w w-sig"/>
+<polyline points="90,505 96,510 84,515 96,520 84,525 96,530 90,535" class="w w-sig"/>
+<line x1="90" y1="535" x2="90" y2="550" class="w w-sig"/>
+<text x="80" y="524" class="t ts" text-anchor="end">R2 27 kΩ</text>
+<line x1="90" y1="550" x2="90" y2="556" class="w w-gnd"/>
+<line x1="81" y1="556" x2="99" y2="556" class="w w-gnd"/>
+<line x1="84" y1="560" x2="96" y2="560" class="w w-gnd"/>
+<line x1="87" y1="564" x2="93" y2="564" class="w w-gnd"/>
+<circle cx="90" cy="490" r="3.2" class="f-sig"/>
+<polyline points="90,490 180,490" class="w w-sig"/>
+<circle cx="140" cy="490" r="3.2" class="f-sig"/>
+<line x1="140" y1="490" x2="140" y2="502" class="w w-sig"/>
+<line x1="130" y1="502" x2="150" y2="502" class="w w-ink"/>
+<line x1="130" y1="507" x2="150" y2="507" class="w w-ink"/>
+<line x1="140" y1="509" x2="140" y2="515" class="w w-gnd"/>
+<line x1="131" y1="515" x2="149" y2="515" class="w w-gnd"/>
+<line x1="134" y1="519" x2="146" y2="519" class="w w-gnd"/>
+<line x1="137" y1="523" x2="143" y2="523" class="w w-gnd"/>
+<text x="140" y="545" class="t ts" text-anchor="middle">C3 100 nF</text>
+<polygon points="180,490 188,481 325.8,481 325.8,499 188,499" class="box"/>
+<polygon points="180,490 188,481 325.8,481 325.8,499 188,499" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="191" y="494.5" class="t ts tc-sig tb">VBAT_SENSE → GP26</text>
+<text x="186" y="520" class="t ts">12.6 V → 2.68 V at the pin</text>
+<circle cx="360" cy="430" r="3.2" class="f-pwr"/>
+<line x1="360" y1="430" x2="360" y2="442" class="w w-pwr"/>
+<line x1="350" y1="442" x2="370" y2="442" class="w w-ink"/>
+<path d="M350,450 Q360,445 370,450" class="w w-ink"/>
+<line x1="360" y1="449" x2="360" y2="455" class="w w-gnd"/>
+<line x1="351" y1="455" x2="369" y2="455" class="w w-gnd"/>
+<line x1="354" y1="459" x2="366" y2="459" class="w w-gnd"/>
+<line x1="357" y1="463" x2="363" y2="463" class="w w-gnd"/>
+<text x="374" y="448" class="t ts">C1 470 µF</text>
+<circle cx="440" cy="430" r="3.2" class="f-pwr"/>
+<polyline points="440,430 440,500" class="w w-pwr"/>
+<polygon points="440,500 448,491 513.1,491 513.1,509 448,509" class="box"/>
+<polygon points="440,500 448,491 513.1,491 513.1,509 448,509" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="451" y="504.5" class="t ts tc-pwr tb">VM → S4</text>
+<circle cx="600" cy="430" r="3.2" class="f-pwr"/>
+<polyline points="600,430 600,470" class="w w-pwr"/>
+<rect x="560" y="470" width="130" height="60" rx="3" class="box"/>
+<text x="569" y="489" class="t tb">U7 · 6 V buck</text>
+<text x="569" y="506" class="t ts">20 A</text>
+<polyline points="625,530 625,540" class="w w-gnd"/>
+<line x1="625" y1="540" x2="625" y2="544" class="w w-gnd"/>
+<line x1="616" y1="544" x2="634" y2="544" class="w w-gnd"/>
+<line x1="619" y1="548" x2="631" y2="548" class="w w-gnd"/>
+<line x1="622" y1="552" x2="628" y2="552" class="w w-gnd"/>
+<polyline points="690,500 750,500 750,600" class="w w-6v"/>
+<circle cx="712" cy="500" r="3.2" class="f-6v"/>
+<line x1="712" y1="500" x2="712" y2="512" class="w w-6v"/>
+<line x1="702" y1="512" x2="722" y2="512" class="w w-ink"/>
+<path d="M702,520 Q712,515 722,520" class="w w-ink"/>
+<line x1="712" y1="519" x2="712" y2="525" class="w w-gnd"/>
+<line x1="703" y1="525" x2="721" y2="525" class="w w-gnd"/>
+<line x1="706" y1="529" x2="718" y2="529" class="w w-gnd"/>
+<line x1="709" y1="533" x2="715" y2="533" class="w w-gnd"/>
+<text x="712" y="548" class="t ts" text-anchor="middle">C2</text>
+<text x="712" y="562" class="t ts" text-anchor="middle">1000 µF</text>
+<polygon points="750,600 742,591 627.8,591 627.8,609 742,609" class="box"/>
+<polygon points="750,600 742,591 627.8,591 627.8,609 742,609" fill="none" class="w w-6v" style="stroke-width:1.3"/>
+<text x="634.8" y="604.5" class="t ts tc-6v tb">+6V_SERVO → S5</text>
+<circle cx="830" cy="430" r="3.2" class="f-pwr"/>
+<polyline points="830,430 830,470" class="w w-pwr"/>
+<rect x="790" y="470" width="130" height="60" rx="3" class="boxa"/>
+<text x="799" y="489" class="t tb">U8 · 5 V buck</text>
+<text x="799" y="506" class="t ts">5 A</text>
+<polyline points="850,530 850,540" class="w w-gnd"/>
+<line x1="850" y1="540" x2="850" y2="544" class="w w-gnd"/>
+<line x1="841" y1="544" x2="859" y2="544" class="w w-gnd"/>
+<line x1="844" y1="548" x2="856" y2="548" class="w w-gnd"/>
+<line x1="847" y1="552" x2="853" y2="552" class="w w-gnd"/>
+<polyline points="920,500 960,500 960,600" class="w w-5v"/>
+<polygon points="960,600 952,591 866.5,591 866.5,609 952,609" class="box"/>
+<polygon points="960,600 952,591 866.5,591 866.5,609 952,609" fill="none" class="w w-5v" style="stroke-width:1.3"/>
+<text x="873.5" y="604.5" class="t ts tc-5v tb">+5V_PI → S6</text>
+<rect x="40" y="612" width="130" height="44" rx="3" class="box"/>
+<text x="50" y="632" class="t tb">Pi 5 USB port</text>
+<text x="50" y="648" class="t ts">5 V, S6</text>
+<polyline points="170,634 205,634" class="w w-5v"/>
+<polygon points="205,634 197,630.4 197,637.6" class="f-5v"/>
+<rect x="205" y="612" width="150" height="44" rx="3" class="box"/>
+<text x="215" y="632" class="t tb">Pico 2 VBUS</text>
+<text x="215" y="648" class="t ts">pin 40, on-board 3.3 V</text>
+<polyline points="355,634 390,634" class="w w-3v"/>
+<polygon points="390,634 382,630.4 382,637.6" class="f-3v"/>
+<rect x="390" y="604" width="250" height="60" rx="3" class="boxt"/>
+<text x="400" y="624" class="t tb tc-3v">+3V3 logic · Pico pin 36</text>
+<text x="400" y="640" class="t ts">PCA9685 ×2, DRV1–4 VCC, BNO085,</text>
+<text x="400" y="655" class="t ts">INA226, 6 encoders, L16 pot · ≈100 mA</text>
+<text x="610" y="50" class="t tb">Power budget (Nov 16 estimates)</text>
+<text x="610" y="84" class="t ts">Parked, Pi on</text>
+<rect x="735" y="72" width="39.6" height="16" rx="2" class="f-bar"/>
+<text x="780.6" y="84" class="t ts tb">12 W · 1.5 h</text>
+<text x="610" y="114" class="t ts">Driving</text>
+<rect x="735" y="102" width="105.6" height="16" rx="2" class="f-bar"/>
+<text x="846.6" y="114" class="t ts tb">32 W · 35 min</text>
+<text x="610" y="144" class="t ts">Driving + lifting</text>
+<rect x="735" y="132" width="148.5" height="16" rx="2" class="f-bar"/>
+<text x="889.5" y="144" class="t ts tb">45 W · 25 min</text>
+<text x="610" y="174" class="t ts">Solar charging</text>
+<rect x="735" y="162" width="16.5" height="16" rx="2" class="f-ok"/>
+<text x="757.5" y="174" class="t ts tb">+5 W · 4 h to full</text>
+<text x="610" y="196" class="t ts">80 % of 24.4 Wh counted as usable</text>
+</svg></div>
+<div class="nt"><p class="sname">Power distribution</p><p>3S LiPo (11.1 V nominal, 12.6 V full, 24.4 Wh) behind a 3S BMS. The 10 W panel charges it through the CN3722 MPPT charger (input 7.5 to 28 V, charge voltage set by a resistor divider).</p><p>12.6 V full charge stays under the TB6612's 13.5 V supply limit.</p><p><b>INA226 at 0x45</b> (A0 and A1 to VS). Its full scale is ±81.92 mV, so a 5 mΩ shunt reads up to ≈ 16.4 A. The usual 0.1 Ω breakout shunt would clip at 0.82 A: swap it or use an external shunt.</p><p>R1/R2 scale 12.6 V to 2.68 V for GP26, under the Pico's 3.3 V ADC limit.</p><p>Run times count 80 % of 24.4 Wh as usable (19.5 Wh).</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Power distribution</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S2 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S3</span><h2>23 of the Pico 2&#x27;s 26 GPIO pins are used, with 3 spare</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Pico 2 controller pin map"><title>Pico 2 controller pin map</title>
+<text x="500" y="24" class="t th" text-anchor="middle">U1 · Raspberry Pi Pico 2 (RP2350)</text>
+<text x="500" y="44" class="t ts tc-usb" text-anchor="middle">USB: serial link + 5 V from the Pi 5 (S6)</text>
+<rect x="475" y="56" width="50" height="20" rx="2" class="f-metal"/>
+<rect x="420" y="70" width="160" height="590" rx="6" class="box"/>
+<rect x="420" y="70" width="160" height="590" rx="6" fill="none" stroke="#14181f" stroke-width="2.2"/>
+<rect x="410" y="95" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="95" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="104" class="t ts">1</text>
+<text x="448" y="104" class="t ts tb">GP0</text>
+<text x="572" y="104" class="t ts" text-anchor="end">40</text>
+<text x="548" y="104" class="t ts tb" text-anchor="end">VBUS</text>
+<rect x="410" y="123" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="123" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="132" class="t ts">2</text>
+<text x="448" y="132" class="t ts tb">GP1</text>
+<text x="572" y="132" class="t ts" text-anchor="end">39</text>
+<text x="548" y="132" class="t ts tb" text-anchor="end">VSYS</text>
+<rect x="410" y="151" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="151" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="160" class="t ts">3</text>
+<text x="448" y="160" class="t ts tb">GND</text>
+<text x="572" y="160" class="t ts" text-anchor="end">38</text>
+<text x="548" y="160" class="t ts tb" text-anchor="end">GND</text>
+<polyline points="410,156 396,156" class="w w-gnd"/>
+<polyline points="590,156 604,156" class="w w-gnd"/>
+<rect x="410" y="179" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="179" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="188" class="t ts">4</text>
+<text x="448" y="188" class="t ts tb">GP2</text>
+<text x="572" y="188" class="t ts" text-anchor="end">37</text>
+<text x="548" y="188" class="t ts tb" text-anchor="end">3V3_EN</text>
+<rect x="410" y="207" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="207" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="216" class="t ts">5</text>
+<text x="448" y="216" class="t ts tb">GP3</text>
+<text x="572" y="216" class="t ts" text-anchor="end">36</text>
+<text x="548" y="216" class="t ts tb" text-anchor="end">3V3 OUT</text>
+<rect x="410" y="235" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="235" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="244" class="t ts">6</text>
+<text x="448" y="244" class="t ts tb">GP4</text>
+<text x="572" y="244" class="t ts" text-anchor="end">35</text>
+<text x="548" y="244" class="t ts tb" text-anchor="end">ADC_VREF</text>
+<rect x="410" y="263" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="263" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="272" class="t ts">7</text>
+<text x="448" y="272" class="t ts tb">GP5</text>
+<text x="572" y="272" class="t ts" text-anchor="end">34</text>
+<text x="548" y="272" class="t ts tb" text-anchor="end">GP28</text>
+<rect x="410" y="291" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="291" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="300" class="t ts">8</text>
+<text x="448" y="300" class="t ts tb">GND</text>
+<text x="572" y="300" class="t ts" text-anchor="end">33</text>
+<text x="548" y="300" class="t ts tb" text-anchor="end">AGND</text>
+<polyline points="410,296 396,296" class="w w-gnd"/>
+<rect x="410" y="319" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="319" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="328" class="t ts">9</text>
+<text x="448" y="328" class="t ts tb">GP6</text>
+<text x="572" y="328" class="t ts" text-anchor="end">32</text>
+<text x="548" y="328" class="t ts tb" text-anchor="end">GP27</text>
+<rect x="410" y="347" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="347" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="356" class="t ts">10</text>
+<text x="448" y="356" class="t ts tb">GP7</text>
+<text x="572" y="356" class="t ts" text-anchor="end">31</text>
+<text x="548" y="356" class="t ts tb" text-anchor="end">GP26</text>
+<rect x="410" y="375" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="375" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="384" class="t ts">11</text>
+<text x="448" y="384" class="t ts tb">GP8</text>
+<text x="572" y="384" class="t ts" text-anchor="end">30</text>
+<text x="548" y="384" class="t ts tb" text-anchor="end">RUN</text>
+<rect x="410" y="403" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="403" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="412" class="t ts">12</text>
+<text x="448" y="412" class="t ts tb">GP9</text>
+<text x="572" y="412" class="t ts" text-anchor="end">29</text>
+<text x="548" y="412" class="t ts tb" text-anchor="end">GP22</text>
+<rect x="410" y="431" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="431" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="440" class="t ts">13</text>
+<text x="448" y="440" class="t ts tb">GND</text>
+<text x="572" y="440" class="t ts" text-anchor="end">28</text>
+<text x="548" y="440" class="t ts tb" text-anchor="end">GND</text>
+<polyline points="410,436 396,436" class="w w-gnd"/>
+<polyline points="590,436 604,436" class="w w-gnd"/>
+<rect x="410" y="459" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="459" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="468" class="t ts">14</text>
+<text x="448" y="468" class="t ts tb">GP10</text>
+<text x="572" y="468" class="t ts" text-anchor="end">27</text>
+<text x="548" y="468" class="t ts tb" text-anchor="end">GP21</text>
+<rect x="410" y="487" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="487" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="496" class="t ts">15</text>
+<text x="448" y="496" class="t ts tb">GP11</text>
+<text x="572" y="496" class="t ts" text-anchor="end">26</text>
+<text x="548" y="496" class="t ts tb" text-anchor="end">GP20</text>
+<rect x="410" y="515" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="515" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="524" class="t ts">16</text>
+<text x="448" y="524" class="t ts tb">GP12</text>
+<text x="572" y="524" class="t ts" text-anchor="end">25</text>
+<text x="548" y="524" class="t ts tb" text-anchor="end">GP19</text>
+<rect x="410" y="543" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="543" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="552" class="t ts">17</text>
+<text x="448" y="552" class="t ts tb">GP13</text>
+<text x="572" y="552" class="t ts" text-anchor="end">24</text>
+<text x="548" y="552" class="t ts tb" text-anchor="end">GP18</text>
+<rect x="410" y="571" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="571" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="580" class="t ts">18</text>
+<text x="448" y="580" class="t ts tb">GND</text>
+<text x="572" y="580" class="t ts" text-anchor="end">23</text>
+<text x="548" y="580" class="t ts tb" text-anchor="end">GND</text>
+<polyline points="410,576 396,576" class="w w-gnd"/>
+<polyline points="590,576 604,576" class="w w-gnd"/>
+<rect x="410" y="599" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="599" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="608" class="t ts">19</text>
+<text x="448" y="608" class="t ts tb">GP14</text>
+<text x="572" y="608" class="t ts" text-anchor="end">22</text>
+<text x="548" y="608" class="t ts tb" text-anchor="end">GP17</text>
+<rect x="410" y="627" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="627" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="636" class="t ts">20</text>
+<text x="448" y="636" class="t ts tb">GP15</text>
+<text x="572" y="636" class="t ts" text-anchor="end">21</text>
+<text x="548" y="636" class="t ts tb" text-anchor="end">GP16</text>
+<rect x="30" y="86" width="200" height="420" rx="3" class="boxt"/>
+<text x="40" y="108" class="t tb">Wheel encoders</text>
+<text x="40" y="126" class="t ts">2 Hall pins per motor</text>
+<text x="40" y="141" class="t ts">power 3.3 V, not 5 V</text>
+<text x="40" y="156" class="t ts">counted by PIO</text>
+<text x="40" y="171" class="t ts">(6 of 12 state machines)</text>
+<polyline points="410,100 230,100" class="w w-sig"/>
+<text x="330" y="95" class="t ts tc-sig" text-anchor="middle">M1 A</text>
+<polyline points="410,128 230,128" class="w w-sig"/>
+<text x="330" y="123" class="t ts tc-sig" text-anchor="middle">M1 B</text>
+<polyline points="410,184 230,184" class="w w-sig"/>
+<text x="330" y="179" class="t ts tc-sig" text-anchor="middle">M2 A</text>
+<polyline points="410,212 230,212" class="w w-sig"/>
+<text x="330" y="207" class="t ts tc-sig" text-anchor="middle">M2 B</text>
+<polyline points="410,240 230,240" class="w w-sig"/>
+<text x="330" y="235" class="t ts tc-sig" text-anchor="middle">M3 A</text>
+<polyline points="410,268 230,268" class="w w-sig"/>
+<text x="330" y="263" class="t ts tc-sig" text-anchor="middle">M3 B</text>
+<polyline points="410,324 230,324" class="w w-sig"/>
+<text x="330" y="319" class="t ts tc-sig" text-anchor="middle">M4 A</text>
+<polyline points="410,352 230,352" class="w w-sig"/>
+<text x="330" y="347" class="t ts tc-sig" text-anchor="middle">M4 B</text>
+<polyline points="410,380 230,380" class="w w-sig"/>
+<text x="330" y="375" class="t ts tc-sig" text-anchor="middle">M5 A</text>
+<polyline points="410,408 230,408" class="w w-sig"/>
+<text x="330" y="403" class="t ts tc-sig" text-anchor="middle">M5 B</text>
+<polyline points="410,464 230,464" class="w w-sig"/>
+<text x="330" y="459" class="t ts tc-sig" text-anchor="middle">M6 A</text>
+<polyline points="410,492 230,492" class="w w-sig"/>
+<text x="330" y="487" class="t ts tc-sig" text-anchor="middle">M6 B</text>
+<rect x="196" y="91" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="118" class="t ts tb" text-anchor="middle">M1</text>
+<rect x="196" y="175" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="202" class="t ts tb" text-anchor="middle">M2</text>
+<rect x="196" y="231" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="258" class="t ts tb" text-anchor="middle">M3</text>
+<rect x="196" y="315" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="342" class="t ts tb" text-anchor="middle">M4</text>
+<rect x="196" y="371" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="398" class="t ts tb" text-anchor="middle">M5</text>
+<rect x="196" y="455" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="482" class="t ts tb" text-anchor="middle">M6</text>
+<polyline points="250,520 250,638" class="w w-gnd"/>
+<line x1="250" y1="638" x2="250" y2="642" class="w w-gnd"/>
+<line x1="241" y1="642" x2="259" y2="642" class="w w-gnd"/>
+<line x1="244" y1="646" x2="256" y2="646" class="w w-gnd"/>
+<line x1="247" y1="650" x2="253" y2="650" class="w w-gnd"/>
+<polyline points="250,520 270,520" class="w w-gnd"/>
+<line x1="270" y1="520" x2="280" y2="520" class="w w-sig"/>
+<line x1="320" y1="520" x2="330" y2="520" class="w w-sig"/>
+<circle cx="280" cy="520" r="2.6" class="box"/>
+<circle cx="320" cy="520" r="2.6" class="box"/>
+<line x1="282" y1="518" x2="318" y2="509" class="w w-ink"/>
+<polyline points="330,520 410,520" class="w w-sig"/>
+<text x="240" y="524" class="t ts" text-anchor="end">claw closed</text>
+<circle cx="250" cy="520" r="3.2" class="f-gnd"/>
+<polyline points="250,548 270,548" class="w w-gnd"/>
+<line x1="270" y1="548" x2="280" y2="548" class="w w-sig"/>
+<line x1="320" y1="548" x2="330" y2="548" class="w w-sig"/>
+<circle cx="280" cy="548" r="2.6" class="box"/>
+<circle cx="320" cy="548" r="2.6" class="box"/>
+<line x1="282" y1="546" x2="318" y2="537" class="w w-ink"/>
+<polyline points="330,548 410,548" class="w w-sig"/>
+<text x="240" y="552" class="t ts" text-anchor="end">clamp 1 closed</text>
+<circle cx="250" cy="548" r="3.2" class="f-gnd"/>
+<polyline points="250,604 270,604" class="w w-gnd"/>
+<line x1="270" y1="604" x2="280" y2="604" class="w w-sig"/>
+<line x1="320" y1="604" x2="330" y2="604" class="w w-sig"/>
+<circle cx="280" cy="604" r="2.6" class="box"/>
+<circle cx="320" cy="604" r="2.6" class="box"/>
+<line x1="282" y1="602" x2="318" y2="593" class="w w-ink"/>
+<polyline points="330,604 410,604" class="w w-sig"/>
+<text x="240" y="608" class="t ts" text-anchor="end">clamp 2 closed</text>
+<circle cx="250" cy="604" r="3.2" class="f-gnd"/>
+<polyline points="250,632 270,632" class="w w-gnd"/>
+<line x1="270" y1="632" x2="280" y2="632" class="w w-sig"/>
+<line x1="320" y1="632" x2="330" y2="632" class="w w-sig"/>
+<circle cx="280" cy="632" r="2.6" class="box"/>
+<circle cx="320" cy="632" r="2.6" class="box"/>
+<line x1="282" y1="630" x2="318" y2="621" class="w w-ink"/>
+<polyline points="330,632 410,632" class="w w-sig"/>
+<text x="240" y="636" class="t ts" text-anchor="end">module seated</text>
+<text x="30" y="684" class="t ts">Switches close to GND with the Pico&#x27;s internal pull-ups on:</text>
+<text x="30" y="699" class="t ts">a closed switch reads 0. This avoids the RP2350-E9 pull-down erratum.</text>
+<polyline points="590,100 640,100" class="w w-5v"/>
+<polygon points="640,100 648,91 745.8,91 745.8,109 648,109" class="box"/>
+<polygon points="640,100 648,91 745.8,91 745.8,109 648,109" fill="none" class="w w-5v" style="stroke-width:1.3"/>
+<text x="651" y="104.5" class="t ts tc-5v tb">USB 5 V ← Pi 5</text>
+<polyline points="590,212 780,212" class="w w-3v"/>
+<polygon points="780,212 788,203 864.8,203 864.8,221 788,221" class="box"/>
+<polygon points="780,212 788,203 864.8,203 864.8,221 788,221" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="791" y="216.5" class="t ts tc-3v tb">+3V3 → S2</text>
+<text x="600" y="206" class="t ts tc-3v">3.3 V out · ≈100 mA of 300 mA</text>
+<text x="600" y="272" class="t ts">spare</text>
+<polyline points="590,296 690,296" class="w w-gnd"/>
+<circle cx="690" cy="212" r="3.2" class="f-3v"/>
+<line x1="690" y1="212" x2="690" y2="239" class="w w-sig"/>
+<polyline points="690,239 696,244 684,249 696,254 684,259 696,264 690,269" class="w w-sig"/>
+<line x1="690" y1="269" x2="690" y2="296" class="w w-sig"/>
+<polyline points="740,254 740,324 590,324" class="w w-sig"/>
+<polyline points="740,254 699,254" class="w w-sig"/>
+<polygon points="699,254 707,257.6 707,250.4" class="f-sig"/>
+<text x="750" y="258" class="t ts">L16 position pot</text>
+<text x="600" y="318" class="t ts tc-sig">ADC1 ← L16 wiper</text>
+<polyline points="590,352 660,352" class="w w-sig"/>
+<polygon points="660,352 668,343 789.2,343 789.2,361 668,361" class="box"/>
+<polygon points="660,352 668,343 789.2,343 789.2,361 668,361" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="671" y="356.5" class="t ts tc-sig tb">VBAT_SENSE ← S2</text>
+<text x="600" y="346" class="t ts tc-sig">ADC0</text>
+<text x="600" y="412" class="t ts">spare</text>
+<text x="600" y="468" class="t ts">spare (UART1 RX)</text>
+<polyline points="590,492 650,492" class="w w-sig"/>
+<polygon points="650,492 658,483 735.5,483 735.5,501 658,501" class="box"/>
+<polygon points="650,492 658,483 735.5,483 735.5,501 658,501" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="661" y="496.5" class="t ts tc-sig tb">STBY → S4</text>
+<polyline points="590,520 680,520" class="w w-sig"/>
+<line x1="680" y1="520" x2="690" y2="520" class="w w-sig"/>
+<line x1="730" y1="520" x2="740" y2="520" class="w w-sig"/>
+<circle cx="690" cy="520" r="2.6" class="box"/>
+<circle cx="730" cy="520" r="2.6" class="box"/>
+<line x1="692" y1="518" x2="728" y2="509" class="w w-ink"/>
+<polyline points="740,520 760,520" class="w w-gnd"/>
+<text x="598" y="514" class="t ts">nose bump R</text>
+<polyline points="590,548 680,548" class="w w-sig"/>
+<line x1="680" y1="548" x2="690" y2="548" class="w w-sig"/>
+<line x1="730" y1="548" x2="740" y2="548" class="w w-sig"/>
+<circle cx="690" cy="548" r="2.6" class="box"/>
+<circle cx="730" cy="548" r="2.6" class="box"/>
+<line x1="692" y1="546" x2="728" y2="537" class="w w-ink"/>
+<polyline points="740,548 760,548" class="w w-gnd"/>
+<text x="598" y="542" class="t ts">nose bump L</text>
+<polyline points="760,520 760,552" class="w w-gnd"/>
+<line x1="760" y1="552" x2="760" y2="556" class="w w-gnd"/>
+<line x1="751" y1="556" x2="769" y2="556" class="w w-gnd"/>
+<line x1="754" y1="560" x2="766" y2="560" class="w w-gnd"/>
+<line x1="757" y1="564" x2="763" y2="564" class="w w-gnd"/>
+<circle cx="760" cy="520" r="3.2" class="f-gnd"/>
+<polyline points="590,604 805,604" class="w w-i2c"/>
+<polyline points="590,632 815,632" class="w w-i2c"/>
+<text x="600" y="598" class="t ts tc-i2c">I2C0 SCL · 400 kHz</text>
+<text x="600" y="626" class="t ts tc-i2c">I2C0 SDA</text>
+<rect x="840" y="440" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="460" class="t tb">PCA9685 #1</text>
+<text x="850" y="477" class="t ts">0x40 · servos, S5</text>
+<polyline points="805,458 840,458" class="w w-i2c"/>
+<circle cx="805" cy="458" r="3.2" class="f-i2c"/>
+<polyline points="815,474 840,474" class="w w-i2c"/>
+<circle cx="815" cy="474" r="3.2" class="f-i2c"/>
+<rect x="840" y="505" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="525" class="t tb">PCA9685 #2</text>
+<text x="850" y="542" class="t ts">0x41 · A0 bridged, S4</text>
+<polyline points="805,523 840,523" class="w w-i2c"/>
+<circle cx="805" cy="523" r="3.2" class="f-i2c"/>
+<polyline points="815,539 840,539" class="w w-i2c"/>
+<circle cx="815" cy="539" r="3.2" class="f-i2c"/>
+<rect x="840" y="570" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="590" class="t tb">BNO085 IMU</text>
+<text x="850" y="607" class="t ts">0x4A · tilt</text>
+<polyline points="805,588 840,588" class="w w-i2c"/>
+<circle cx="805" cy="588" r="3.2" class="f-i2c"/>
+<polyline points="815,604 840,604" class="w w-i2c"/>
+<circle cx="815" cy="604" r="3.2" class="f-i2c"/>
+<rect x="840" y="635" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="655" class="t tb">INA226</text>
+<text x="850" y="672" class="t ts">0x45 · A0, A1 to VS, S2</text>
+<polyline points="805,653 840,653" class="w w-i2c"/>
+<circle cx="805" cy="653" r="3.2" class="f-i2c"/>
+<polyline points="815,669 840,669" class="w w-i2c"/>
+<circle cx="815" cy="669" r="3.2" class="f-i2c"/>
+<polyline points="805,458 805,604" class="w w-i2c"/>
+<polyline points="805,604 805,653" class="w w-i2c"/>
+<circle cx="805" cy="604" r="3.2" class="f-i2c"/>
+<polyline points="815,474 815,669" class="w w-i2c"/>
+<circle cx="815" cy="632" r="3.2" class="f-i2c"/>
+<text x="990" y="706" class="t ts" text-anchor="end">pull-ups on the breakout boards</text>
+</svg></div>
+<div class="nt"><p class="sname">Pico 2 pin map</p><p>GP0 to GP11: six encoders, two pins each, counted by PIO so no counts are missed. Encoders run on 3.3 V so their outputs never exceed the Pico's inputs.</p><p>GP12 to GP15 and GP18/19: switches close to ground with the internal pull-ups on. This sidesteps the RP2350-E9 erratum, which affects inputs that rely on the internal pull-downs.</p><p>GP16/17: one I2C bus for both PCA9685s (0x40, 0x41), the BNO085 (0x4A) and the INA226 (0x45).</p><p>GP20 standby, GP26 battery volts, GP27 L16 position. Spare: GP21 (UART1 RX, ready for the BNO085's UART-RVC mode at 115200 baud), GP22, GP28.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Pico 2 pin map</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S3 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S4</span><h2>Four TB6612 drivers run six wheels and the saddle lift</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 710" width="1000" height="710" role="img" aria-label="Motor drive schematic"><title>Motor drive schematic</title>
+<rect x="30" y="30" width="170" height="400" rx="3" class="box"/>
+<text x="39" y="49" class="t tb">U3 · PCA9685 #2</text>
+<text x="39" y="66" class="t ts">0x41 · ≈1 kHz</text>
+<text x="39" y="81" class="t ts">I2C + 3.3 V from S3</text>
+<text x="194" y="100" class="t ts" text-anchor="end">CH0</text>
+<rect x="200" y="93" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,96 222,96" class="w w-sig"/>
+<polygon points="222,96 230,87 295.4,87 295.4,105 230,105" class="box"/>
+<polygon points="222,96 230,87 295.4,87 295.4,105 230,105" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="100.5" class="t ts tc-sig tb">M1_PWM</text>
+<text x="194" y="120" class="t ts" text-anchor="end">CH1</text>
+<rect x="200" y="113" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,116 222,116" class="w w-sig"/>
+<polygon points="222,116 230,107 297.6,107 297.6,125 230,125" class="box"/>
+<polygon points="222,116 230,107 297.6,107 297.6,125 230,125" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="120.5" class="t ts tc-sig tb">M2_PWM</text>
+<text x="194" y="140" class="t ts" text-anchor="end">CH2</text>
+<rect x="200" y="133" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,136 222,136" class="w w-sig"/>
+<polygon points="222,136 230,127 297.8,127 297.8,145 230,145" class="box"/>
+<polygon points="222,136 230,127 297.8,127 297.8,145 230,145" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="140.5" class="t ts tc-sig tb">M3_PWM</text>
+<text x="194" y="160" class="t ts" text-anchor="end">CH3</text>
+<rect x="200" y="153" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,156 222,156" class="w w-sig"/>
+<polygon points="222,156 230,147 298.2,147 298.2,165 230,165" class="box"/>
+<polygon points="222,156 230,147 298.2,147 298.2,165 230,165" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="160.5" class="t ts tc-sig tb">M4_PWM</text>
+<text x="194" y="180" class="t ts" text-anchor="end">CH4</text>
+<rect x="200" y="173" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,176 222,176" class="w w-sig"/>
+<polygon points="222,176 230,167 297.7,167 297.7,185 230,185" class="box"/>
+<polygon points="222,176 230,167 297.7,167 297.7,185 230,185" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="180.5" class="t ts tc-sig tb">M5_PWM</text>
+<text x="194" y="200" class="t ts" text-anchor="end">CH5</text>
+<rect x="200" y="193" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,196 222,196" class="w w-sig"/>
+<polygon points="222,196 230,187 297.3,187 297.3,205 230,205" class="box"/>
+<polygon points="222,196 230,187 297.3,187 297.3,205 230,205" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="200.5" class="t ts tc-sig tb">M6_PWM</text>
+<text x="194" y="220" class="t ts" text-anchor="end">CH6</text>
+<rect x="200" y="213" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,216 222,216" class="w w-sig"/>
+<polygon points="222,216 230,207 297.5,207 297.5,225 230,225" class="box"/>
+<polygon points="222,216 230,207 297.5,207 297.5,225 230,225" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="220.5" class="t ts tc-sig tb">L16_PWM</text>
+<text x="194" y="240" class="t ts" text-anchor="end">CH7</text>
+<rect x="200" y="233" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,236 222,236" class="w w-sig"/>
+<polygon points="222,236 230,227 284.2,227 284.2,245 230,245" class="box"/>
+<polygon points="222,236 230,227 284.2,227 284.2,245 230,245" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="240.5" class="t ts tc-sig tb">M5_IN1</text>
+<text x="194" y="260" class="t ts" text-anchor="end">CH8</text>
+<rect x="200" y="253" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,256 222,256" class="w w-sig"/>
+<polygon points="222,256 230,247 286.6,247 286.6,265 230,265" class="box"/>
+<polygon points="222,256 230,247 286.6,247 286.6,265 230,265" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="260.5" class="t ts tc-sig tb">M5_IN2</text>
+<text x="194" y="280" class="t ts" text-anchor="end">CH9</text>
+<rect x="200" y="273" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,276 222,276" class="w w-sig"/>
+<polygon points="222,276 230,267 283.8,267 283.8,285 230,285" class="box"/>
+<polygon points="222,276 230,267 283.8,267 283.8,285 230,285" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="280.5" class="t ts tc-sig tb">M6_IN1</text>
+<text x="194" y="300" class="t ts" text-anchor="end">CH10</text>
+<rect x="200" y="293" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,296 222,296" class="w w-sig"/>
+<polygon points="222,296 230,287 286.2,287 286.2,305 230,305" class="box"/>
+<polygon points="222,296 230,287 286.2,287 286.2,305 230,305" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="300.5" class="t ts tc-sig tb">M6_IN2</text>
+<text x="194" y="320" class="t ts" text-anchor="end">CH11</text>
+<rect x="200" y="313" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,316 222,316" class="w w-sig"/>
+<polygon points="222,316 230,307 284,307 284,325 230,325" class="box"/>
+<polygon points="222,316 230,307 284,307 284,325 230,325" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="320.5" class="t ts tc-sig tb">L16_IN1</text>
+<text x="194" y="340" class="t ts" text-anchor="end">CH12</text>
+<rect x="200" y="333" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,336 222,336" class="w w-sig"/>
+<polygon points="222,336 230,327 286.4,327 286.4,345 230,345" class="box"/>
+<polygon points="222,336 230,327 286.4,327 286.4,345 230,345" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="340.5" class="t ts tc-sig tb">L16_IN2</text>
+<text x="194" y="360" class="t ts" text-anchor="end">CH13</text>
+<rect x="200" y="353" width="6" height="6" rx="0" class="f-ink"/>
+<text x="214" y="360" class="t ts">spare</text>
+<text x="194" y="380" class="t ts" text-anchor="end">CH14</text>
+<rect x="200" y="373" width="6" height="6" rx="0" class="f-ink"/>
+<text x="214" y="380" class="t ts">spare</text>
+<text x="194" y="400" class="t ts" text-anchor="end">CH15</text>
+<rect x="200" y="393" width="6" height="6" rx="0" class="f-ink"/>
+<text x="214" y="400" class="t ts">spare</text>
+<rect x="40" y="407" width="153.6" height="15" rx="7" class="f-tag"/>
+<text x="45" y="418" class="t" style="font-size:11px;fill:#a04000">PWM frequency: proposed</text>
+<rect x="30" y="460" width="170" height="240" rx="3" class="box"/>
+<text x="39" y="479" class="t tb">U2 · PCA9685 #1</text>
+<text x="39" y="496" class="t ts">0x40 · 50 Hz</text>
+<text x="39" y="511" class="t ts">CH0–7 servos (S5)</text>
+<text x="39" y="526" class="t ts">CH8–15 fully on/off</text>
+<text x="194" y="549" class="t ts" text-anchor="end">CH8</text>
+<rect x="200" y="542" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,545 222,545" class="w w-sig"/>
+<polygon points="222,545 230,536 281.8,536 281.8,554 230,554" class="box"/>
+<polygon points="222,545 230,536 281.8,536 281.8,554 230,554" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="549.5" class="t ts tc-sig tb">M1_IN1</text>
+<text x="194" y="569" class="t ts" text-anchor="end">CH9</text>
+<rect x="200" y="562" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,565 222,565" class="w w-sig"/>
+<polygon points="222,565 230,556 284.2,556 284.2,574 230,574" class="box"/>
+<polygon points="222,565 230,556 284.2,556 284.2,574 230,574" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="569.5" class="t ts tc-sig tb">M1_IN2</text>
+<text x="194" y="589" class="t ts" text-anchor="end">CH10</text>
+<rect x="200" y="582" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,585 222,585" class="w w-sig"/>
+<polygon points="222,585 230,576 284.1,576 284.1,594 230,594" class="box"/>
+<polygon points="222,585 230,576 284.1,576 284.1,594 230,594" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="589.5" class="t ts tc-sig tb">M2_IN1</text>
+<text x="194" y="609" class="t ts" text-anchor="end">CH11</text>
+<rect x="200" y="602" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,605 222,605" class="w w-sig"/>
+<polygon points="222,605 230,596 286.5,596 286.5,614 230,614" class="box"/>
+<polygon points="222,605 230,596 286.5,596 286.5,614 230,614" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="609.5" class="t ts tc-sig tb">M2_IN2</text>
+<text x="194" y="629" class="t ts" text-anchor="end">CH12</text>
+<rect x="200" y="622" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,625 222,625" class="w w-sig"/>
+<polygon points="222,625 230,616 284.3,616 284.3,634 230,634" class="box"/>
+<polygon points="222,625 230,616 284.3,616 284.3,634 230,634" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="629.5" class="t ts tc-sig tb">M3_IN1</text>
+<text x="194" y="649" class="t ts" text-anchor="end">CH13</text>
+<rect x="200" y="642" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,645 222,645" class="w w-sig"/>
+<polygon points="222,645 230,636 286.7,636 286.7,654 230,654" class="box"/>
+<polygon points="222,645 230,636 286.7,636 286.7,654 230,654" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="649.5" class="t ts tc-sig tb">M3_IN2</text>
+<text x="194" y="669" class="t ts" text-anchor="end">CH14</text>
+<rect x="200" y="662" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,665 222,665" class="w w-sig"/>
+<polygon points="222,665 230,656 284.6,656 284.6,674 230,674" class="box"/>
+<polygon points="222,665 230,656 284.6,656 284.6,674 230,674" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="669.5" class="t ts tc-sig tb">M4_IN1</text>
+<text x="194" y="689" class="t ts" text-anchor="end">CH15</text>
+<rect x="200" y="682" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,685 222,685" class="w w-sig"/>
+<polygon points="222,685 230,676 287,676 287,694 230,694" class="box"/>
+<polygon points="222,685 230,676 287,676 287,694 230,694" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="689.5" class="t ts tc-sig tb">M4_IN2</text>
+<rect x="420" y="20" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="39" class="t tb">DRV1 · TB6612</text>
+<text x="426" y="64" class="t ts">AIN1</text>
+<polyline points="420,60 402,60" class="w w-sig"/>
+<polygon points="402,60 394,51 342.2,51 342.2,69 394,69" class="box"/>
+<polygon points="402,60 394,51 342.2,51 342.2,69 394,69" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="349.2" y="64.5" class="t ts tc-sig tb">M1_IN1</text>
+<text x="426" y="80" class="t ts">AIN2</text>
+<polyline points="420,76 402,76" class="w w-sig"/>
+<polygon points="402,76 394,67 339.8,67 339.8,85 394,85" class="box"/>
+<polygon points="402,76 394,67 339.8,67 339.8,85 394,85" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.8" y="80.5" class="t ts tc-sig tb">M1_IN2</text>
+<text x="426" y="96" class="t ts">PWMA</text>
+<polyline points="420,92 402,92" class="w w-sig"/>
+<polygon points="402,92 394,83 328.6,83 328.6,101 394,101" class="box"/>
+<polygon points="402,92 394,83 328.6,83 328.6,101 394,101" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="335.6" y="96.5" class="t ts tc-sig tb">M1_PWM</text>
+<text x="426" y="112" class="t ts">BIN1</text>
+<polyline points="420,108 402,108" class="w w-sig"/>
+<polygon points="402,108 394,99 339.9,99 339.9,117 394,117" class="box"/>
+<polygon points="402,108 394,99 339.9,99 339.9,117 394,117" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.9" y="112.5" class="t ts tc-sig tb">M2_IN1</text>
+<text x="426" y="128" class="t ts">BIN2</text>
+<polyline points="420,124 402,124" class="w w-sig"/>
+<polygon points="402,124 394,115 337.5,115 337.5,133 394,133" class="box"/>
+<polygon points="402,124 394,115 337.5,115 337.5,133 394,133" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.5" y="128.5" class="t ts tc-sig tb">M2_IN2</text>
+<text x="426" y="144" class="t ts">PWMB</text>
+<polyline points="420,140 402,140" class="w w-sig"/>
+<polygon points="402,140 394,131 326.4,131 326.4,149 394,149" class="box"/>
+<polygon points="402,140 394,131 326.4,131 326.4,149 394,149" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.4" y="144.5" class="t ts tc-sig tb">M2_PWM</text>
+<text x="426" y="160" class="t ts">STBY</text>
+<polyline points="420,156 402,156" class="w w-sig"/>
+<polygon points="402,156 394,147 349.8,147 349.8,165 394,165" class="box"/>
+<polygon points="402,156 394,147 349.8,147 349.8,165 394,165" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="160.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="64" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="80" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="106" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="122" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="142" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="158" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="174" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,138 590,138" class="w w-pwr"/>
+<polygon points="590,138 598,129 667.2,129 667.2,147 598,147" class="box"/>
+<polygon points="590,138 598,129 667.2,129 667.2,147 598,147" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="142.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,154 590,154" class="w w-3v"/>
+<polygon points="590,154 598,145 642,145 642,163 598,163" class="box"/>
+<polygon points="590,154 598,145 642,145 642,163 598,163" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="158.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,170 574,170" class="w w-gnd"/>
+<line x1="574" y1="170" x2="574" y2="173" class="w w-gnd"/>
+<line x1="565" y1="173" x2="583" y2="173" class="w w-gnd"/>
+<line x1="568" y1="177" x2="580" y2="177" class="w w-gnd"/>
+<line x1="571" y1="181" x2="577" y2="181" class="w w-gnd"/>
+<polyline points="560,60 635,60" class="w w-mot"/>
+<polyline points="560,76 635,76" class="w w-mot"/>
+<circle cx="650" cy="68" r="15" class="box"/>
+<text x="650" y="73" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="66" class="t tb">M1 · left front</text>
+<text x="673" y="82" class="t ts">enc → GP0/1</text>
+<polyline points="560,102 635,102" class="w w-mot"/>
+<polyline points="560,118 635,118" class="w w-mot"/>
+<circle cx="650" cy="110" r="15" class="box"/>
+<text x="650" y="115" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="108" class="t tb">M2 · left middle</text>
+<text x="673" y="124" class="t ts">enc → GP2/3</text>
+<rect x="420" y="190" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="209" class="t tb">DRV2 · TB6612</text>
+<text x="426" y="234" class="t ts">AIN1</text>
+<polyline points="420,230 402,230" class="w w-sig"/>
+<polygon points="402,230 394,221 339.7,221 339.7,239 394,239" class="box"/>
+<polygon points="402,230 394,221 339.7,221 339.7,239 394,239" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.7" y="234.5" class="t ts tc-sig tb">M3_IN1</text>
+<text x="426" y="250" class="t ts">AIN2</text>
+<polyline points="420,246 402,246" class="w w-sig"/>
+<polygon points="402,246 394,237 337.3,237 337.3,255 394,255" class="box"/>
+<polygon points="402,246 394,237 337.3,237 337.3,255 394,255" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.3" y="250.5" class="t ts tc-sig tb">M3_IN2</text>
+<text x="426" y="266" class="t ts">PWMA</text>
+<polyline points="420,262 402,262" class="w w-sig"/>
+<polygon points="402,262 394,253 326.2,253 326.2,271 394,271" class="box"/>
+<polygon points="402,262 394,253 326.2,253 326.2,271 394,271" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.2" y="266.5" class="t ts tc-sig tb">M3_PWM</text>
+<text x="426" y="282" class="t ts">BIN1</text>
+<polyline points="420,278 402,278" class="w w-sig"/>
+<polygon points="402,278 394,269 339.4,269 339.4,287 394,287" class="box"/>
+<polygon points="402,278 394,269 339.4,269 339.4,287 394,287" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.4" y="282.5" class="t ts tc-sig tb">M4_IN1</text>
+<text x="426" y="298" class="t ts">BIN2</text>
+<polyline points="420,294 402,294" class="w w-sig"/>
+<polygon points="402,294 394,285 337,285 337,303 394,303" class="box"/>
+<polygon points="402,294 394,285 337,285 337,303 394,303" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344" y="298.5" class="t ts tc-sig tb">M4_IN2</text>
+<text x="426" y="314" class="t ts">PWMB</text>
+<polyline points="420,310 402,310" class="w w-sig"/>
+<polygon points="402,310 394,301 325.8,301 325.8,319 394,319" class="box"/>
+<polygon points="402,310 394,301 325.8,301 325.8,319 394,319" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="332.8" y="314.5" class="t ts tc-sig tb">M4_PWM</text>
+<text x="426" y="330" class="t ts">STBY</text>
+<polyline points="420,326 402,326" class="w w-sig"/>
+<polygon points="402,326 394,317 349.8,317 349.8,335 394,335" class="box"/>
+<polygon points="402,326 394,317 349.8,317 349.8,335 394,335" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="330.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="234" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="250" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="276" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="292" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="312" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="328" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="344" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,308 590,308" class="w w-pwr"/>
+<polygon points="590,308 598,299 667.2,299 667.2,317 598,317" class="box"/>
+<polygon points="590,308 598,299 667.2,299 667.2,317 598,317" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="312.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,324 590,324" class="w w-3v"/>
+<polygon points="590,324 598,315 642,315 642,333 598,333" class="box"/>
+<polygon points="590,324 598,315 642,315 642,333 598,333" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="328.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,340 574,340" class="w w-gnd"/>
+<line x1="574" y1="340" x2="574" y2="343" class="w w-gnd"/>
+<line x1="565" y1="343" x2="583" y2="343" class="w w-gnd"/>
+<line x1="568" y1="347" x2="580" y2="347" class="w w-gnd"/>
+<line x1="571" y1="351" x2="577" y2="351" class="w w-gnd"/>
+<polyline points="560,230 635,230" class="w w-mot"/>
+<polyline points="560,246 635,246" class="w w-mot"/>
+<circle cx="650" cy="238" r="15" class="box"/>
+<text x="650" y="243" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="236" class="t tb">M3 · left rear</text>
+<text x="673" y="252" class="t ts">enc → GP4/5</text>
+<polyline points="560,272 635,272" class="w w-mot"/>
+<polyline points="560,288 635,288" class="w w-mot"/>
+<circle cx="650" cy="280" r="15" class="box"/>
+<text x="650" y="285" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="278" class="t tb">M4 · right front</text>
+<text x="673" y="294" class="t ts">enc → GP6/7</text>
+<rect x="420" y="360" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="379" class="t tb">DRV3 · TB6612</text>
+<text x="426" y="404" class="t ts">AIN1</text>
+<polyline points="420,400 402,400" class="w w-sig"/>
+<polygon points="402,400 394,391 339.8,391 339.8,409 394,409" class="box"/>
+<polygon points="402,400 394,391 339.8,391 339.8,409 394,409" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.8" y="404.5" class="t ts tc-sig tb">M5_IN1</text>
+<text x="426" y="420" class="t ts">AIN2</text>
+<polyline points="420,416 402,416" class="w w-sig"/>
+<polygon points="402,416 394,407 337.4,407 337.4,425 394,425" class="box"/>
+<polygon points="402,416 394,407 337.4,407 337.4,425 394,425" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.4" y="420.5" class="t ts tc-sig tb">M5_IN2</text>
+<text x="426" y="436" class="t ts">PWMA</text>
+<polyline points="420,432 402,432" class="w w-sig"/>
+<polygon points="402,432 394,423 326.3,423 326.3,441 394,441" class="box"/>
+<polygon points="402,432 394,423 326.3,423 326.3,441 394,441" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.3" y="436.5" class="t ts tc-sig tb">M5_PWM</text>
+<text x="426" y="452" class="t ts">BIN1</text>
+<polyline points="420,448 402,448" class="w w-sig"/>
+<polygon points="402,448 394,439 340.2,439 340.2,457 394,457" class="box"/>
+<polygon points="402,448 394,439 340.2,439 340.2,457 394,457" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="347.2" y="452.5" class="t ts tc-sig tb">M6_IN1</text>
+<text x="426" y="468" class="t ts">BIN2</text>
+<polyline points="420,464 402,464" class="w w-sig"/>
+<polygon points="402,464 394,455 337.8,455 337.8,473 394,473" class="box"/>
+<polygon points="402,464 394,455 337.8,455 337.8,473 394,473" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.8" y="468.5" class="t ts tc-sig tb">M6_IN2</text>
+<text x="426" y="484" class="t ts">PWMB</text>
+<polyline points="420,480 402,480" class="w w-sig"/>
+<polygon points="402,480 394,471 326.7,471 326.7,489 394,489" class="box"/>
+<polygon points="402,480 394,471 326.7,471 326.7,489 394,489" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.7" y="484.5" class="t ts tc-sig tb">M6_PWM</text>
+<text x="426" y="500" class="t ts">STBY</text>
+<polyline points="420,496 402,496" class="w w-sig"/>
+<polygon points="402,496 394,487 349.8,487 349.8,505 394,505" class="box"/>
+<polygon points="402,496 394,487 349.8,487 349.8,505 394,505" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="500.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="404" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="420" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="446" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="462" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="482" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="498" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="514" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,478 590,478" class="w w-pwr"/>
+<polygon points="590,478 598,469 667.2,469 667.2,487 598,487" class="box"/>
+<polygon points="590,478 598,469 667.2,469 667.2,487 598,487" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="482.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,494 590,494" class="w w-3v"/>
+<polygon points="590,494 598,485 642,485 642,503 598,503" class="box"/>
+<polygon points="590,494 598,485 642,485 642,503 598,503" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="498.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,510 574,510" class="w w-gnd"/>
+<line x1="574" y1="510" x2="574" y2="513" class="w w-gnd"/>
+<line x1="565" y1="513" x2="583" y2="513" class="w w-gnd"/>
+<line x1="568" y1="517" x2="580" y2="517" class="w w-gnd"/>
+<line x1="571" y1="521" x2="577" y2="521" class="w w-gnd"/>
+<polyline points="560,400 635,400" class="w w-mot"/>
+<polyline points="560,416 635,416" class="w w-mot"/>
+<circle cx="650" cy="408" r="15" class="box"/>
+<text x="650" y="413" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="406" class="t tb">M5 · right middle</text>
+<text x="673" y="422" class="t ts">enc → GP8/9</text>
+<polyline points="560,442 635,442" class="w w-mot"/>
+<polyline points="560,458 635,458" class="w w-mot"/>
+<circle cx="650" cy="450" r="15" class="box"/>
+<text x="650" y="455" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="448" class="t tb">M6 · right rear</text>
+<text x="673" y="464" class="t ts">enc → GP10/11</text>
+<rect x="420" y="530" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="549" class="t tb">DRV4 · TB6612</text>
+<text x="426" y="574" class="t ts">AIN1</text>
+<polyline points="420,570 402,570" class="w w-sig"/>
+<polygon points="402,570 394,561 340,561 340,579 394,579" class="box"/>
+<polygon points="402,570 394,561 340,561 340,579 394,579" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="347" y="574.5" class="t ts tc-sig tb">L16_IN1</text>
+<text x="426" y="590" class="t ts">AIN2</text>
+<polyline points="420,586 402,586" class="w w-sig"/>
+<polygon points="402,586 394,577 337.6,577 337.6,595 394,595" class="box"/>
+<polygon points="402,586 394,577 337.6,577 337.6,595 394,595" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.6" y="590.5" class="t ts tc-sig tb">L16_IN2</text>
+<text x="426" y="606" class="t ts">PWMA</text>
+<polyline points="420,602 402,602" class="w w-sig"/>
+<polygon points="402,602 394,593 326.5,593 326.5,611 394,611" class="box"/>
+<polygon points="402,602 394,593 326.5,593 326.5,611 394,611" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.5" y="606.5" class="t ts tc-sig tb">L16_PWM</text>
+<text x="426" y="622" class="t ts">BIN1</text>
+<text x="426" y="638" class="t ts">BIN2</text>
+<text x="426" y="654" class="t ts">PWMB</text>
+<text x="426" y="670" class="t ts">STBY</text>
+<polyline points="420,666 402,666" class="w w-sig"/>
+<polygon points="402,666 394,657 349.8,657 349.8,675 394,675" class="box"/>
+<polygon points="402,666 394,657 349.8,657 349.8,675 394,675" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="670.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="574" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="590" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="616" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="632" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="652" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="668" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="684" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,648 590,648" class="w w-pwr"/>
+<polygon points="590,648 598,639 667.2,639 667.2,657 598,657" class="box"/>
+<polygon points="590,648 598,639 667.2,639 667.2,657 598,657" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="652.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,664 590,664" class="w w-3v"/>
+<polygon points="590,664 598,655 642,655 642,673 598,673" class="box"/>
+<polygon points="590,664 598,655 642,655 642,673 598,673" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="668.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,680 574,680" class="w w-gnd"/>
+<line x1="574" y1="680" x2="574" y2="683" class="w w-gnd"/>
+<line x1="565" y1="683" x2="583" y2="683" class="w w-gnd"/>
+<line x1="568" y1="687" x2="580" y2="687" class="w w-gnd"/>
+<line x1="571" y1="691" x2="577" y2="691" class="w w-gnd"/>
+<polyline points="560,570 620,570" class="w w-mot"/>
+<polyline points="560,586 620,586" class="w w-mot"/>
+<rect x="620" y="562" width="110" height="32" rx="3" class="f-body"/>
+<rect x="730" y="574" width="30" height="8" rx="2" class="f-metal"/>
+<text x="675" y="583" class="t tb" text-anchor="middle">L16 · 12 V</text>
+<text x="620" y="612" class="t ts">saddle lift · pot → GP27 (S3)</text>
+<text x="568" y="624" class="t ts">spare</text>
+<text x="820" y="30" class="t ts tb">Wheel numbers (top view)</text>
+<rect x="856" y="60" width="100" height="170" rx="8" class="f-body"/>
+<rect x="840" y="72" width="14" height="32" rx="3" class="f-wheel"/>
+<rect x="958" y="72" width="14" height="32" rx="3" class="f-wheel"/>
+<text x="862" y="93" class="t ts tb">M1</text>
+<text x="950" y="93" class="t ts tb" text-anchor="end">M4</text>
+<rect x="840" y="134" width="14" height="32" rx="3" class="f-wheel"/>
+<rect x="958" y="134" width="14" height="32" rx="3" class="f-wheel"/>
+<text x="862" y="155" class="t ts tb">M2</text>
+<text x="950" y="155" class="t ts tb" text-anchor="end">M5</text>
+<rect x="840" y="196" width="14" height="32" rx="3" class="f-wheel"/>
+<rect x="958" y="196" width="14" height="32" rx="3" class="f-wheel"/>
+<text x="862" y="217" class="t ts tb">M3</text>
+<text x="950" y="217" class="t ts tb" text-anchor="end">M6</text>
+<polygon points="906,46 902,55 910,55" class="f-ink"/>
+<line x1="906" y1="58" x2="906" y2="46" class="w w-ink"/>
+<text x="914" y="52" class="t ts">front</text>
+<text x="820" y="278" class="t ts tb">STBY net (GP20 → DRV1–4)</text>
+<polyline points="830,300 980,300" class="w w-sig"/>
+<circle cx="900" cy="300" r="3.2" class="f-sig"/>
+<line x1="900" y1="300" x2="900" y2="313" class="w w-sig"/>
+<polyline points="900,313 906,318 894,323 906,328 894,333 906,338 900,343" class="w w-sig"/>
+<line x1="900" y1="343" x2="900" y2="356" class="w w-sig"/>
+<text x="910" y="332" class="t ts">10 kΩ</text>
+<line x1="900" y1="356" x2="900" y2="360" class="w w-gnd"/>
+<line x1="891" y1="360" x2="909" y2="360" class="w w-gnd"/>
+<line x1="894" y1="364" x2="906" y2="364" class="w w-gnd"/>
+<line x1="897" y1="368" x2="903" y2="368" class="w w-gnd"/>
+<rect x="830" y="381" width="122.1" height="15" rx="7" class="f-tag"/>
+<text x="835" y="392" class="t" style="font-size:11px;fill:#a04000">pull-down: proposed</text>
+<text x="820" y="414" class="t ts">holds every driver off while</text>
+<text x="820" y="429" class="t ts">the Pico boots or resets</text>
+<text x="820" y="476" class="t ts tb">TB6612, per channel</text>
+<text x="825" y="498" class="t ts tb">IN1</text>
+<text x="860" y="498" class="t ts tb">IN2</text>
+<text x="897" y="498" class="t ts tb">PWM</text>
+<text x="940" y="498" class="t ts tb">Out</text>
+<line x1="820" y1="504" x2="992" y2="504" class="w w-thin"/>
+<text x="825" y="522" class="t ts">H</text>
+<text x="860" y="522" class="t ts">L</text>
+<text x="897" y="522" class="t ts">PWM</text>
+<text x="940" y="522" class="t ts">forward</text>
+<text x="825" y="541" class="t ts">L</text>
+<text x="860" y="541" class="t ts">H</text>
+<text x="897" y="541" class="t ts">PWM</text>
+<text x="940" y="541" class="t ts">reverse</text>
+<text x="825" y="560" class="t ts">H</text>
+<text x="860" y="560" class="t ts">H</text>
+<text x="897" y="560" class="t ts">any</text>
+<text x="940" y="560" class="t ts">brake</text>
+<text x="825" y="579" class="t ts">L</text>
+<text x="860" y="579" class="t ts">L</text>
+<text x="897" y="579" class="t ts">H</text>
+<text x="940" y="579" class="t ts">coast</text>
+<text x="825" y="598" class="t ts">STBY</text>
+<text x="860" y="598" class="t ts">low</text>
+<text x="897" y="598" class="t ts"></text>
+<text x="940" y="598" class="t ts">all off</text>
+<text x="820" y="630" class="t ts">PWM low between pulses</text>
+<text x="820" y="645" class="t ts">= brief brake (datasheet)</text>
+</svg></div>
+<div class="nt"><p class="sname">Motor drives</p><p>PCA9685 #2 (0x41, ≈ 1 kHz) makes the seven speed signals. Direction pins come from spare channels on both boards, set fully on or off.</p><p>TB6612 per channel: 1.2 A average, 3.2 A peak; supply 2.5 to 13.5 V.</p><p>Wheels M1 to M3 on the left and M4 to M6 on the right, front to rear. 12 V, 105 rpm gearmotors with encoders.</p><p>DRV4 drives the 12 V Actuonix L16 on channel A; its pot reads back on GP27.</p><p>A 10 kΩ pull-down on STBY keeps every driver off while the Pico boots or resets.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Motor drives</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S4 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S5</span><h2>Eight servos share one 6 V, 20 A rail; all stalled at once they draw ≈ 16.6 A</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" role="img" aria-label="Servo schematic"><title>Servo schematic</title>
+<rect x="40" y="40" width="200" height="470" rx="3" class="box"/>
+<text x="49" y="59" class="t tb">U2 · PCA9685 #1</text>
+<text x="49" y="76" class="t ts">0x40 · 50 Hz</text>
+<text x="49" y="91" class="t ts">SDA, SCL ← S3</text>
+<text x="49" y="106" class="t ts">VCC ← +3V3</text>
+<text x="49" y="121" class="t ts">OE → GND (on)</text>
+<text x="50" y="490" class="t ts tc-sig tb">CH8–15 → S4</text>
+<text x="234" y="104" class="t ts" text-anchor="end">CH0</text>
+<rect x="240" y="97" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,100 530,100" class="w w-sig"/>
+<polyline points="480,110 530,110" class="w w-6v"/>
+<circle cx="480" cy="110" r="3.2" class="f-6v"/>
+<polyline points="495,120 530,120" class="w w-gnd"/>
+<circle cx="495" cy="120" r="3.2" class="f-gnd"/>
+<rect x="530" y="90" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="110" r="7" class="f-metal"/>
+<polyline points="588,110 588,93" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="114" class="t tb" text-anchor="middle">S0</text>
+<text x="615" y="108" class="t tb">S0 · turret (base)</text>
+<text x="615" y="124" class="t ts">on lazy Susan bearing</text>
+<text x="234" y="156" class="t ts" text-anchor="end">CH1</text>
+<rect x="240" y="149" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,152 530,152" class="w w-sig"/>
+<polyline points="480,162 530,162" class="w w-6v"/>
+<circle cx="480" cy="162" r="3.2" class="f-6v"/>
+<polyline points="495,172 530,172" class="w w-gnd"/>
+<circle cx="495" cy="172" r="3.2" class="f-gnd"/>
+<rect x="530" y="142" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="162" r="7" class="f-metal"/>
+<polyline points="588,162 588,145" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="166" class="t tb" text-anchor="middle">S1</text>
+<text x="615" y="166" class="t tb">S1 · shoulder</text>
+<text x="234" y="208" class="t ts" text-anchor="end">CH2</text>
+<rect x="240" y="201" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,204 530,204" class="w w-sig"/>
+<polyline points="480,214 530,214" class="w w-6v"/>
+<circle cx="480" cy="214" r="3.2" class="f-6v"/>
+<polyline points="495,224 530,224" class="w w-gnd"/>
+<circle cx="495" cy="224" r="3.2" class="f-gnd"/>
+<rect x="530" y="194" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="214" r="7" class="f-metal"/>
+<polyline points="588,214 588,197" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="218" class="t tb" text-anchor="middle">S2</text>
+<text x="615" y="218" class="t tb">S2 · elbow</text>
+<text x="234" y="260" class="t ts" text-anchor="end">CH3</text>
+<rect x="240" y="253" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,256 530,256" class="w w-sig"/>
+<polyline points="480,266 530,266" class="w w-6v"/>
+<circle cx="480" cy="266" r="3.2" class="f-6v"/>
+<polyline points="495,276 530,276" class="w w-gnd"/>
+<circle cx="495" cy="276" r="3.2" class="f-gnd"/>
+<rect x="530" y="246" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="266" r="7" class="f-metal"/>
+<polyline points="588,266 588,249" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="270" class="t tb" text-anchor="middle">S3</text>
+<text x="615" y="270" class="t tb">S3 · wrist</text>
+<text x="234" y="312" class="t ts" text-anchor="end">CH4</text>
+<rect x="240" y="305" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,308 530,308" class="w w-sig"/>
+<polyline points="480,318 530,318" class="w w-6v"/>
+<circle cx="480" cy="318" r="3.2" class="f-6v"/>
+<polyline points="495,328 530,328" class="w w-gnd"/>
+<circle cx="495" cy="328" r="3.2" class="f-gnd"/>
+<rect x="530" y="298" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="318" r="7" class="f-metal"/>
+<polyline points="588,318 588,301" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="322" class="t tb" text-anchor="middle">S4</text>
+<text x="615" y="316" class="t tb">S4 · claw</text>
+<text x="615" y="332" class="t ts">closed switch → GP12</text>
+<text x="234" y="364" class="t ts" text-anchor="end">CH5</text>
+<rect x="240" y="357" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,360 530,360" class="w w-sig"/>
+<polyline points="480,370 530,370" class="w w-6v"/>
+<circle cx="480" cy="370" r="3.2" class="f-6v"/>
+<polyline points="495,380 530,380" class="w w-gnd"/>
+<circle cx="495" cy="380" r="3.2" class="f-gnd"/>
+<rect x="530" y="350" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="370" r="7" class="f-metal"/>
+<polyline points="588,370 588,353" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="374" class="t tb" text-anchor="middle">S5</text>
+<text x="615" y="368" class="t tb">S5 · clamp 1</text>
+<text x="615" y="384" class="t ts">closed switch → GP13</text>
+<text x="234" y="416" class="t ts" text-anchor="end">CH6</text>
+<rect x="240" y="409" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,412 530,412" class="w w-sig"/>
+<polyline points="480,422 530,422" class="w w-6v"/>
+<circle cx="480" cy="422" r="3.2" class="f-6v"/>
+<polyline points="495,432 530,432" class="w w-gnd"/>
+<circle cx="495" cy="432" r="3.2" class="f-gnd"/>
+<rect x="530" y="402" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="422" r="7" class="f-metal"/>
+<polyline points="588,422 588,405" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="426" class="t tb" text-anchor="middle">S6</text>
+<text x="615" y="420" class="t tb">S6 · clamp 2</text>
+<text x="615" y="436" class="t ts">closed switch → GP14</text>
+<text x="234" y="468" class="t ts" text-anchor="end">CH7</text>
+<rect x="240" y="461" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,464 530,464" class="w w-sig"/>
+<polyline points="480,474 530,474" class="w w-6v"/>
+<circle cx="480" cy="474" r="3.2" class="f-6v"/>
+<polyline points="495,484 530,484" class="w w-gnd"/>
+<circle cx="495" cy="484" r="3.2" class="f-gnd"/>
+<rect x="530" y="454" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="474" r="7" class="f-metal"/>
+<polyline points="588,474 588,457" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="478" class="t tb" text-anchor="middle">S7</text>
+<text x="615" y="472" class="t tb">S7 · balance rack</text>
+<text x="615" y="488" class="t ts">or spare</text>
+<text x="470" y="74" class="t ts tc-6v tb" text-anchor="end">+6 V</text>
+<text x="500" y="74" class="t ts tb">GND</text>
+<polyline points="480,110 480,620 470,620" class="w w-6v"/>
+<polyline points="495,120 495,652 470,652" class="w w-gnd"/>
+<line x1="495" y1="652" x2="495" y2="658" class="w w-gnd"/>
+<line x1="486" y1="658" x2="504" y2="658" class="w w-gnd"/>
+<line x1="489" y1="662" x2="501" y2="662" class="w w-gnd"/>
+<line x1="492" y1="666" x2="498" y2="666" class="w w-gnd"/>
+<polyline points="480,560 440,560" class="w w-6v"/>
+<circle cx="480" cy="560" r="3.2" class="f-6v"/>
+<line x1="440" y1="560" x2="440" y2="572" class="w w-6v"/>
+<line x1="430" y1="572" x2="450" y2="572" class="w w-ink"/>
+<path d="M430,580 Q440,575 450,580" class="w w-ink"/>
+<line x1="440" y1="579" x2="440" y2="585" class="w w-gnd"/>
+<line x1="431" y1="585" x2="449" y2="585" class="w w-gnd"/>
+<line x1="434" y1="589" x2="446" y2="589" class="w w-gnd"/>
+<line x1="437" y1="593" x2="443" y2="593" class="w w-gnd"/>
+<text x="434" y="572" class="t ts" text-anchor="end">C2 1000 µF</text>
+<rect x="290" y="598" width="180" height="70" rx="3" class="box"/>
+<text x="299" y="617" class="t tb">U7 · 6 V buck</text>
+<text x="299" y="634" class="t ts">20 A · 14 AWG out</text>
+<polyline points="290,633 270,633" class="w w-pwr"/>
+<polygon points="270,633 262,624 192.8,624 192.8,642 262,642" class="box"/>
+<polygon points="270,633 262,624 192.8,624 192.8,642 262,642" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="199.8" y="637.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<rect x="540" y="533" width="215.1" height="15" rx="7" class="f-tag"/>
+<text x="545" y="544" class="t" style="font-size:11px;fill:#a04000">servo roles: proposed, match firmware</text>
+<text x="790" y="40" class="t ts tb">Arm joints (schematic)</text>
+<rect x="800" y="250" width="90" height="14" rx="2" class="f-ply"/>
+<rect x="815" y="236" width="60" height="14" rx="3" class="f-metal"/>
+<text x="895" y="248" class="t ts">lazy Susan</text>
+<text x="895" y="262" class="t ts">bearing</text>
+<polyline points="845,236 845,222" fill="none" stroke="#14181f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="845,222 845,160 925,120 965,160" fill="none" stroke="#c9d0d9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="845,222 845,160 925,120 965,160" fill="none" stroke="#14181f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="845" cy="222" r="8" class="box"/>
+<circle cx="845" cy="160" r="8" class="box"/>
+<circle cx="925" cy="120" r="8" class="box"/>
+<circle cx="965" cy="160" r="8" class="box"/>
+<text x="830" y="226" class="t ts tb" text-anchor="end">S0</text>
+<text x="830" y="164" class="t ts tb" text-anchor="end">S1</text>
+<text x="925" y="104" class="t ts tb" text-anchor="middle">S2</text>
+<text x="980" y="152" class="t ts tb">S3</text>
+<polyline points="965,168 958,196" fill="none" stroke="#e8710a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="965,168 976,194" fill="none" stroke="#e8710a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="978" y="210" class="t ts tb">S4</text>
+<text x="790" y="300" class="t ts">camera rides on the turret</text>
+<text x="790" y="340" class="t ts tb">Saddle clamps (front view)</text>
+<polyline points="861,482.8 814.9,550.2" fill="none" stroke="#5f6b7a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="811.1" y="550.2" width="7.5" height="2.2" rx="1" class="f-metal"/>
+<polyline points="909,482.8 955.1,550.2" fill="none" stroke="#5f6b7a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="951.4" y="550.2" width="7.5" height="2.2" rx="1" class="f-metal"/>
+<rect x="826.1" y="530.8" width="9.8" height="29.2" rx="1.9" class="f-wheel"/>
+<rect x="835.9" y="520.2" width="1.9" height="4.5" rx="0" class="f-metal"/>
+<rect x="934.1" y="530.8" width="9.8" height="29.2" rx="1.9" class="f-wheel"/>
+<rect x="932.2" y="520.2" width="1.9" height="4.5" rx="0" class="f-metal"/>
+<rect x="837.8" y="510.5" width="94.5" height="17.2" rx="3" class="f-body"/>
+<rect x="862.5" y="490.2" width="45" height="20.3" rx="1.5" class="f-metal"/>
+<circle cx="885" cy="460.2" r="30" class="f-mod"/>
+<circle cx="885" cy="460.2" r="25.5" class="w w-thin"/>
+<polyline points="863.2,490.2 854.2,478.2 858,462.5" fill="none" stroke="#e8710a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="906.8,490.2 915.8,478.2 912,462.5" fill="none" stroke="#e8710a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="925" y1="452" x2="960" y2="420" class="w w-dim"/>
+<circle cx="925" cy="452" r="2.2" class="f-dim"/>
+<text x="964" y="424" class="t ts tb halo">S6</text>
+<line x1="845" y1="452" x2="812" y2="420" class="w w-dim"/>
+<circle cx="845" cy="452" r="2.2" class="f-dim"/>
+<text x="808" y="424" class="t ts tb halo" text-anchor="end">S5</text>
+<rect x="780" y="590" width="210" height="84" rx="3" class="boxt"/>
+<text x="790" y="612" class="t ts tb">Worst case: all 8 stalled</text>
+<text x="790" y="628" class="t ts">≈ 16.6 A, under the 20 A</text>
+<text x="790" y="644" class="t ts">converter (Nov 16 check)</text>
+</svg></div>
+<div class="nt"><p class="sname">Servos, arm and clamps</p><p>PCA9685 #1 (0x40) runs at 50 Hz for the servos on CH0 to CH7.</p><p>The turret sits on a lazy Susan bearing so the arm's tipping load doesn't bend the servo shaft. The Pi camera rides on the turret.</p><p>Clamps S5 and S6 hold the module on the saddle. Their switches (GP13, GP14) must read closed before the rover drives off.</p><p>C2 (1000 µF) on the rail absorbs servo start-up surges.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Servos, arm and clamps</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S5 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S6</span><h2>The Pi 5 uses all four USB ports, so setup and override run over Wi-Fi</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 100 1000 540" width="1000" height="540" role="img" aria-label="Pi 5, cameras and radios"><title>Pi 5, cameras and radios</title>
+<rect x="330" y="120" width="300" height="240" rx="10" class="f-body"/>
+<text x="348" y="146" class="t tb">U9 · Raspberry Pi 5</text>
+<text x="348" y="163" class="t ts">Raspberry Pi OS 64-bit, SSH</text>
+<circle cx="400" cy="182" r="2.2" class="f-ink"/>
+<circle cx="400" cy="191" r="2.2" class="f-ink"/>
+<circle cx="410" cy="182" r="2.2" class="f-ink"/>
+<circle cx="410" cy="191" r="2.2" class="f-ink"/>
+<circle cx="420" cy="182" r="2.2" class="f-ink"/>
+<circle cx="420" cy="191" r="2.2" class="f-ink"/>
+<circle cx="430" cy="182" r="2.2" class="f-ink"/>
+<circle cx="430" cy="191" r="2.2" class="f-ink"/>
+<circle cx="440" cy="182" r="2.2" class="f-ink"/>
+<circle cx="440" cy="191" r="2.2" class="f-ink"/>
+<circle cx="450" cy="182" r="2.2" class="f-ink"/>
+<circle cx="450" cy="191" r="2.2" class="f-ink"/>
+<circle cx="460" cy="182" r="2.2" class="f-ink"/>
+<circle cx="460" cy="191" r="2.2" class="f-ink"/>
+<circle cx="470" cy="182" r="2.2" class="f-ink"/>
+<circle cx="470" cy="191" r="2.2" class="f-ink"/>
+<circle cx="480" cy="182" r="2.2" class="f-ink"/>
+<circle cx="480" cy="191" r="2.2" class="f-ink"/>
+<circle cx="490" cy="182" r="2.2" class="f-ink"/>
+<circle cx="490" cy="191" r="2.2" class="f-ink"/>
+<circle cx="500" cy="182" r="2.2" class="f-ink"/>
+<circle cx="500" cy="191" r="2.2" class="f-ink"/>
+<circle cx="510" cy="182" r="2.2" class="f-ink"/>
+<circle cx="510" cy="191" r="2.2" class="f-ink"/>
+<circle cx="520" cy="182" r="2.2" class="f-ink"/>
+<circle cx="520" cy="191" r="2.2" class="f-ink"/>
+<circle cx="530" cy="182" r="2.2" class="f-ink"/>
+<circle cx="530" cy="191" r="2.2" class="f-ink"/>
+<circle cx="540" cy="182" r="2.2" class="f-ink"/>
+<circle cx="540" cy="191" r="2.2" class="f-ink"/>
+<circle cx="550" cy="182" r="2.2" class="f-ink"/>
+<circle cx="550" cy="191" r="2.2" class="f-ink"/>
+<circle cx="560" cy="182" r="2.2" class="f-ink"/>
+<circle cx="560" cy="191" r="2.2" class="f-ink"/>
+<circle cx="570" cy="182" r="2.2" class="f-ink"/>
+<circle cx="570" cy="191" r="2.2" class="f-ink"/>
+<circle cx="580" cy="182" r="2.2" class="f-ink"/>
+<circle cx="580" cy="191" r="2.2" class="f-ink"/>
+<circle cx="590" cy="182" r="2.2" class="f-ink"/>
+<circle cx="590" cy="191" r="2.2" class="f-ink"/>
+<text x="400" y="210" class="t ts">GPIO header (unused)</text>
+<rect x="606" y="128" width="36" height="30" rx="2" class="f-metal"/>
+<text x="600" y="148" class="t ts" text-anchor="end">Eth</text>
+<rect x="606" y="203" width="40" height="26" rx="2" class="f-metal"/>
+<text x="600" y="220" class="t ts" text-anchor="end">USB 2</text>
+<rect x="606" y="243" width="40" height="26" rx="2" class="f-metal"/>
+<text x="600" y="260" class="t ts" text-anchor="end">USB 2</text>
+<rect x="606" y="283" width="40" height="26" rx="2" class="f-bar"/>
+<text x="600" y="300" class="t ts" text-anchor="end">USB 3</text>
+<rect x="606" y="323" width="40" height="26" rx="2" class="f-bar"/>
+<text x="600" y="340" class="t ts" text-anchor="end">USB 3</text>
+<rect x="355" y="352" width="30" height="14" rx="3" class="f-metal"/>
+<text x="350" y="382" class="t ts" text-anchor="end">USB-C</text>
+<rect x="470" y="340" width="34" height="10" rx="1" class="f-ink"/>
+<text x="487" y="334" class="t ts" text-anchor="middle">CAM 0</text>
+<rect x="520" y="340" width="34" height="10" rx="1" class="f-ink"/>
+<text x="537" y="334" class="t ts" text-anchor="middle">CAM 1</text>
+<polyline points="646,216 700,216" class="w w-usb"/>
+<rect x="700" y="198" width="290" height="36" rx="3" class="box"/>
+<text x="710" y="213" class="t tb">Pico 2 (S3)</text>
+<text x="710" y="228" class="t ts">serial link, powers the Pico</text>
+<polyline points="646,256 700,256" class="w w-usb"/>
+<rect x="700" y="238" width="290" height="36" rx="3" class="box"/>
+<text x="710" y="253" class="t tb">RPLIDAR C1 + USB adapter</text>
+<text x="710" y="268" class="t ts">UART 460800 baud · 5 V, 230 mA</text>
+<polyline points="646,296 700,296" class="w w-usb"/>
+<rect x="700" y="278" width="290" height="36" rx="3" class="box"/>
+<text x="710" y="293" class="t tb">Stereo camera</text>
+<text x="710" y="308" class="t ts">hazard check, 14 tests pass</text>
+<polyline points="646,336 700,336" class="w w-usb"/>
+<rect x="700" y="318" width="290" height="36" rx="3" class="box"/>
+<text x="710" y="333" class="t tb">LoRa radio #1 (Waveshare)</text>
+<text x="710" y="348" class="t ts">PORT READY, backup override</text>
+<text x="700" y="396" class="t ts">USB devices ≈ 0.6 A of the Pi&#x27;s 1.6 A</text>
+<polyline points="487,350 487,420 300,420" class="w w-sig"/>
+<rect x="60" y="400" width="240" height="40" rx="3" class="box"/>
+<text x="70" y="418" class="t tb">Pi camera (CSI)</text>
+<text x="70" y="433" class="t ts">on the turret, sees the claw</text>
+<polyline points="370,366 370,470" class="w w-5v"/>
+<polygon points="370,470 362,461 276.7,461 276.7,479 362,479" class="box"/>
+<polygon points="370,470 362,461 276.7,461 276.7,479 362,479" fill="none" class="w w-5v" style="stroke-width:1.3"/>
+<text x="283.7" y="474.5" class="t ts tc-5v tb">+5V_PI ← S2</text>
+<text x="60" y="505" class="t ts">5 V at 5 A. If fed through the GPIO 5 V pins,</text>
+<text x="60" y="521" class="t ts">set usb_max_current_enable=1 in config.txt</text>
+<text x="60" y="537" class="t ts">or the USB ports stay limited to 0.6 A.</text>
+<rect x="30" y="120" width="270" height="236" rx="3" class="boxt"/>
+<text x="42" y="142" class="t tb">Pi ↔ Pico messages</text>
+<rect x="180" y="131" width="63.6" height="15" rx="7" class="f-tag"/>
+<text x="185" y="142" class="t" style="font-size:11px;fill:#a04000">proposed</text>
+<text x="42" y="166" class="t ts tb">Pi → Pico, 20 times a second:</text>
+<text x="42" y="183" class="t ts">wheel speeds, servo angles,</text>
+<text x="42" y="200" class="t ts">L16 target, heartbeat</text>
+<text x="42" y="234" class="t ts tb">Pico → Pi, 20 times a second:</text>
+<text x="42" y="251" class="t ts">encoder counts, switches,</text>
+<text x="42" y="268" class="t ts">tilt, current, battery volts</text>
+<text x="42" y="302" class="t ts tb">No heartbeat for 0.5 s:</text>
+<text x="42" y="319" class="t ts">Pico pulls STBY low, all stop</text>
+<rect x="680" y="440" width="310" height="190" rx="6" class="zone"/>
+<text x="692" y="462" class="t tb">Habitat station (airlock side)</text>
+<rect x="700" y="478" width="140" height="86" rx="4" class="f-ink"/>
+<rect x="706" y="484" width="128" height="74" rx="2" class="f-paper"/>
+<rect x="712" y="490" width="70" height="44" rx="1" class="f-barq"/>
+<text x="747" y="516" class="t ts" text-anchor="middle">camera</text>
+<rect x="788" y="492" width="40" height="5" rx="1" class="f-dim"/>
+<rect x="788" y="503" width="40" height="5" rx="1" class="f-dim"/>
+<rect x="788" y="514" width="40" height="5" rx="1" class="f-dim"/>
+<rect x="788" y="525" width="40" height="5" rx="1" class="f-dim"/>
+<rect x="714" y="540" width="50" height="12" rx="2" class="f-gap"/>
+<text x="739" y="550" class="t ts tw tb" text-anchor="middle">STOP</text>
+<polygon points="690,564 850,564 862,576 678,576" class="f-metal"/>
+<rect x="880" y="500" width="96" height="40" rx="3" class="box"/>
+<text x="890" y="518" class="t tb">LoRa #2</text>
+<text x="890" y="533" class="t ts">USB</text>
+<polyline points="850,520 880,520" class="w w-usb"/>
+<text x="692" y="596" class="t ts">browser: camera, live data, override</text>
+<text x="692" y="612" class="t ts">sends PORT READY; hatch after SEATED</text>
+<polyline points="928,354 928,500" class="w w-rf"/>
+<text x="936" y="436" class="t ts tc-usb tb">LoRa</text>
+<polyline points="560,366 560,460 680,460" class="w w-rf"/>
+<text x="566" y="452" class="t ts tc-usb tb">Wi-Fi hotspot</text>
+</svg></div>
+<div class="nt"><p class="sname">Pi 5, cameras and radios</p><p>USB: Pico 2, RPLIDAR C1 (UART at 460800 baud through its USB adapter; 5 V, 230 mA), stereo camera, LoRa radio. Together ≈ 0.6 A of the Pi's 1.6 A.</p><p>The Pi camera (CSI) on the turret watches the claw.</p><p>Powered from a 5 V, 5 A converter. Fed through the GPIO 5 V pins, the Pi limits USB to 0.6 A unless <code>usb_max_current_enable=1</code> is set in config.txt.</p><p>At the habitat, a laptop browser shows the camera, live data and STOP over the Pi's Wi-Fi hotspot. A second LoRa radio sends PORT READY and backup commands.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Pi 5, cameras and radios</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S6 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S7</span><h2>The rover fits between the module&#x27;s legs with 1 in to spare on each side</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 745" width="1000" height="745" role="img" aria-label="Mechanical arrangement"><title>Mechanical arrangement</title>
+<text x="20" y="26" class="t th">Top view</text>
+<rect x="152.4" y="103.4" width="235.2" height="7" rx="0" class="f-metal"/>
+<rect x="130.7" y="90.1" width="54.6" height="18.2" rx="4.2" class="f-wheel"/>
+<rect x="242.7" y="90.1" width="54.6" height="18.2" rx="4.2" class="f-wheel"/>
+<rect x="354.7" y="90.1" width="54.6" height="18.2" rx="4.2" class="f-wheel"/>
+<rect x="152.4" y="289.6" width="235.2" height="7" rx="0" class="f-metal"/>
+<rect x="130.7" y="291.7" width="54.6" height="18.2" rx="4.2" class="f-wheel"/>
+<rect x="242.7" y="291.7" width="54.6" height="18.2" rx="4.2" class="f-wheel"/>
+<rect x="354.7" y="291.7" width="54.6" height="18.2" rx="4.2" class="f-wheel"/>
+<rect x="144" y="111.8" width="252" height="176.4" rx="7" class="f-body"/>
+<rect x="228" y="158" width="84" height="84" rx="4.2" class="f-metal"/>
+<circle cx="366.6" cy="200" r="24.5" class="f-metal"/>
+<circle cx="366.6" cy="200" r="9.8" class="f-hub"/>
+<circle cx="405.8" cy="200" r="8.4" class="f-ink"/>
+<circle cx="263" cy="200" r="6.3" class="box"/>
+<path d="M263,200 L263,193.7 A6.3,6.3 0 0 1 269.3,200 Z" class="f-ink"/>
+<path d="M263,200 L263,206.3 A6.3,6.3 0 0 1 256.7,200 Z" class="f-ink"/>
+<rect x="110.4" y="144" width="327.6" height="112" rx="0" class="w w-ph"/>
+<rect x="102" y="152.4" width="8.4" height="95.2" rx="0" class="w w-ph"/>
+<line x1="138.4" y1="144" x2="110.4" y2="69.1" class="w w-ph"/>
+<circle cx="110.4" cy="69.1" r="7" class="f-metal"/>
+<line x1="138.4" y1="256" x2="110.4" y2="330.9" class="w w-ph"/>
+<circle cx="110.4" cy="330.9" r="7" class="f-metal"/>
+<line x1="401.6" y1="144" x2="429.6" y2="69.1" class="w w-ph"/>
+<circle cx="429.6" cy="69.1" r="7" class="f-metal"/>
+<line x1="401.6" y1="256" x2="429.6" y2="330.9" class="w w-ph"/>
+<circle cx="429.6" cy="330.9" r="7" class="f-metal"/>
+<line x1="130" y1="93.1" x2="130" y2="49.1" class="w w-dim"/>
+<line x1="410" y1="93.1" x2="410" y2="49.1" class="w w-dim"/>
+<line x1="130" y1="44.1" x2="410" y2="44.1" class="w w-dim"/>
+<polygon points="410,44.1 403,41 403,47.3" class="f-dim"/>
+<polygon points="130,44.1 137,47.3 137,41" class="f-dim"/>
+<text x="270" y="38.1" class="t ts tb tc-dim" text-anchor="middle">≈ 20 rover length (confirm)</text>
+<line x1="102" y1="147" x2="102" y2="27" class="w w-dim"/>
+<line x1="438" y1="147" x2="438" y2="27" class="w w-dim"/>
+<line x1="102" y1="22" x2="438" y2="22" class="w w-dim"/>
+<polygon points="438,22 431,18.9 431,25.1" class="f-dim"/>
+<polygon points="102,22 109,25.1 109,18.9" class="f-dim"/>
+<text x="270" y="16" class="t ts tb tc-dim" text-anchor="middle">24.0 module incl. ring</text>
+<line x1="130" y1="312.9" x2="130" y2="346.9" class="w w-dim"/>
+<line x1="263" y1="312.9" x2="263" y2="346.9" class="w w-dim"/>
+<line x1="130" y1="341.9" x2="263" y2="341.9" class="w w-dim"/>
+<polygon points="263,341.9 256,338.8 256,345" class="f-dim"/>
+<polygon points="130,341.9 137,345 137,338.8" class="f-dim"/>
+<text x="196.5" y="335.9" class="t ts tb tc-dim" text-anchor="middle">9.5 to CG</text>
+<line x1="409.8" y1="90.1" x2="447.8" y2="90.1" class="w w-dim"/>
+<line x1="409.8" y1="309.9" x2="447.8" y2="309.9" class="w w-dim"/>
+<line x1="452.8" y1="90.1" x2="452.8" y2="309.9" class="w w-dim"/>
+<polygon points="452.8,309.9 455.9,302.9 449.7,302.9" class="f-dim"/>
+<polygon points="452.8,90.1 449.7,97.1 455.9,97.1" class="f-dim"/>
+<text x="446.8" y="200" class="t ts tb tc-dim" text-anchor="middle" transform="rotate(90 446.8 200)">15.7 over wheels</text>
+<line x1="433.6" y1="76.1" x2="493.6" y2="76.1" class="w w-dim"/>
+<line x1="433.6" y1="323.9" x2="493.6" y2="323.9" class="w w-dim"/>
+<line x1="498.6" y1="76.1" x2="498.6" y2="323.9" class="w w-dim"/>
+<polygon points="498.6,323.9 501.7,316.9 495.4,316.9" class="f-dim"/>
+<polygon points="498.6,76.1 495.4,83.1 501.7,83.1" class="f-dim"/>
+<text x="492.6" y="200" class="t ts tb tc-dim" text-anchor="middle" transform="rotate(90 492.6 200)">≥ 17.7 leg gap</text>
+<line x1="366.6" y1="212" x2="372.6" y2="280" class="w w-dim"/>
+<circle cx="366.6" cy="212" r="2.2" class="f-dim"/>
+<text x="376.6" y="284" class="t ts halo">turret</text>
+<line x1="270" y1="170" x2="274" y2="130" class="w w-dim"/>
+<circle cx="270" cy="170" r="2.2" class="f-dim"/>
+<text x="278" y="134" class="t ts halo">saddle</text>
+<text x="20" y="418" class="t th">Side view</text>
+<line x1="40" y1="676" x2="520" y2="676" class="w w-ink"/>
+<line x1="46" y1="676" x2="38" y2="684" class="w w-thin"/>
+<line x1="66" y1="676" x2="58" y2="684" class="w w-thin"/>
+<line x1="86" y1="676" x2="78" y2="684" class="w w-thin"/>
+<line x1="106" y1="676" x2="98" y2="684" class="w w-thin"/>
+<line x1="126" y1="676" x2="118" y2="684" class="w w-thin"/>
+<line x1="146" y1="676" x2="138" y2="684" class="w w-thin"/>
+<line x1="166" y1="676" x2="158" y2="684" class="w w-thin"/>
+<line x1="186" y1="676" x2="178" y2="684" class="w w-thin"/>
+<line x1="206" y1="676" x2="198" y2="684" class="w w-thin"/>
+<line x1="226" y1="676" x2="218" y2="684" class="w w-thin"/>
+<line x1="246" y1="676" x2="238" y2="684" class="w w-thin"/>
+<line x1="266" y1="676" x2="258" y2="684" class="w w-thin"/>
+<line x1="286" y1="676" x2="278" y2="684" class="w w-thin"/>
+<line x1="306" y1="676" x2="298" y2="684" class="w w-thin"/>
+<line x1="326" y1="676" x2="318" y2="684" class="w w-thin"/>
+<line x1="346" y1="676" x2="338" y2="684" class="w w-thin"/>
+<line x1="366" y1="676" x2="358" y2="684" class="w w-thin"/>
+<line x1="386" y1="676" x2="378" y2="684" class="w w-thin"/>
+<line x1="406" y1="676" x2="398" y2="684" class="w w-thin"/>
+<line x1="426" y1="676" x2="418" y2="684" class="w w-thin"/>
+<line x1="446" y1="676" x2="438" y2="684" class="w w-thin"/>
+<line x1="466" y1="676" x2="458" y2="684" class="w w-thin"/>
+<line x1="486" y1="676" x2="478" y2="684" class="w w-thin"/>
+<line x1="506" y1="676" x2="498" y2="684" class="w w-thin"/>
+<polyline points="118.4,531.8 90.4,657.8" fill="none" stroke="#5f6b7a" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="82" y="657.8" width="16.8" height="4.2" rx="1" class="f-metal"/>
+<polyline points="381.6,531.8 409.6,657.8" fill="none" stroke="#5f6b7a" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="401.2" y="657.8" width="16.8" height="4.2" rx="1" class="f-metal"/>
+<polyline points="138,648.7 194,624.2 250,648.7" fill="none" stroke="#14181f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="194,624.2 271,606 362,648.7" fill="none" stroke="#14181f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="124" y="583.6" width="252" height="32.2" rx="5.6" class="f-body"/>
+<circle cx="271" cy="606" r="4.9" class="f-hub"/>
+<circle cx="138" cy="648.7" r="27.3" class="f-wheel"/>
+<line x1="165.3" y1="648.7" x2="167.8" y2="648.7" class="w w-ink"/>
+<line x1="161.6" y1="662.4" x2="163.8" y2="663.6" class="w w-ink"/>
+<line x1="151.7" y1="672.3" x2="152.9" y2="674.5" class="w w-ink"/>
+<line x1="138" y1="676" x2="138" y2="678.5" class="w w-ink"/>
+<line x1="124.4" y1="672.3" x2="123.1" y2="674.5" class="w w-ink"/>
+<line x1="114.4" y1="662.4" x2="112.2" y2="663.6" class="w w-ink"/>
+<line x1="110.7" y1="648.7" x2="108.2" y2="648.7" class="w w-ink"/>
+<line x1="114.4" y1="635.1" x2="112.2" y2="633.8" class="w w-ink"/>
+<line x1="124.3" y1="625.1" x2="123.1" y2="622.9" class="w w-ink"/>
+<line x1="138" y1="621.4" x2="138" y2="618.9" class="w w-ink"/>
+<line x1="151.7" y1="625.1" x2="152.9" y2="622.9" class="w w-ink"/>
+<line x1="161.6" y1="635.1" x2="163.8" y2="633.8" class="w w-ink"/>
+<circle cx="138" cy="648.7" r="8.4" class="f-hub"/>
+<circle cx="250" cy="648.7" r="27.3" class="f-wheel"/>
+<line x1="277.3" y1="648.7" x2="279.8" y2="648.7" class="w w-ink"/>
+<line x1="273.6" y1="662.4" x2="275.8" y2="663.6" class="w w-ink"/>
+<line x1="263.6" y1="672.3" x2="264.9" y2="674.5" class="w w-ink"/>
+<line x1="250" y1="676" x2="250" y2="678.5" class="w w-ink"/>
+<line x1="236.3" y1="672.3" x2="235.1" y2="674.5" class="w w-ink"/>
+<line x1="226.4" y1="662.4" x2="224.2" y2="663.6" class="w w-ink"/>
+<line x1="222.7" y1="648.7" x2="220.2" y2="648.7" class="w w-ink"/>
+<line x1="226.4" y1="635.1" x2="224.2" y2="633.8" class="w w-ink"/>
+<line x1="236.3" y1="625.1" x2="235.1" y2="622.9" class="w w-ink"/>
+<line x1="250" y1="621.4" x2="250" y2="618.9" class="w w-ink"/>
+<line x1="263.6" y1="625.1" x2="264.9" y2="622.9" class="w w-ink"/>
+<line x1="273.6" y1="635.1" x2="275.8" y2="633.8" class="w w-ink"/>
+<circle cx="250" cy="648.7" r="8.4" class="f-hub"/>
+<circle cx="362" cy="648.7" r="27.3" class="f-wheel"/>
+<line x1="389.3" y1="648.7" x2="391.8" y2="648.7" class="w w-ink"/>
+<line x1="385.6" y1="662.4" x2="387.8" y2="663.6" class="w w-ink"/>
+<line x1="375.6" y1="672.3" x2="376.9" y2="674.5" class="w w-ink"/>
+<line x1="362" y1="676" x2="362" y2="678.5" class="w w-ink"/>
+<line x1="348.4" y1="672.3" x2="347.1" y2="674.5" class="w w-ink"/>
+<line x1="338.4" y1="662.4" x2="336.2" y2="663.6" class="w w-ink"/>
+<line x1="334.7" y1="648.7" x2="332.2" y2="648.7" class="w w-ink"/>
+<line x1="338.4" y1="635.1" x2="336.2" y2="633.8" class="w w-ink"/>
+<line x1="348.3" y1="625.1" x2="347.1" y2="622.9" class="w w-ink"/>
+<line x1="362" y1="621.4" x2="362" y2="618.9" class="w w-ink"/>
+<line x1="375.6" y1="625.1" x2="376.9" y2="622.9" class="w w-ink"/>
+<line x1="385.6" y1="635.1" x2="387.8" y2="633.8" class="w w-ink"/>
+<circle cx="362" cy="648.7" r="8.4" class="f-hub"/>
+<rect x="208" y="545.8" width="84" height="37.8" rx="2.8" class="f-metal"/>
+<rect x="325.6" y="573.8" width="42" height="9.8" rx="2.8" class="f-metal"/>
+<polyline points="346.6,570.3 304.6,568.9" fill="none" stroke="#14181f" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="304.6,568.9 297.6,572.4" fill="none" stroke="#14181f" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="376" y="596.2" width="19.6" height="8.4" rx="2.8" class="f-ink"/>
+<rect x="90.4" y="433.8" width="327.6" height="112" rx="9.8" class="f-mod"/>
+<line x1="254.2" y1="433.8" x2="254.2" y2="545.8" class="w w-thin"/>
+<rect x="82" y="442.2" width="8.4" height="95.2" rx="2.1" class="f-metal"/>
+<rect x="152" y="477.2" width="25.2" height="25.2" rx="0" class="f-ink"/>
+<rect x="158.3" y="483.5" width="6.3" height="6.3" rx="0" class="f-white"/>
+<rect x="164.6" y="489.8" width="6.3" height="6.3" rx="0" class="f-white"/>
+<rect x="327" y="477.2" width="25.2" height="25.2" rx="0" class="f-ink"/>
+<rect x="333.3" y="483.5" width="6.3" height="6.3" rx="0" class="f-white"/>
+<rect x="339.6" y="489.8" width="6.3" height="6.3" rx="0" class="f-white"/>
+<line x1="372" y1="626" x2="470" y2="640" class="w w-dim"/>
+<circle cx="372" cy="626" r="2.2" class="f-dim"/>
+<text x="474" y="644" class="t ts halo">Ø 3.9 grouser wheels</text>
+<line x1="409.6" y1="669" x2="470" y2="700" class="w w-dim"/>
+<circle cx="409.6" cy="669" r="2.2" class="f-dim"/>
+<text x="474" y="704" class="t ts halo">feet lift ≈ 1.0 off the ground</text>
+<line x1="285" y1="552.8" x2="470" y2="555" class="w w-dim"/>
+<circle cx="285" cy="552.8" r="2.2" class="f-dim"/>
+<text x="474" y="559" class="t ts halo">saddle raised by L16</text>
+<line x1="320" y1="569.6" x2="470" y2="590" class="w w-dim"/>
+<circle cx="320" cy="569.6" r="2.2" class="f-dim"/>
+<text x="474" y="594" class="t ts halo">stowed arm must clear</text>
+<text x="474" y="606" class="t ts">the module&#x27;s belly</text>
+<line x1="86.2" y1="459" x2="124" y2="422" class="w w-dim"/>
+<circle cx="86.2" cy="459" r="2.2" class="f-dim"/>
+<text x="128" y="426" class="t ts halo">docking ring (rear)</text>
+<line x1="395.6" y1="600.4" x2="470" y2="520" class="w w-dim"/>
+<circle cx="395.6" cy="600.4" r="2.2" class="f-dim"/>
+<text x="474" y="524" class="t ts halo">lidar</text>
+<text x="640" y="418" class="t th">Front view</text>
+<line x1="630" y1="676" x2="970" y2="676" class="w w-ink"/>
+<line x1="636" y1="676" x2="628" y2="684" class="w w-thin"/>
+<line x1="656" y1="676" x2="648" y2="684" class="w w-thin"/>
+<line x1="676" y1="676" x2="668" y2="684" class="w w-thin"/>
+<line x1="696" y1="676" x2="688" y2="684" class="w w-thin"/>
+<line x1="716" y1="676" x2="708" y2="684" class="w w-thin"/>
+<line x1="736" y1="676" x2="728" y2="684" class="w w-thin"/>
+<line x1="756" y1="676" x2="748" y2="684" class="w w-thin"/>
+<line x1="776" y1="676" x2="768" y2="684" class="w w-thin"/>
+<line x1="796" y1="676" x2="788" y2="684" class="w w-thin"/>
+<line x1="816" y1="676" x2="808" y2="684" class="w w-thin"/>
+<line x1="836" y1="676" x2="828" y2="684" class="w w-thin"/>
+<line x1="856" y1="676" x2="848" y2="684" class="w w-thin"/>
+<line x1="876" y1="676" x2="868" y2="684" class="w w-thin"/>
+<line x1="896" y1="676" x2="888" y2="684" class="w w-thin"/>
+<line x1="916" y1="676" x2="908" y2="684" class="w w-thin"/>
+<line x1="936" y1="676" x2="928" y2="684" class="w w-thin"/>
+<line x1="956" y1="676" x2="948" y2="684" class="w w-thin"/>
+<polyline points="755.2,531.8 669.1,657.8" fill="none" stroke="#5f6b7a" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="662.1" y="657.8" width="14" height="4.2" rx="1" class="f-metal"/>
+<polyline points="844.8,531.8 930.9,657.8" fill="none" stroke="#5f6b7a" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="923.9" y="657.8" width="14" height="4.2" rx="1" class="f-metal"/>
+<rect x="690.1" y="621.4" width="18.2" height="54.6" rx="3.5" class="f-wheel"/>
+<rect x="708.3" y="601.8" width="3.5" height="8.4" rx="0" class="f-metal"/>
+<rect x="891.7" y="621.4" width="18.2" height="54.6" rx="3.5" class="f-wheel"/>
+<rect x="888.2" y="601.8" width="3.5" height="8.4" rx="0" class="f-metal"/>
+<rect x="711.8" y="583.6" width="176.4" height="32.2" rx="5.6" class="f-body"/>
+<rect x="758" y="545.8" width="84" height="37.8" rx="2.8" class="f-metal"/>
+<circle cx="800" cy="489.8" r="56" class="f-mod"/>
+<circle cx="800" cy="489.8" r="47.6" class="w w-thin"/>
+<polyline points="759.4,545.8 742.6,523.4 749.6,494" fill="none" stroke="#e8710a" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="840.6,545.8 857.4,523.4 850.4,494" fill="none" stroke="#e8710a" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="690.1" y1="679" x2="690.1" y2="705" class="w w-dim"/>
+<line x1="909.9" y1="679" x2="909.9" y2="705" class="w w-dim"/>
+<line x1="690.1" y1="700" x2="909.9" y2="700" class="w w-dim"/>
+<polygon points="909.9,700 902.9,696.9 902.9,703.1" class="f-dim"/>
+<polygon points="690.1,700 697.1,703.1 697.1,696.9" class="f-dim"/>
+<text x="800" y="694" class="t ts tb tc-dim" text-anchor="middle">15.7 over wheels</text>
+<line x1="676.1" y1="679" x2="676.1" y2="733" class="w w-dim"/>
+<line x1="923.9" y1="679" x2="923.9" y2="733" class="w w-dim"/>
+<line x1="676.1" y1="728" x2="923.9" y2="728" class="w w-dim"/>
+<polygon points="923.9,728 916.9,724.9 916.9,731.1" class="f-dim"/>
+<polygon points="676.1,728 683.1,731.1 683.1,724.9" class="f-dim"/>
+<text x="800" y="722" class="t ts tb tc-dim" text-anchor="middle">≥ 17.7 between legs</text>
+<line x1="916.9" y1="646" x2="930" y2="612" class="w w-dim"/>
+<circle cx="916.9" cy="646" r="2.2" class="f-dim"/>
+<text x="934" y="616" class="t ts halo">≈ 1.0</text>
+<text x="934" y="632" class="t ts halo">each side</text>
+<line x1="851.8" y1="495.4" x2="930" y2="470" class="w w-dim"/>
+<circle cx="851.8" cy="495.4" r="2.2" class="f-dim"/>
+<text x="934" y="474" class="t ts halo">clamps</text>
+<text x="934" y="488" class="t ts">S5, S6</text>
+<line x1="840.6" y1="564" x2="930" y2="540" class="w w-dim"/>
+<circle cx="840.6" cy="564" r="2.2" class="f-dim"/>
+<text x="934" y="544" class="t ts halo">saddle</text>
+<text x="934" y="556" class="t ts">on L16</text>
+<rect x="560" y="30" width="430" height="345" rx="3" class="boxt"/>
+<text x="575" y="54" class="t tb">Dimensions from the Nov 16 check (inches)</text>
+<text x="575" y="84" class="t ts">Width over wheels</text>
+<text x="735" y="84" class="t ts tb">15.7 (399 mm)</text>
+<line x1="575" y1="94" x2="975" y2="94" class="w w-thin"/>
+<text x="575" y="113" class="t ts">Rover length</text>
+<text x="735" y="113" class="t ts tb">≈ 20, confirm in CAD</text>
+<line x1="575" y1="123" x2="975" y2="123" class="w w-thin"/>
+<text x="575" y="142" class="t ts">Wheels</text>
+<text x="735" y="142" class="t ts tb">Ø 3.9 (99 mm), grousers</text>
+<line x1="575" y1="152" x2="975" y2="152" class="w w-thin"/>
+<text x="575" y="171" class="t ts">Rover mass, CG</text>
+<text x="735" y="171" class="t ts tb">3.74 kg, 9.5 from rear</text>
+<line x1="575" y1="181" x2="975" y2="181" class="w w-thin"/>
+<text x="575" y="200" class="t ts">Module length</text>
+<text x="735" y="200" class="t ts tb">24.0 incl. docking ring</text>
+<line x1="575" y1="210" x2="975" y2="210" class="w w-thin"/>
+<text x="575" y="229" class="t ts">Gap between legs</text>
+<text x="735" y="229" class="t ts tb">≥ 17.7</text>
+<line x1="575" y1="239" x2="975" y2="239" class="w w-thin"/>
+<text x="575" y="258" class="t ts">Clearance per side</text>
+<text x="735" y="258" class="t ts tb">(17.7 − 15.7) ÷ 2 = 1.0</text>
+<line x1="575" y1="268" x2="975" y2="268" class="w w-thin"/>
+<text x="575" y="287" class="t ts">Saddle lift</text>
+<text x="735" y="287" class="t ts tb">≈ 1 (Actuonix L16)</text>
+<line x1="575" y1="297" x2="975" y2="297" class="w w-thin"/>
+<text x="575" y="316" class="t ts">Scale</text>
+<text x="735" y="316" class="t ts tb">1:12 of full size</text>
+<line x1="575" y1="326" x2="975" y2="326" class="w w-thin"/>
+<text x="575" y="348" class="t ts">Heights, module diameter and the turret, mast and</text>
+<text x="575" y="364" class="t ts">panel positions are drawn schematically.</text>
+</svg></div>
+<div class="nt"><p class="sname">Mechanical arrangement</p><p>Width over wheels 15.7 in; the landing legs stand at least 17.7 in apart: (17.7 − 15.7) ÷ 2 = 1.0 in a side.</p><p>The saddle rises ≈ 1 in on the L16 so the feet leave the ground. The stowed arm must clear the module's belly.</p><p>The module is 24.0 in long with its docking ring, so it fits the 24 in cube.</p><p>Lengths, wheel size, mass and CG come from the check. Heights, module diameter and the turret, mast and panel positions are drawn schematically: confirm them in CAD.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Mechanical arrangement</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S7 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S8</span><h2>Lifting from underneath keeps the worst tip angle at 27°, well above the 10° course slope</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Loading by lifting from underneath"><title>Loading by lifting from underneath</title>
+<rect x="20" y="20" width="230" height="215" rx="6" class="zone"/>
+<text x="32" y="256" class="t th">1  Line up</text>
+<text x="32" y="276" class="t ts">Line up on the markers;</text>
+<text x="32" y="292" class="t ts">lidar keeps it within ±1 in.</text>
+<rect x="265" y="20" width="230" height="215" rx="6" class="zone"/>
+<text x="277" y="256" class="t th">2  Drive under</text>
+<text x="277" y="276" class="t ts">Drive between the legs</text>
+<text x="277" y="292" class="t ts">until the saddle is centred.</text>
+<rect x="510" y="20" width="230" height="215" rx="6" class="zone"/>
+<text x="522" y="256" class="t th">3  Lift</text>
+<text x="522" y="276" class="t ts">L16 raises the saddle ≈ 1 in;</text>
+<text x="522" y="292" class="t ts">the feet leave the ground.</text>
+<rect x="755" y="20" width="230" height="215" rx="6" class="zone"/>
+<text x="767" y="256" class="t th">4  Clamp and go</text>
+<text x="767" y="276" class="t ts">Clamps close; GP13 and GP14</text>
+<text x="767" y="292" class="t ts">must read closed to drive off.</text>
+<rect x="98.6" y="109.6" width="107.6" height="36.8" rx="0" class="w w-ph"/>
+<rect x="95.8" y="112.4" width="2.8" height="31.3" rx="0" class="w w-ph"/>
+<line x1="107.8" y1="109.6" x2="98.6" y2="85" class="w w-ph"/>
+<circle cx="98.6" cy="85" r="2.3" class="f-metal"/>
+<line x1="107.8" y1="146.4" x2="98.6" y2="171" class="w w-ph"/>
+<circle cx="98.6" cy="171" r="2.3" class="f-metal"/>
+<line x1="194.2" y1="109.6" x2="203.4" y2="85" class="w w-ph"/>
+<circle cx="203.4" cy="85" r="2.3" class="f-metal"/>
+<line x1="194.2" y1="146.4" x2="203.4" y2="171" class="w w-ph"/>
+<circle cx="203.4" cy="171" r="2.3" class="f-metal"/>
+<rect x="35.4" y="96.3" width="77.3" height="2.3" rx="0" class="f-metal"/>
+<rect x="28.2" y="91.9" width="17.9" height="6" rx="1.4" class="f-wheel"/>
+<rect x="65" y="91.9" width="17.9" height="6" rx="1.4" class="f-wheel"/>
+<rect x="101.8" y="91.9" width="17.9" height="6" rx="1.4" class="f-wheel"/>
+<rect x="35.4" y="157.4" width="77.3" height="2.3" rx="0" class="f-metal"/>
+<rect x="28.2" y="158.1" width="17.9" height="6" rx="1.4" class="f-wheel"/>
+<rect x="65" y="158.1" width="17.9" height="6" rx="1.4" class="f-wheel"/>
+<rect x="101.8" y="158.1" width="17.9" height="6" rx="1.4" class="f-wheel"/>
+<rect x="32.6" y="99" width="82.8" height="58" rx="2.3" class="f-body"/>
+<rect x="60.2" y="114.2" width="27.6" height="27.6" rx="1.4" class="f-metal"/>
+<circle cx="105.7" cy="128" r="8" class="f-metal"/>
+<circle cx="105.7" cy="128" r="3.2" class="f-hub"/>
+<circle cx="118.6" cy="128" r="2.8" class="f-ink"/>
+<polyline points="118,70 160,70" class="w w-sig"/>
+<polygon points="160,70 152,66.4 152,73.6" class="f-sig"/>
+<line x1="118.6" y1="128" x2="156.7" y2="115.6" class="w w-rf"/>
+<line x1="118.6" y1="128" x2="158.6" y2="128" class="w w-rf"/>
+<line x1="118.6" y1="128" x2="156.7" y2="140.4" class="w w-rf"/>
+<text x="130" y="222" class="t ts tb tc-sig" text-anchor="middle">±1.0 in</text>
+<line x1="275" y1="212" x2="485" y2="212" class="w w-ink"/>
+<polyline points="337.8,169.2 328.6,210.6" fill="none" stroke="#5f6b7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="325.8" y="210.6" width="5.5" height="1.4" rx="1" class="f-metal"/>
+<polyline points="424.2,169.2 433.4,210.6" fill="none" stroke="#5f6b7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="430.7" y="210.6" width="5.5" height="1.4" rx="1" class="f-metal"/>
+<polyline points="344.2,203 362.6,195 381,203" fill="none" stroke="#14181f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="362.6,195 387.9,189 417.8,203" fill="none" stroke="#14181f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="339.6" y="181.6" width="82.8" height="10.6" rx="1.8" class="f-body"/>
+<circle cx="387.9" cy="189" r="1.6" class="f-hub"/>
+<circle cx="344.2" cy="203" r="9" class="f-wheel"/>
+<circle cx="344.2" cy="203" r="2.8" class="f-hub"/>
+<circle cx="381" cy="203" r="9" class="f-wheel"/>
+<circle cx="381" cy="203" r="2.8" class="f-hub"/>
+<circle cx="417.8" cy="203" r="9" class="f-wheel"/>
+<circle cx="417.8" cy="203" r="2.8" class="f-hub"/>
+<rect x="367.2" y="175.2" width="27.6" height="6.4" rx="0.9" class="f-metal"/>
+<rect x="405.8" y="178.4" width="13.8" height="3.2" rx="0.9" class="f-metal"/>
+<polyline points="412.7,177.3 398.9,176.8" fill="none" stroke="#14181f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="398.9,176.8 396.6,178" fill="none" stroke="#14181f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="422.4" y="185.8" width="6.4" height="2.8" rx="0.9" class="f-ink"/>
+<rect x="328.6" y="137" width="107.6" height="36.8" rx="3.2" class="f-mod"/>
+<line x1="382.4" y1="137" x2="382.4" y2="173.8" class="w w-thin"/>
+<rect x="325.8" y="139.8" width="2.8" height="31.3" rx="0.7" class="f-metal"/>
+<rect x="348.8" y="151.3" width="8.3" height="8.3" rx="0" class="f-ink"/>
+<rect x="350.9" y="153.3" width="2.1" height="2.1" rx="0" class="f-white"/>
+<rect x="352.9" y="155.4" width="2.1" height="2.1" rx="0" class="f-white"/>
+<rect x="406.3" y="151.3" width="8.3" height="8.3" rx="0" class="f-ink"/>
+<rect x="408.4" y="153.3" width="2.1" height="2.1" rx="0" class="f-white"/>
+<rect x="410.4" y="155.4" width="2.1" height="2.1" rx="0" class="f-white"/>
+<line x1="520" y1="212" x2="730" y2="212" class="w w-ink"/>
+<polyline points="582.8,164.6 573.6,206" fill="none" stroke="#5f6b7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570.8" y="206" width="5.5" height="1.4" rx="1" class="f-metal"/>
+<polyline points="669.2,164.6 678.4,206" fill="none" stroke="#5f6b7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="675.7" y="206" width="5.5" height="1.4" rx="1" class="f-metal"/>
+<polyline points="589.2,203 607.6,195 626,203" fill="none" stroke="#14181f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="607.6,195 632.9,189 662.8,203" fill="none" stroke="#14181f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="584.6" y="181.6" width="82.8" height="10.6" rx="1.8" class="f-body"/>
+<circle cx="632.9" cy="189" r="1.6" class="f-hub"/>
+<circle cx="589.2" cy="203" r="9" class="f-wheel"/>
+<circle cx="589.2" cy="203" r="2.8" class="f-hub"/>
+<circle cx="626" cy="203" r="9" class="f-wheel"/>
+<circle cx="626" cy="203" r="2.8" class="f-hub"/>
+<circle cx="662.8" cy="203" r="9" class="f-wheel"/>
+<circle cx="662.8" cy="203" r="2.8" class="f-hub"/>
+<rect x="612.2" y="169.2" width="27.6" height="12.4" rx="0.9" class="f-metal"/>
+<rect x="650.8" y="178.4" width="13.8" height="3.2" rx="0.9" class="f-metal"/>
+<polyline points="657.7,177.3 643.9,176.8" fill="none" stroke="#14181f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="643.9,176.8 641.6,178" fill="none" stroke="#14181f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="667.4" y="185.8" width="6.4" height="2.8" rx="0.9" class="f-ink"/>
+<rect x="573.6" y="132.4" width="107.6" height="36.8" rx="3.2" class="f-mod"/>
+<line x1="627.4" y1="132.4" x2="627.4" y2="169.2" class="w w-thin"/>
+<rect x="570.8" y="135.2" width="2.8" height="31.3" rx="0.7" class="f-metal"/>
+<rect x="593.8" y="146.7" width="8.3" height="8.3" rx="0" class="f-ink"/>
+<rect x="595.9" y="148.8" width="2.1" height="2.1" rx="0" class="f-white"/>
+<rect x="597.9" y="150.8" width="2.1" height="2.1" rx="0" class="f-white"/>
+<rect x="651.3" y="146.7" width="8.3" height="8.3" rx="0" class="f-ink"/>
+<rect x="653.4" y="148.8" width="2.1" height="2.1" rx="0" class="f-white"/>
+<rect x="655.4" y="150.8" width="2.1" height="2.1" rx="0" class="f-white"/>
+<polyline points="447,186 483,186" class="w w-sig"/>
+<polygon points="483,186 475,182.4 475,189.6" class="f-sig"/>
+<polyline points="625,205 625,170" class="w w-6v"/>
+<polygon points="625,170 621.4,178 628.6,178" class="f-6v"/>
+<polyline points="853.4,158.4 821.4,205.2" fill="none" stroke="#5f6b7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="818.8" y="205.2" width="5.2" height="1.6" rx="1" class="f-metal"/>
+<polyline points="886.6,158.4 918.6,205.2" fill="none" stroke="#5f6b7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="916" y="205.2" width="5.2" height="1.6" rx="1" class="f-metal"/>
+<rect x="829.2" y="191.7" width="6.8" height="20.3" rx="1.3" class="f-wheel"/>
+<rect x="835.9" y="184.4" width="1.3" height="3.1" rx="0" class="f-metal"/>
+<rect x="904.1" y="191.7" width="6.8" height="20.3" rx="1.3" class="f-wheel"/>
+<rect x="902.8" y="184.4" width="1.3" height="3.1" rx="0" class="f-metal"/>
+<rect x="837.2" y="177.7" width="65.5" height="12" rx="2.1" class="f-body"/>
+<rect x="854.4" y="163.6" width="31.2" height="14" rx="1" class="f-metal"/>
+<circle cx="870" cy="142.8" r="20.8" class="f-mod"/>
+<circle cx="870" cy="142.8" r="17.7" class="w w-thin"/>
+<polyline points="854.9,163.6 848.7,155.3 851.3,144.4" fill="none" stroke="#e8710a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="885.1,163.6 891.3,155.3 888.7,144.4" fill="none" stroke="#e8710a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="340" class="t th">Slope at which the rover tips, by way of carrying the module (Nov 16 check)</text>
+<line x1="485" y1="362" x2="485" y2="648" class="w w-dim"/>
+<text x="481" y="368" class="t ts tb tc-dim" text-anchor="end">10° course slope</text>
+<line x1="555" y1="362" x2="555" y2="648" class="w w-dim"/>
+<text x="559" y="368" class="t ts tb tc-dim">15° drive limit</text>
+<text x="330" y="400" class="t ts tb" text-anchor="end">Light module on saddle</text>
+<rect x="345" y="384" width="504" height="22" rx="2" class="f-bar"/>
+<text x="855" y="400" class="t tb">36°</text>
+<text x="330" y="437" class="t ts tb" text-anchor="end">Heavy module on saddle</text>
+<rect x="345" y="421" width="378" height="22" rx="2" class="f-bar"/>
+<text x="729" y="437" class="t tb">27°</text>
+<text x="330" y="474" class="t ts" text-anchor="end">Arm, light module beside</text>
+<rect x="345" y="458" width="448" height="22" rx="2" class="f-barq"/>
+<text x="799" y="474" class="t tb">32°</text>
+<text x="330" y="511" class="t ts" text-anchor="end">Arm, heavy module beside</text>
+<rect x="345" y="495" width="75.6" height="22" rx="2" class="f-barq"/>
+<text x="426.6" y="511" class="t tb">5.4°</text>
+<text x="330" y="548" class="t ts" text-anchor="end">Arm, light module in front, 15.5 in</text>
+<rect x="345" y="532" width="51.8" height="22" rx="2" class="f-barq"/>
+<text x="402.8" y="548" class="t tb">3.7°</text>
+<text x="330" y="585" class="t ts" text-anchor="end">Arm, light module in front, full reach</text>
+<text x="351" y="585" class="t ts tb tc-pwr">tips over</text>
+<text x="330" y="622" class="t ts" text-anchor="end">Arm, heavy module in front</text>
+<text x="351" y="622" class="t ts tb tc-pwr">tips over</text>
+<line x1="345" y1="648" x2="905" y2="648" class="w w-ink"/>
+<line x1="345" y1="648" x2="345" y2="654" class="w w-ink"/>
+<text x="345" y="670" class="t ts" text-anchor="middle">0°</text>
+<line x1="485" y1="648" x2="485" y2="654" class="w w-ink"/>
+<text x="485" y="670" class="t ts" text-anchor="middle">10°</text>
+<line x1="625" y1="648" x2="625" y2="654" class="w w-ink"/>
+<text x="625" y="670" class="t ts" text-anchor="middle">20°</text>
+<line x1="765" y1="648" x2="765" y2="654" class="w w-ink"/>
+<text x="765" y="670" class="t ts" text-anchor="middle">30°</text>
+<line x1="905" y1="648" x2="905" y2="654" class="w w-ink"/>
+<text x="905" y="670" class="t ts" text-anchor="middle">40°</text>
+<rect x="20" y="678" width="14" height="12" rx="2" class="f-bar"/>
+<text x="40" y="689" class="t ts">module on the saddle (lift from underneath)</text>
+<rect x="340" y="678" width="14" height="12" rx="2" class="f-barq"/>
+<text x="360" y="689" class="t ts">module held by the arm</text>
+<text x="915" y="652" class="t ts">slope</text>
+</svg></div>
+<div class="nt"><p class="sname">Loading from underneath</p><p><b>Proposed fix.</b> The check recommends it; the decision was due Nov 18 and isn't recorded here.</p><p>With the turret at the front, the arm can't move the module onto the saddle: held in front it tips the rover at 3.7°, and the heavy module held beside it tips at 5.4°.</p><p>Lifting from underneath keeps the module over the middle of the rover. The L16 moves from the boom to the saddle, so it costs nothing extra; the arm stays for the small cargo pods and the camera.</p><p>Other options: a side crane (works, but needs fold-out legs and is the hardest to build) or a front crane (shoulder up ≈ 7 in plus a wrist servo; not recommended).</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Loading from underneath</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S8 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S9</span><h2>Tipping depends on the mass ratio, not on gravity, so the heavy module is the honest test</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="Stability and drive physics"><title>Stability and drive physics</title>
+<text x="20" y="26" class="t th">A  Static tipping on a side slope</text>
+<g transform="rotate(20 330 270)">
+<line x1="60" y1="270" x2="370" y2="270" class="w w-ink"/>
+<line x1="68" y1="270" x2="60" y2="278" class="w w-thin"/>
+<line x1="88" y1="270" x2="80" y2="278" class="w w-thin"/>
+<line x1="108" y1="270" x2="100" y2="278" class="w w-thin"/>
+<line x1="128" y1="270" x2="120" y2="278" class="w w-thin"/>
+<line x1="148" y1="270" x2="140" y2="278" class="w w-thin"/>
+<line x1="168" y1="270" x2="160" y2="278" class="w w-thin"/>
+<line x1="188" y1="270" x2="180" y2="278" class="w w-thin"/>
+<line x1="208" y1="270" x2="200" y2="278" class="w w-thin"/>
+<line x1="228" y1="270" x2="220" y2="278" class="w w-thin"/>
+<line x1="248" y1="270" x2="240" y2="278" class="w w-thin"/>
+<line x1="268" y1="270" x2="260" y2="278" class="w w-thin"/>
+<line x1="288" y1="270" x2="280" y2="278" class="w w-thin"/>
+<line x1="308" y1="270" x2="300" y2="278" class="w w-thin"/>
+<line x1="328" y1="270" x2="320" y2="278" class="w w-thin"/>
+<line x1="348" y1="270" x2="340" y2="278" class="w w-thin"/>
+<polyline points="230.6,177.3 175.2,258.3" fill="none" stroke="#5f6b7a" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="170.7" y="258.3" width="9" height="2.7" rx="1" class="f-metal"/>
+<polyline points="288.2,177.3 343.5,258.3" fill="none" stroke="#5f6b7a" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="339" y="258.3" width="9" height="2.7" rx="1" class="f-metal"/>
+<rect x="188.7" y="234.9" width="11.7" height="35.1" rx="2.2" class="f-wheel"/>
+<rect x="200.4" y="222.3" width="2.2" height="5.4" rx="0" class="f-metal"/>
+<rect x="318.3" y="234.9" width="11.7" height="35.1" rx="2.2" class="f-wheel"/>
+<rect x="316.1" y="222.3" width="2.2" height="5.4" rx="0" class="f-metal"/>
+<rect x="202.7" y="210.6" width="113.4" height="20.7" rx="3.6" class="f-body"/>
+<rect x="232.4" y="186.3" width="54" height="24.3" rx="1.8" class="f-metal"/>
+<circle cx="259.4" cy="150.3" r="36" class="f-mod"/>
+<circle cx="259.4" cy="150.3" r="30.6" class="w w-thin"/>
+<polyline points="233.3,186.3 222.5,171.9 227,153" fill="none" stroke="#e8710a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="285.5,186.3 296.2,171.9 291.8,153" fill="none" stroke="#e8710a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="259.4" cy="198" r="7" class="box"/>
+<path d="M259.4,198 L259.4,191 A7,7 0 0 1 266.4,198 Z" class="f-ink"/>
+<path d="M259.4,198 L259.4,205 A7,7 0 0 1 252.4,198 Z" class="f-ink"/>
+<line x1="259.4" y1="198" x2="259.4" y2="270" class="w w-dim"/>
+<line x1="259.4" y1="292" x2="330" y2="292" class="w w-dim"/>
+<text x="294.7" y="308" class="t tb tc-dim" text-anchor="middle">d</text>
+<text x="247.4" y="264" class="t tb tc-dim" text-anchor="end">h</text>
+</g>
+<polyline points="288.2,187.2 288.2,248.2" class="w w-pwr"/>
+<polygon points="288.2,248.2 291.8,240.2 284.6,240.2" class="f-pwr"/>
+<text x="296.2" y="228.2" class="t ts tb tc-pwr halo">W = mg</text>
+<circle cx="330" cy="270" r="4" class="f-pwr"/>
+<line x1="330" y1="270" x2="394" y2="310" class="w w-dim"/>
+<circle cx="330" cy="270" r="2.2" class="f-dim"/>
+<text x="398" y="314" class="t ts halo">tipping edge</text>
+<line x1="330" y1="270" x2="240" y2="270" class="w w-dim"/>
+<path d="M260,270 A70,70 0 0 1 264.2,246.1" class="w w-dim"/>
+<text x="234" y="262" class="t tb tc-dim" text-anchor="end">θ</text>
+<rect x="20" y="326" width="460" height="40" rx="3" class="boxt"/>
+<text x="32" y="351" class="t tb">Tips when tan θ ≥ d ÷ h, so θ_tip = arctan(d ÷ h)</text>
+<text x="20" y="396" class="t ts tb">CG height implied by the check&#x27;s numbers: h = d ÷ tan θ_tip</text>
+<text x="20" y="418" class="t ts tb">Case</text>
+<text x="250" y="418" class="t ts tb">d (mm)</text>
+<text x="320" y="418" class="t ts tb">θ_tip</text>
+<text x="390" y="418" class="t ts tb">h (mm)</text>
+<line x1="20" y1="424" x2="470" y2="424" class="w w-thin"/>
+<text x="20" y="442" class="t ts">Light module on saddle</text>
+<text x="250" y="442" class="t ts">148</text>
+<text x="320" y="442" class="t ts">36°</text>
+<text x="390" y="442" class="t ts">204</text>
+<text x="20" y="461" class="t ts">Heavy module on saddle</text>
+<text x="250" y="461" class="t ts">120</text>
+<text x="320" y="461" class="t ts">27°</text>
+<text x="390" y="461" class="t ts">236</text>
+<text x="20" y="480" class="t ts">Arm, light module beside</text>
+<text x="250" y="480" class="t ts">128</text>
+<text x="320" y="480" class="t ts">32°</text>
+<text x="390" y="480" class="t ts">205</text>
+<text x="20" y="499" class="t ts">Arm, heavy module beside</text>
+<text x="250" y="499" class="t ts">23</text>
+<text x="320" y="499" class="t ts">5.4°</text>
+<text x="390" y="499" class="t ts">243</text>
+<text x="20" y="518" class="t ts">Arm, light module in front</text>
+<text x="250" y="518" class="t ts">13</text>
+<text x="320" y="518" class="t ts">3.7°</text>
+<text x="390" y="518" class="t ts">201</text>
+<text x="20" y="548" class="t ts tb">All five land at 200–245 mm, so the table hangs together.</text>
+<text x="520" y="26" class="t th">B  Why the tip test uses the 7 lb 11 oz module</text>
+<text x="520" y="52" class="t ts">Mass scales with length cubed: 6,000 kg ÷ 12³ = 3.47 kg.</text>
+<text x="520" y="68" class="t ts">Tipping is a balance of moments, m_rover·g·a = m_module·g·b,</text>
+<text x="520" y="84" class="t ts">so g cancels. Only the mass ratio matters.</text>
+<text x="520" y="120" class="t ts tb">Full size on the Moon</text>
+<rect x="520" y="128" width="300" height="16" rx="2" class="f-barq"/>
+<text x="826" y="141" class="t ts">rover 10,530 N</text>
+<rect x="520" y="148" width="276.9" height="16" rx="2" class="f-bar"/>
+<text x="802.9" y="161" class="t ts tb">module 9,720 N</text>
+<text x="520" y="190" class="t ts tb">1:12 test, heavy module</text>
+<rect x="520" y="198" width="300" height="16" rx="2" class="f-barq"/>
+<text x="826" y="211" class="t ts">rover 36.7 N</text>
+<rect x="520" y="218" width="279.6" height="16" rx="2" class="f-bar"/>
+<text x="805.6" y="231" class="t ts tb">module 34.2 N</text>
+<text x="520" y="260" class="t ts tb">1:12 test, light module</text>
+<rect x="520" y="268" width="300" height="16" rx="2" class="f-barq"/>
+<text x="826" y="281" class="t ts">rover 36.7 N</text>
+<rect x="520" y="288" width="45.8" height="16" rx="2" class="f-bar"/>
+<text x="571.8" y="301" class="t ts tb">module 5.6 N</text>
+<text x="520" y="330" class="t ts">The heavy module matches the full-size ratio (0.93 vs 0.92).</text>
+<text x="520" y="346" class="t ts">The light module (Moon weight of the 3.47 kg module) is right</text>
+<text x="520" y="362" class="t ts">for lift and power tests, wrong for tip tests.</text>
+<text x="20" y="580" class="t th">C  Drive force needed vs slope, light module</text>
+<line x1="70" y1="672" x2="470" y2="672" class="w w-ink"/>
+<line x1="70" y1="672" x2="70" y2="600" class="w w-ink"/>
+<text x="70" y="686" class="t ts" text-anchor="middle">0°</text>
+<text x="170" y="686" class="t ts" text-anchor="middle">5°</text>
+<text x="270" y="686" class="t ts" text-anchor="middle">10°</text>
+<text x="370" y="686" class="t ts" text-anchor="middle">15°</text>
+<text x="470" y="686" class="t ts" text-anchor="middle">20°</text>
+<text x="64" y="676" class="t ts" text-anchor="end">0 N</text>
+<text x="64" y="647.2" class="t ts" text-anchor="end">10 N</text>
+<text x="64" y="618.4" class="t ts" text-anchor="end">20 N</text>
+<polyline points="70,654.7 90,652.6 110,650.5 130,648.4 150,646.2 170,644.1 190,642 210,639.9 230,637.8 250,635.7 270,633.6 290,631.5 310,629.4 330,627.3 350,625.3 370,623.2 390,621.2 410,619.1 430,617.1 450,615.1 470,613.1" class="w w-sig"/>
+<line x1="70" y1="617.3" x2="470" y2="617.3" class="w w-ink"/>
+<circle cx="428.4" cy="617.3" r="4" class="f-pwr"/>
+<text x="436.4" y="611.3" class="t ts tb tc-pwr">limit ≈ 18°</text>
+<text x="76" y="611.3" class="t ts tb">available ≈ 19 N</text>
+<text x="150" y="662.2" class="t ts tc-sig">needed = 6 N + W sin θ</text>
+<text x="520" y="420" class="t th">D  Worked numbers</text>
+<text x="520" y="446" class="t ts tb">Top speed</text>
+<text x="520" y="463" class="t ts">v = ωr = (105 × 2π ÷ 60 rad/s)(0.0495 m) = 0.54 m/s ≈ 1.2 mph</text>
+<text x="520" y="486" class="t ts tb">Torque per wheel at 19 N total</text>
+<text x="520" y="503" class="t ts">τ = Fr = (19 N ÷ 6)(0.0495 m) = 0.16 N·m</text>
+<text x="520" y="526" class="t ts tb">Run time, 80 % of 24.4 Wh = 19.5 Wh</text>
+<text x="520" y="543" class="t ts">12 W → 1.6 h, 32 W → 37 min, 45 W → 26 min</text>
+<text x="520" y="566" class="t ts tb">Solar recharge at +5 W</text>
+<text x="520" y="583" class="t ts">19.5 Wh ÷ 5 W ≈ 3.9 h of full sun</text>
+<text x="520" y="606" class="t ts tb">Balance rack vs module (moments)</text>
+<text x="520" y="623" class="t ts">6 oz × 1.9 in = 11.4 oz·in vs 20 oz × 18 in = 360 → 3 %</text>
+<text x="520" y="646" class="t ts tb">Full size on the Moon</text>
+<text x="520" y="663" class="t ts">(6,000 + 6,500) kg × 1.62 m/s² ≈ 20,200 N loaded</text>
+</svg></div>
+<div class="nt"><p class="sname">Stability and drive physics</p><p><b>A.</b> On a side slope the rover tips when the vertical through its CG passes the downhill wheel: tan θ = d ÷ h. Every row of the tip table implies a CG 200 to 245 mm high, so the numbers agree.</p><p><b>B.</b> Both weights scale with g. Full size on the Moon the rover and module weigh 10,530 N and 9,720 N; the 7 lb 11 oz test module keeps that ratio at 1:12.</p><p><b>C.</b> Needed force ≈ 6 N rolling plus W sin θ, with W = 42.3 N for the rover and light module on Earth. It meets the 19 N available near 18°, which is why the check calls 15° borderline.</p><p><b>D.</b> Worked numbers behind the speed, torque, run time and recharge figures.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Stability and drive physics</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S9 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S10</span><h2>The hatch opens only after the seated switch proves the seal is closed</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Docking port section and interlock"><title>Docking port section and interlock</title>
+<text x="20" y="26" class="t th">Section through the port (module backing in from the left)</text>
+<rect x="40" y="160" width="320" height="160" rx="6" class="f-mod"/>
+<line x1="200" y1="160" x2="200" y2="320" class="w w-thin"/>
+<rect x="360" y="168" width="34" height="37" rx="2" class="f-metal"/>
+<rect x="360" y="275" width="34" height="37" rx="2" class="f-metal"/>
+<rect x="390" y="174" width="5" height="22" rx="0" class="f-ink"/>
+<rect x="390" y="284" width="5" height="22" rx="0" class="f-ink"/>
+<rect x="395" y="174" width="9" height="24" rx="1" class="f-foam"/>
+<rect x="395" y="282" width="9" height="24" rx="1" class="f-foam"/>
+<rect x="404" y="168" width="26" height="36" rx="2" class="f-metal"/>
+<rect x="404" y="276" width="26" height="36" rx="2" class="f-metal"/>
+<rect x="406" y="176" width="6" height="20" rx="0" class="f-pwr"/>
+<rect x="406" y="284" width="6" height="20" rx="0" class="f-pwr"/>
+<rect x="430" y="50" width="16" height="154" rx="0" class="f-ply"/>
+<rect x="430" y="276" width="16" height="144" rx="0" class="f-ply"/>
+<rect x="446" y="200" width="6" height="80" rx="1" class="f-body"/>
+<path d="M452,200 A80,80 0 0 1 521.3,240.0" class="w w-dim"/>
+<text x="470" y="455" class="t ts tb">habitat side</text>
+<text x="380" y="455" class="t ts tb" text-anchor="end">outside</text>
+<rect x="370" y="142" width="20" height="14" rx="2" class="box"/>
+<line x1="390" y1="149" x2="404" y2="164" class="w w-ink"/>
+<polyline points="370,149 300,149 300,120" class="w w-sig"/>
+<text x="300" y="114" class="t ts tb tc-sig" text-anchor="middle">seated switch → GP15</text>
+<circle cx="300" cy="332" r="2.2" class="f-rock"/>
+<circle cx="337" cy="355" r="2.2" class="f-rock"/>
+<circle cx="374" cy="348" r="2.2" class="f-rock"/>
+<circle cx="316" cy="341" r="2.2" class="f-rock"/>
+<circle cx="353" cy="334" r="2.2" class="f-rock"/>
+<circle cx="390" cy="357" r="2.2" class="f-rock"/>
+<circle cx="332" cy="350" r="2.2" class="f-rock"/>
+<circle cx="369" cy="343" r="2.2" class="f-rock"/>
+<circle cx="311" cy="336" r="2.2" class="f-rock"/>
+<circle cx="348" cy="359" r="2.2" class="f-rock"/>
+<circle cx="385" cy="352" r="2.2" class="f-rock"/>
+<circle cx="327" cy="345" r="2.2" class="f-rock"/>
+<circle cx="364" cy="338" r="2.2" class="f-rock"/>
+<circle cx="306" cy="361" r="2.2" class="f-rock"/>
+<circle cx="343" cy="354" r="2.2" class="f-rock"/>
+<circle cx="380" cy="347" r="2.2" class="f-rock"/>
+<circle cx="322" cy="340" r="2.2" class="f-rock"/>
+<circle cx="359" cy="333" r="2.2" class="f-rock"/>
+<circle cx="301" cy="356" r="2.2" class="f-rock"/>
+<circle cx="338" cy="349" r="2.2" class="f-rock"/>
+<circle cx="375" cy="342" r="2.2" class="f-rock"/>
+<circle cx="317" cy="335" r="2.2" class="f-rock"/>
+<circle cx="354" cy="358" r="2.2" class="f-rock"/>
+<circle cx="391" cy="351" r="2.2" class="f-rock"/>
+<circle cx="333" cy="344" r="2.2" class="f-rock"/>
+<circle cx="370" cy="337" r="2.2" class="f-rock"/>
+<polyline points="330,340 388,304" class="w w-pwr"/>
+<polygon points="388,304 379.3,305.2 383.1,311.3" class="f-pwr"/>
+<text x="420" y="378" class="t ts" text-anchor="end">sand is stopped</text>
+<text x="420" y="393" class="t ts" text-anchor="end">by the squeezed foam</text>
+<polyline points="120,350 220,350" class="w w-sig"/>
+<polygon points="220,350 212,346.4 212,353.6" class="f-sig"/>
+<text x="120" y="368" class="t ts tb tc-sig">rover backs in</text>
+<line x1="377" y1="240" x2="300" y2="52" class="w w-dim"/>
+<circle cx="377" cy="240" r="2.2" class="f-dim"/>
+<text x="296" y="56" class="t ts halo" text-anchor="end">docking collar on the module</text>
+<text x="300" y="68" class="t ts" text-anchor="end">3.5 in hatch = 1.06 m full size</text>
+<line x1="399" y1="188" x2="470" y2="120" class="w w-dim"/>
+<circle cx="399" cy="188" r="2.2" class="f-dim"/>
+<text x="474" y="124" class="t ts halo">foam seal</text>
+<line x1="409" y1="292" x2="470" y2="360" class="w w-dim"/>
+<circle cx="409" cy="292" r="2.2" class="f-dim"/>
+<text x="474" y="364" class="t ts halo">magnets in the port flange</text>
+<line x1="438" y1="80" x2="470" y2="70" class="w w-dim"/>
+<circle cx="438" cy="80" r="2.2" class="f-dim"/>
+<text x="474" y="74" class="t ts halo">airlock wall (plywood)</text>
+<text x="474" y="90" class="t ts halo">with a 3.6 in hole</text>
+<line x1="449" y1="240" x2="520" y2="200" class="w w-dim"/>
+<circle cx="449" cy="240" r="2.2" class="f-dim"/>
+<text x="524" y="204" class="t ts halo">hatch, opens inward</text>
+<text x="660" y="26" class="t th">Interlock sequence</text>
+<rect x="660" y="44" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="66" r="11" class="f-sig"/>
+<text x="684" y="70.5" class="t ts tw tb" text-anchor="middle">1</text>
+<text x="704" y="71" class="t ">Habitat sends PORT READY (LoRa)</text>
+<polyline points="820,88 820,108" class="w w-sig"/>
+<polygon points="820,108 823.6,100 816.4,100" class="f-sig"/>
+<rect x="660" y="108" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="130" r="11" class="f-sig"/>
+<text x="684" y="134.5" class="t ts tw tb" text-anchor="middle">2</text>
+<text x="704" y="135" class="t ">Rover lines up on the port markers</text>
+<polyline points="820,152 820,172" class="w w-sig"/>
+<polygon points="820,172 823.6,164 816.4,164" class="f-sig"/>
+<rect x="660" y="172" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="194" r="11" class="f-sig"/>
+<text x="684" y="198.5" class="t ts tw tb" text-anchor="middle">3</text>
+<text x="704" y="199" class="t ">Backs in slowly, square to the wall</text>
+<polyline points="820,216 820,236" class="w w-sig"/>
+<polygon points="820,236 823.6,228 816.4,228" class="f-sig"/>
+<rect x="660" y="236" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="258" r="11" class="f-sig"/>
+<text x="684" y="262.5" class="t ts tw tb" text-anchor="middle">4</text>
+<text x="704" y="263" class="t ">Magnets pull the collar in, foam squeezes</text>
+<polyline points="820,280 820,300" class="w w-sig"/>
+<polygon points="820,300 823.6,292 816.4,292" class="f-sig"/>
+<rect x="660" y="300" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="322" r="11" class="f-sig"/>
+<text x="684" y="326.5" class="t ts tw tb" text-anchor="middle">5</text>
+<text x="704" y="327" class="t ">Seated switch closes, rover sends SEATED</text>
+<polyline points="820,344 820,364" class="w w-sig"/>
+<polygon points="820,364 823.6,356 816.4,356" class="f-sig"/>
+<rect x="660" y="364" width="320" height="44" rx="6" class="boxt"/>
+<circle cx="684" cy="386" r="11" class="f-sig"/>
+<text x="684" y="390.5" class="t ts tw tb" text-anchor="middle">6</text>
+<text x="704" y="391" class="t tb">Hatch opens</text>
+<rect x="660" y="440" width="320" height="60" rx="6" class="f-tag"/>
+<text x="674" y="464" class="t tb">If SEATED drops at any time:</text>
+<text x="674" y="484" class="t ">hatch closes, rover holds still</text>
+<line x1="40" y1="520" x2="60" y2="520" class="w w-ink"/>
+<line x1="40" y1="514" x2="40" y2="526" class="w w-ink"/>
+<line x1="60" y1="514" x2="60" y2="526" class="w w-ink"/>
+<text x="68" y="524" class="t ts">1 in. Port, hatch and module diameter to scale; module length shortened.</text>
+</svg></div>
+<div class="nt"><p class="sname">Docking port and interlock</p><p>The rover backs the module's collar into a flat wall port. Magnets in the flange pull it in and the foam ring squeezes shut.</p><p>3.5 in hatch (1.06 m full size) in a plywood wall with a 3.6 in hole.</p><p>The seated switch (GP15) must close before the rover sends SEATED and the hatch opens. Closing the hatch if SEATED drops is proposed.</p><p>Proof at CDR: switch log during docking, and sand poured around the seal with the inside checked.</p><p>Agree with the Project 3 team which way the module enters the port.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Docking port and interlock</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S10 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S11</span><h2>Every step can be taken over by hand, and any fault drops STBY to stop the motors</h2></div>
+<div class="pb"><div class="dw dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="Mission states and software"><title>Mission states and software</title>
+<rect x="20" y="40" width="122" height="62" rx="8" class="boxt"/>
+<text x="30" y="66" class="t tb">Idle</text>
+<text x="30" y="84" class="t ts">self-check passes</text>
+<polyline points="142,71 158,71" class="w w-sig"/>
+<polygon points="158,71 150,67.4 150,74.6" class="f-sig"/>
+<rect x="158" y="40" width="122" height="62" rx="8" class="box"/>
+<text x="168" y="66" class="t tb">M1 Leave pad</text>
+<text x="168" y="84" class="t ts">avoid the lander</text>
+<polyline points="280,71 296,71" class="w w-sig"/>
+<polygon points="296,71 288,67.4 288,74.6" class="f-sig"/>
+<rect x="296" y="40" width="122" height="62" rx="8" class="box"/>
+<text x="306" y="66" class="t tb">M2 Find cargo</text>
+<text x="306" y="84" class="t ts">markers, lidar</text>
+<polyline points="418,71 434,71" class="w w-sig"/>
+<polygon points="434,71 426,67.4 426,74.6" class="f-sig"/>
+<rect x="434" y="40" width="122" height="62" rx="8" class="box"/>
+<text x="444" y="66" class="t tb">M3 Load</text>
+<text x="444" y="84" class="t ts">lift, clamp</text>
+<polyline points="556,71 572,71" class="w w-sig"/>
+<polygon points="572,71 564,67.4 564,74.6" class="f-sig"/>
+<rect x="572" y="40" width="122" height="62" rx="8" class="box"/>
+<text x="582" y="66" class="t tb">M4 Carry</text>
+<text x="582" y="84" class="t ts">rocks, 10° slope</text>
+<polyline points="694,71 710,71" class="w w-sig"/>
+<polygon points="710,71 702,67.4 702,74.6" class="f-sig"/>
+<rect x="710" y="40" width="122" height="62" rx="8" class="box"/>
+<text x="720" y="66" class="t tb">M5 Dock</text>
+<text x="720" y="84" class="t ts">seal, then hatch</text>
+<polyline points="832,71 848,71" class="w w-sig"/>
+<polygon points="848,71 840,67.4 840,74.6" class="f-sig"/>
+<rect x="848" y="40" width="122" height="62" rx="8" class="boxt"/>
+<text x="858" y="66" class="t tb">Done</text>
+<text x="858" y="84" class="t ts">M6 report</text>
+<line x1="495" y1="102" x2="495" y2="118" class="w w-sig"/>
+<rect x="426" y="118" width="138" height="26" rx="4" class="zone"/>
+<text x="495" y="135" class="t ts" text-anchor="middle">line up within ±1 in</text>
+<line x1="495" y1="144" x2="495" y2="152" class="w w-sig"/>
+<rect x="426" y="152" width="138" height="26" rx="4" class="zone"/>
+<text x="495" y="169" class="t ts" text-anchor="middle">drive under</text>
+<line x1="495" y1="178" x2="495" y2="186" class="w w-sig"/>
+<rect x="426" y="186" width="138" height="26" rx="4" class="zone"/>
+<text x="495" y="203" class="t ts" text-anchor="middle">L16 up ≈ 1 in</text>
+<line x1="495" y1="212" x2="495" y2="220" class="w w-sig"/>
+<rect x="426" y="220" width="138" height="26" rx="4" class="zone"/>
+<text x="495" y="237" class="t ts" text-anchor="middle">clamps close</text>
+<line x1="495" y1="246" x2="495" y2="254" class="w w-sig"/>
+<rect x="426" y="254" width="138" height="26" rx="4" class="zone"/>
+<text x="495" y="271" class="t ts" text-anchor="middle">GP13, GP14 closed?</text>
+<line x1="771" y1="102" x2="771" y2="118" class="w w-sig"/>
+<rect x="702" y="118" width="138" height="26" rx="4" class="zone"/>
+<text x="771" y="135" class="t ts" text-anchor="middle">wait for PORT READY</text>
+<line x1="771" y1="144" x2="771" y2="152" class="w w-sig"/>
+<rect x="702" y="152" width="138" height="26" rx="4" class="zone"/>
+<text x="771" y="169" class="t ts" text-anchor="middle">line up on the port</text>
+<line x1="771" y1="178" x2="771" y2="186" class="w w-sig"/>
+<rect x="702" y="186" width="138" height="26" rx="4" class="zone"/>
+<text x="771" y="203" class="t ts" text-anchor="middle">back in slowly</text>
+<line x1="771" y1="212" x2="771" y2="220" class="w w-sig"/>
+<rect x="702" y="220" width="138" height="26" rx="4" class="zone"/>
+<text x="771" y="237" class="t ts" text-anchor="middle">GP15 seated?</text>
+<line x1="771" y1="246" x2="771" y2="254" class="w w-sig"/>
+<rect x="702" y="254" width="138" height="26" rx="4" class="zone"/>
+<text x="771" y="271" class="t ts" text-anchor="middle">send SEATED</text>
+<polyline points="20,300 980,300" class="w w-rf"/>
+<text x="20" y="292" class="t ts tb tc-usb">from any state</text>
+<polyline points="250,300 250,330" class="w w-sig"/>
+<polygon points="250,330 253.6,322 246.4,322" class="f-sig"/>
+<polyline points="700,300 700,330" class="w w-pwr"/>
+<polygon points="700,330 703.6,322 696.4,322" class="f-pwr"/>
+<rect x="90" y="330" width="360" height="96" rx="8" class="box"/>
+<text x="104" y="356" class="t th">Manual override</text>
+<text x="104" y="378" class="t ts">operator drives from the habitat page (Wi-Fi)</text>
+<text x="104" y="394" class="t ts">or sends LoRa commands;</text>
+<text x="104" y="410" class="t ts">resume returns to the same step</text>
+<rect x="540" y="330" width="440" height="130" rx="8" class="f-tag"/>
+<text x="554" y="356" class="t th">Safe stop: Pico pulls STBY low</text>
+<text x="554" y="378" class="t ts">tilt over 15° (proposed limit)</text>
+<text x="554" y="394" class="t ts">no Pi heartbeat for 0.5 s</text>
+<text x="554" y="410" class="t ts">nose bump switch pressed</text>
+<text x="770" y="378" class="t ts">clamp opens while moving</text>
+<text x="770" y="394" class="t ts">battery below cut-off</text>
+<text x="770" y="410" class="t ts">operator presses STOP</text>
+<text x="554" y="444" class="t ts tb">Wheels and L16 stop; servos hold; log keeps running</text>
+<text x="20" y="500" class="t th">Where the code runs (status from the Nov 16 check)</text>
+<rect x="20" y="512" width="470" height="118" rx="6" class="boxt"/>
+<text x="34" y="536" class="t tb">Raspberry Pi 5 · Python</text>
+<text x="34" y="558" class="t ts">mission steps with a simulation mode</text>
+<text x="34" y="576" class="t ts">marker reader, lidar, LoRa</text>
+<text x="34" y="594" class="t ts">stereo hazard check: 14 tests pass</text>
+<text x="34" y="612" class="t ts">habitat page with override, data log</text>
+<rect x="510" y="512" width="470" height="118" rx="6" class="boxt"/>
+<text x="524" y="536" class="t tb">Pico 2 · firmware</text>
+<text x="524" y="558" class="t ts">PIO encoder counting</text>
+<text x="524" y="576" class="t ts">PCA9685 motor + servo output</text>
+<text x="524" y="594" class="t ts">switches, BNO085 tilt, INA226 current</text>
+<text x="524" y="612" class="t ts">heartbeat watchdog on STBY</text>
+<text x="470" y="536" class="t ts" text-anchor="end">only the stereo code was written by Nov 16</text>
+</svg></div>
+<div class="nt"><p class="sname">Mission states and software</p><p>The mission runs as a chain of states, one per HUNCH mission. Loading and docking have their own checked sub-steps.</p><p>Override from the habitat page (Wi-Fi) or by LoRa; resuming returns to the same step.</p><p>Safe stop is handled by the Pico, so it works even if the Pi hangs. The 15° tilt limit and 0.5 s heartbeat are proposed.</p><p>Status on Nov 16: only the stereo hazard check was written (14 tests pass). The rest is still to write.</p></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Mission states and software</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S11 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S12</span><h2>13 of 22 HUNCH requirements are covered; self-parking is the only gap</h2></div>
+<div class="rq"><div class="tally dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="img" aria-label="Requirement coverage tally"><title>Requirement coverage tally</title>
+<rect x="20" y="12" width="564.3" height="30" rx="3" class="f-ok"/>
+<rect x="587.3" y="12" width="346.1" height="30" rx="3" class="f-part"/>
+<rect x="936.4" y="12" width="40.6" height="30" rx="3" class="f-gap"/>
+<text x="20" y="64" class="t ts tb">13 covered by a design feature</text>
+<text x="587.3" y="64" class="t ts tb">8 partly done</text>
+<text x="980" y="64" class="t ts tb" text-anchor="end">1 gap: self-parking (optional)</text>
+<text x="20" y="84" class="t ts">22 rows from the HUNCH prompt. 7 of the 8 partly done wait on the loading fix or the current sensor. Covered means designed, not yet tested.</text>
+</svg></div>
+<table><thead><tr><th style="width:27%">From the HUNCH prompt</th><th style="width:33%">Our design</th><th>How we prove it at CDR</th><th>Coverage</th></tr></thead>
+<tbody><tr><td>Handle the module&#x27;s mass at 1/6 g (scaled)</td><td>1:12 module: 3.47 kg real mass, 1 lb 4 oz Moon weight</td><td>Lift the light module; tip tests with the heavy one</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Unprepared regolith</td><td>Rocker-bogie, 3.9 in grouser wheels, stereo hazard check, lidar</td><td>Sand and gravel course with rocks and a 10° slope</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Dust-sealed coupling, 1 to 2 m opening</td><td>Foam-sealed port, 3.5 in hatch (1.06 m full size)</td><td>Pour sand around the seal and check inside</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Autonomous with human override</td><td>Pre-mapped route, markers, lidar; override over Wi-Fi and LoRa</td><td>One full hands-off run, then a takeover</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Solar plus battery</td><td>10 W panel, CN3722 charger, 3S LiPo, BMS</td><td>Measured recharge time and power model</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>No spacewalks</td><td>Nothing needs a person on the course</td><td>Same full run</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Seals and joints handle dust</td><td>Electronics sealed in the body; port seal</td><td>Wheel motors sit outside the body: show the knuckles are covered or explain</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Dock seals before the hatch opens</td><td>Collar presses the foam; seated switch before hatch open</td><td>Switch log during docking</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Push against a straight surface (airlock)</td><td>Rover backs the module into a flat wall port</td><td>Docking run, seated switch</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Gripper or holder for a round load</td><td>Saddle and clamps, plus the claw</td><td>Depends on the loading fix</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Mission 1: leave the landing zone</td><td>Drive, turn, avoid the lander</td><td>Course run</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Mission 2: find and line up with the cargo</td><td>Markers on the module, lidar</td><td>Course run</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Mission 3: pick up and secure</td><td>Lift and clamps</td><td>Depends on the loading fix</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Mission 4: carry over rocks and slopes</td><td>Rocker-bogie</td><td>Course run with the module on board</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Mission 5: place in the receiving zone</td><td>Dock, or set down on stands</td><td>Docking run</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Mission 6: full cycle with time, distance, energy, accuracy</td><td>Encoders, markers, timer</td><td>Needs the current sensor for energy</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Excellence: full autonomous route from pad to dock</td><td>Mission steps on the Pi</td><td>Hands-off run on video</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Excellence: dust seal tested with a regolith substitute</td><td>Foam seal</td><td>Sand test</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>Excellence: power model with solar recharge time</td><td>Spreadsheet plus measured data</td><td>Needs the current sensor</td><td><span class="cov part">Partly</span></td></tr>
+<tr><td>Innovation: self-parks in a garage</td><td>Not planned yet</td><td>One extra marker and a few lines of code</td><td><span class="cov gap">Gap</span></td></tr>
+<tr><td>Innovation: camera feed on a habitat display</td><td>Pi web page with the camera and live data</td><td>Show it on a laptop during the run</td><td><span class="cov ok">Covered</span></td></tr>
+<tr><td>High school: module fits a 24 in cube</td><td>24.0 in long with the docking ring</td><td>Measure it</td><td><span class="cov ok">Covered</span></td></tr></tbody></table></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Requirements coverage</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S12 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section><section class="page">
+<div class="ph"><span class="sn">S13</span><h2>Values marked proposed need a team decision before CDR</h2></div>
+<div class="two"><div><h3>Values the drawings use that the check doesn't give <span class="tag">proposed</span></h3>
+<table><thead><tr><th style="width:24%">Item</th><th>Value used in the drawings</th><th style="width:13%">Sheet</th></tr></thead>
+<tbody><tr><td>Loading fix</td><td>Drawn as lift from underneath, the check&#x27;s recommendation. Record the team&#x27;s decision.</td><td>S7, S8</td></tr>
+<tr><td>Fuse and main wiring</td><td>F1 15 A, 14 AWG from the battery to the bus</td><td>S2</td></tr>
+<tr><td>Current shunt</td><td>5 mΩ for the INA226 (≈ 16.4 A full scale)</td><td>S2</td></tr>
+<tr><td>Battery sense</td><td>100 kΩ / 27 kΩ divider with 100 nF to GP26</td><td>S2</td></tr>
+<tr><td>Bulk capacitors</td><td>C1 470 µF at the drivers, C2 1000 µF on the servo rail</td><td>S2, S5</td></tr>
+<tr><td>Pi supply</td><td>U8: 5 V, 5 A converter from the 12 V bus</td><td>S2, S6</td></tr>
+<tr><td>STBY pull-down</td><td>10 kΩ to ground</td><td>S4</td></tr>
+<tr><td>Motor PWM</td><td>PCA9685 #2 at ≈ 1 kHz; channel order and wheel-to-driver mapping as drawn</td><td>S4</td></tr>
+<tr><td>Wheel motor current</td><td>Check stall current against the TB6612&#x27;s 1.2 A per channel</td><td>S4</td></tr>
+<tr><td>L16 wiring</td><td>Wire colours differ between sources: wire by the datasheet. Pot powered from 3.3 V</td><td>S4</td></tr>
+<tr><td>Servo roles</td><td>S0 turret, S1 shoulder, S2 elbow, S3 wrist, S4 claw, S5/S6 clamps, S7 rack or spare</td><td>S5</td></tr>
+<tr><td>Pi and Pico messages</td><td>20 per second each way; 0.5 s heartbeat timeout</td><td>S6, S11</td></tr>
+<tr><td>Safe stop limits</td><td>15° tilt; hatch closes if SEATED drops</td><td>S10, S11</td></tr>
+<tr><td>Geometry</td><td>Rover length ≈ 20 in; heights, module diameter, turret, mast and panel positions</td><td>S7</td></tr></tbody></table></div>
+<div><h3>Sources</h3><ul class="src"><li>Project L.I.F.T. full project check and CDR plan, Nov 16, 2026 (team document)</li><li><a href="https://toshiba.semicon-storage.com/info/docget.jsp?did=10660">Toshiba TB6612FNG datasheet</a></li><li><a href="https://www.ti.com/lit/gpn/ina226">TI INA226 datasheet</a></li><li><a href="https://cdn.robotshop.com/media/F/Fir/RB-Fir-111/pdf/ActuonixL16Datasheet.pdf">Actuonix L16 datasheet</a></li><li><a href="https://pip-assets.raspberrypi.com/categories/685-app-notes-guides-whitepapers/documents/RP-009856-WP-1-USB%20Power%20delivery%20on%20Raspberry%20Pi%205.pdf">Raspberry Pi 5 USB power delivery white paper</a></li><li><a href="https://waveshare.com/wiki/RPLIDAR_C1">RPLIDAR C1 wiki (Waveshare)</a></li><li><a href="https://learn.adafruit.com/adafruit-9-dof-orientation-imu-fusion-breakout-bno085">Adafruit BNO085 guide</a></li><li><a href="https://www.mikrocontroller.net/attachment/563792/CN3722-CONSONANCE.pdf">CN3722 datasheet</a></li><li><a href="https://robotshop.com/products/e-s-motor-12v-micro-metal-gearmotor-w-encoder-cable-105rpm">Wheel gearmotor, 12 V 105 rpm with encoder (RobotShop)</a></li><li><a href="https://hackaday.com/2024/09/04/the-worsening-raspberry-pi-rp2350-e9-erratum-situation/">RP2350-E9 erratum overview (Hackaday)</a></li></ul><p class="small">Not consulted: the CAD files, the parts spreadsheets, the project website and the HUNCH project page were not reachable when these drawings were made.</p>
+<p class="small">PNG and SVG copies of every drawing are in the images and figures folders.</p>
+<h3 style="margin-top:.2in">Reading the drawings</h3><ul class="src"><li>Line colours: red 12 V battery bus, orange 6 V servo rail, purple 5 V, gold 3.3 V, black ground, blue signals, green I2C, teal USB, brown motor leads, dotted teal radio.</li><li>A flag-shaped net label joins wires with the same name; “→ S4” means the net continues on sheet S4.</li><li>A dashed box or an orange “proposed” tag marks a part or value that isn’t in the Nov 16 check.</li><li>U, DRV, R, C, F, SW and J are the usual reference designators: chips, drivers, resistors, capacitors, fuse, switch, connector.</li></ul></div></div>
+<div class="tb">
+<div><b>Project L.I.F.T.</b> · 1:12 cargo transport rover<br>NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)</div>
+<div><b>Items to confirm and sources</b><br>Source: Nov 16, 2026 project check</div>
+<div><span class="big">S13 of S13</span></div>
+<div>Rev A · 2026-12-11<br>Units: inches unless marked</div>
+<div class="r2 s2">Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry</div>
+<div class="r2 s2">Drawings generated with Claude from the team&#x27;s Nov 16 design data. Schematic, not CAD; no test results shown.</div>
+</div>
+</section>
+</body></html>

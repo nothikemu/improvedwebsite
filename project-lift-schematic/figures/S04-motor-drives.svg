@@ -1,0 +1,506 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 710" width="1000" height="710" role="img" aria-label="Motor drive schematic"><title>Motor drive schematic</title><style>
+.t{font-family:Inter,'Inter Display','Liberation Sans',Arial,sans-serif;font-size:13px;fill:#14181f;font-feature-settings:'tnum'}
+.ts{font-size:12px;fill:#4a5361}
+.tb{font-weight:600}
+.th{font-size:15px;font-weight:700}
+.tx{font-size:19px;font-weight:700}
+.tw{fill:#fff}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.tc-pwr{fill:#c62828}.tc-6v{fill:#d35400}.tc-5v{fill:#7b1fa2}.tc-3v{fill:#8d6e00}
+.tc-sig{fill:#1a4fc4}.tc-i2c{fill:#137a40}.tc-usb{fill:#00727d}.tc-mot{fill:#6d4c41}.tc-dim{fill:#4a5361}
+.box{fill:#fff;stroke:#14181f;stroke-width:1.4}
+.boxa{fill:#fff;stroke:#14181f;stroke-width:1.4;stroke-dasharray:6 4}
+.boxt{fill:#eef3f8;stroke:#14181f;stroke-width:1.2}
+.boxk{fill:#14181f;stroke:#14181f}
+.zone{fill:#f4f6f9;stroke:#c9d0d9;stroke-width:1}
+.w{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.w-pwr{stroke:#c62828;stroke-width:2.6}
+.w-6v{stroke:#e8710a;stroke-width:2.6}
+.w-5v{stroke:#8e24aa;stroke-width:2.2}
+.w-3v{stroke:#b08900;stroke-width:1.8}
+.w-gnd{stroke:#14181f;stroke-width:1.8}
+.w-sig{stroke:#1e5bd8;stroke-width:1.5}
+.w-i2c{stroke:#178a4c;stroke-width:2}
+.w-usb{stroke:#00838f;stroke-width:2.4}
+.w-mot{stroke:#6d4c41;stroke-width:2}
+.w-rf{stroke:#00838f;stroke-width:1.6;stroke-dasharray:2 5}
+.w-ink{stroke:#14181f;stroke-width:1.4}
+.w-thin{stroke:#14181f;stroke-width:1}
+.w-dim{stroke:#4a5361;stroke-width:1}
+.w-ph{stroke:#5f6b7a;stroke-width:1.4;stroke-dasharray:14 4 3 4}
+.w-route{stroke:#1e5bd8;stroke-width:2.4;stroke-dasharray:9 6}
+.f-pwr{fill:#c62828}.f-6v{fill:#e8710a}.f-5v{fill:#8e24aa}.f-3v{fill:#b08900}.f-gnd{fill:#14181f}
+.f-sig{fill:#1e5bd8}.f-i2c{fill:#178a4c}.f-usb{fill:#00838f}.f-mot{fill:#6d4c41}.f-ink{fill:#14181f}.f-dim{fill:#4a5361}
+.f-white{fill:#fff}.f-paper{fill:#f4f6f9}.f-ground{fill:#e9e4dc}.f-rock{fill:#cfc6b8;stroke:#8a7f70;stroke-width:1}
+.f-metal{fill:#d9dee5;stroke:#14181f;stroke-width:1.2}.f-body{fill:#e7ecf2;stroke:#14181f;stroke-width:1.4}
+.f-mod{fill:#fbfcfd;stroke:#14181f;stroke-width:1.4}.f-wheel{fill:#3a414c;stroke:#14181f;stroke-width:1}
+.f-hub{fill:#c9d0d9}.f-foam{fill:#f6d36b;stroke:#14181f;stroke-width:1}.f-ply{fill:#e3c79a;stroke:#14181f;stroke-width:1.2}
+.f-ok{fill:#2e7d32}.f-part{fill:#e8a400}.f-gap{fill:#c62828}.f-bar{fill:#1e5bd8}.f-barq{fill:#b9c6dc}
+.f-tag{fill:#fff4e5;stroke:#e8710a;stroke-width:1}
+</style><rect y="0" width="1000" height="710" fill="#fff"/>
+<rect x="30" y="30" width="170" height="400" rx="3" class="box"/>
+<text x="39" y="49" class="t tb">U3 · PCA9685 #2</text>
+<text x="39" y="66" class="t ts">0x41 · ≈1 kHz</text>
+<text x="39" y="81" class="t ts">I2C + 3.3 V from S3</text>
+<text x="194" y="100" class="t ts" text-anchor="end">CH0</text>
+<rect x="200" y="93" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,96 222,96" class="w w-sig"/>
+<polygon points="222,96 230,87 295.4,87 295.4,105 230,105" class="box"/>
+<polygon points="222,96 230,87 295.4,87 295.4,105 230,105" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="100.5" class="t ts tc-sig tb">M1_PWM</text>
+<text x="194" y="120" class="t ts" text-anchor="end">CH1</text>
+<rect x="200" y="113" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,116 222,116" class="w w-sig"/>
+<polygon points="222,116 230,107 297.6,107 297.6,125 230,125" class="box"/>
+<polygon points="222,116 230,107 297.6,107 297.6,125 230,125" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="120.5" class="t ts tc-sig tb">M2_PWM</text>
+<text x="194" y="140" class="t ts" text-anchor="end">CH2</text>
+<rect x="200" y="133" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,136 222,136" class="w w-sig"/>
+<polygon points="222,136 230,127 297.8,127 297.8,145 230,145" class="box"/>
+<polygon points="222,136 230,127 297.8,127 297.8,145 230,145" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="140.5" class="t ts tc-sig tb">M3_PWM</text>
+<text x="194" y="160" class="t ts" text-anchor="end">CH3</text>
+<rect x="200" y="153" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,156 222,156" class="w w-sig"/>
+<polygon points="222,156 230,147 298.2,147 298.2,165 230,165" class="box"/>
+<polygon points="222,156 230,147 298.2,147 298.2,165 230,165" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="160.5" class="t ts tc-sig tb">M4_PWM</text>
+<text x="194" y="180" class="t ts" text-anchor="end">CH4</text>
+<rect x="200" y="173" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,176 222,176" class="w w-sig"/>
+<polygon points="222,176 230,167 297.7,167 297.7,185 230,185" class="box"/>
+<polygon points="222,176 230,167 297.7,167 297.7,185 230,185" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="180.5" class="t ts tc-sig tb">M5_PWM</text>
+<text x="194" y="200" class="t ts" text-anchor="end">CH5</text>
+<rect x="200" y="193" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,196 222,196" class="w w-sig"/>
+<polygon points="222,196 230,187 297.3,187 297.3,205 230,205" class="box"/>
+<polygon points="222,196 230,187 297.3,187 297.3,205 230,205" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="200.5" class="t ts tc-sig tb">M6_PWM</text>
+<text x="194" y="220" class="t ts" text-anchor="end">CH6</text>
+<rect x="200" y="213" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,216 222,216" class="w w-sig"/>
+<polygon points="222,216 230,207 297.5,207 297.5,225 230,225" class="box"/>
+<polygon points="222,216 230,207 297.5,207 297.5,225 230,225" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="220.5" class="t ts tc-sig tb">L16_PWM</text>
+<text x="194" y="240" class="t ts" text-anchor="end">CH7</text>
+<rect x="200" y="233" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,236 222,236" class="w w-sig"/>
+<polygon points="222,236 230,227 284.2,227 284.2,245 230,245" class="box"/>
+<polygon points="222,236 230,227 284.2,227 284.2,245 230,245" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="240.5" class="t ts tc-sig tb">M5_IN1</text>
+<text x="194" y="260" class="t ts" text-anchor="end">CH8</text>
+<rect x="200" y="253" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,256 222,256" class="w w-sig"/>
+<polygon points="222,256 230,247 286.6,247 286.6,265 230,265" class="box"/>
+<polygon points="222,256 230,247 286.6,247 286.6,265 230,265" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="260.5" class="t ts tc-sig tb">M5_IN2</text>
+<text x="194" y="280" class="t ts" text-anchor="end">CH9</text>
+<rect x="200" y="273" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,276 222,276" class="w w-sig"/>
+<polygon points="222,276 230,267 283.8,267 283.8,285 230,285" class="box"/>
+<polygon points="222,276 230,267 283.8,267 283.8,285 230,285" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="280.5" class="t ts tc-sig tb">M6_IN1</text>
+<text x="194" y="300" class="t ts" text-anchor="end">CH10</text>
+<rect x="200" y="293" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,296 222,296" class="w w-sig"/>
+<polygon points="222,296 230,287 286.2,287 286.2,305 230,305" class="box"/>
+<polygon points="222,296 230,287 286.2,287 286.2,305 230,305" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="300.5" class="t ts tc-sig tb">M6_IN2</text>
+<text x="194" y="320" class="t ts" text-anchor="end">CH11</text>
+<rect x="200" y="313" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,316 222,316" class="w w-sig"/>
+<polygon points="222,316 230,307 284,307 284,325 230,325" class="box"/>
+<polygon points="222,316 230,307 284,307 284,325 230,325" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="320.5" class="t ts tc-sig tb">L16_IN1</text>
+<text x="194" y="340" class="t ts" text-anchor="end">CH12</text>
+<rect x="200" y="333" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,336 222,336" class="w w-sig"/>
+<polygon points="222,336 230,327 286.4,327 286.4,345 230,345" class="box"/>
+<polygon points="222,336 230,327 286.4,327 286.4,345 230,345" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="340.5" class="t ts tc-sig tb">L16_IN2</text>
+<text x="194" y="360" class="t ts" text-anchor="end">CH13</text>
+<rect x="200" y="353" width="6" height="6" rx="0" class="f-ink"/>
+<text x="214" y="360" class="t ts">spare</text>
+<text x="194" y="380" class="t ts" text-anchor="end">CH14</text>
+<rect x="200" y="373" width="6" height="6" rx="0" class="f-ink"/>
+<text x="214" y="380" class="t ts">spare</text>
+<text x="194" y="400" class="t ts" text-anchor="end">CH15</text>
+<rect x="200" y="393" width="6" height="6" rx="0" class="f-ink"/>
+<text x="214" y="400" class="t ts">spare</text>
+<rect x="40" y="407" width="153.6" height="15" rx="7" class="f-tag"/>
+<text x="45" y="418" class="t" style="font-size:11px;fill:#a04000">PWM frequency: proposed</text>
+<rect x="30" y="460" width="170" height="240" rx="3" class="box"/>
+<text x="39" y="479" class="t tb">U2 · PCA9685 #1</text>
+<text x="39" y="496" class="t ts">0x40 · 50 Hz</text>
+<text x="39" y="511" class="t ts">CH0–7 servos (S5)</text>
+<text x="39" y="526" class="t ts">CH8–15 fully on/off</text>
+<text x="194" y="549" class="t ts" text-anchor="end">CH8</text>
+<rect x="200" y="542" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,545 222,545" class="w w-sig"/>
+<polygon points="222,545 230,536 281.8,536 281.8,554 230,554" class="box"/>
+<polygon points="222,545 230,536 281.8,536 281.8,554 230,554" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="549.5" class="t ts tc-sig tb">M1_IN1</text>
+<text x="194" y="569" class="t ts" text-anchor="end">CH9</text>
+<rect x="200" y="562" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,565 222,565" class="w w-sig"/>
+<polygon points="222,565 230,556 284.2,556 284.2,574 230,574" class="box"/>
+<polygon points="222,565 230,556 284.2,556 284.2,574 230,574" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="569.5" class="t ts tc-sig tb">M1_IN2</text>
+<text x="194" y="589" class="t ts" text-anchor="end">CH10</text>
+<rect x="200" y="582" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,585 222,585" class="w w-sig"/>
+<polygon points="222,585 230,576 284.1,576 284.1,594 230,594" class="box"/>
+<polygon points="222,585 230,576 284.1,576 284.1,594 230,594" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="589.5" class="t ts tc-sig tb">M2_IN1</text>
+<text x="194" y="609" class="t ts" text-anchor="end">CH11</text>
+<rect x="200" y="602" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,605 222,605" class="w w-sig"/>
+<polygon points="222,605 230,596 286.5,596 286.5,614 230,614" class="box"/>
+<polygon points="222,605 230,596 286.5,596 286.5,614 230,614" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="609.5" class="t ts tc-sig tb">M2_IN2</text>
+<text x="194" y="629" class="t ts" text-anchor="end">CH12</text>
+<rect x="200" y="622" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,625 222,625" class="w w-sig"/>
+<polygon points="222,625 230,616 284.3,616 284.3,634 230,634" class="box"/>
+<polygon points="222,625 230,616 284.3,616 284.3,634 230,634" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="629.5" class="t ts tc-sig tb">M3_IN1</text>
+<text x="194" y="649" class="t ts" text-anchor="end">CH13</text>
+<rect x="200" y="642" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,645 222,645" class="w w-sig"/>
+<polygon points="222,645 230,636 286.7,636 286.7,654 230,654" class="box"/>
+<polygon points="222,645 230,636 286.7,636 286.7,654 230,654" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="649.5" class="t ts tc-sig tb">M3_IN2</text>
+<text x="194" y="669" class="t ts" text-anchor="end">CH14</text>
+<rect x="200" y="662" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,665 222,665" class="w w-sig"/>
+<polygon points="222,665 230,656 284.6,656 284.6,674 230,674" class="box"/>
+<polygon points="222,665 230,656 284.6,656 284.6,674 230,674" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="669.5" class="t ts tc-sig tb">M4_IN1</text>
+<text x="194" y="689" class="t ts" text-anchor="end">CH15</text>
+<rect x="200" y="682" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="200,685 222,685" class="w w-sig"/>
+<polygon points="222,685 230,676 287,676 287,694 230,694" class="box"/>
+<polygon points="222,685 230,676 287,676 287,694 230,694" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="233" y="689.5" class="t ts tc-sig tb">M4_IN2</text>
+<rect x="420" y="20" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="39" class="t tb">DRV1 · TB6612</text>
+<text x="426" y="64" class="t ts">AIN1</text>
+<polyline points="420,60 402,60" class="w w-sig"/>
+<polygon points="402,60 394,51 342.2,51 342.2,69 394,69" class="box"/>
+<polygon points="402,60 394,51 342.2,51 342.2,69 394,69" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="349.2" y="64.5" class="t ts tc-sig tb">M1_IN1</text>
+<text x="426" y="80" class="t ts">AIN2</text>
+<polyline points="420,76 402,76" class="w w-sig"/>
+<polygon points="402,76 394,67 339.8,67 339.8,85 394,85" class="box"/>
+<polygon points="402,76 394,67 339.8,67 339.8,85 394,85" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.8" y="80.5" class="t ts tc-sig tb">M1_IN2</text>
+<text x="426" y="96" class="t ts">PWMA</text>
+<polyline points="420,92 402,92" class="w w-sig"/>
+<polygon points="402,92 394,83 328.6,83 328.6,101 394,101" class="box"/>
+<polygon points="402,92 394,83 328.6,83 328.6,101 394,101" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="335.6" y="96.5" class="t ts tc-sig tb">M1_PWM</text>
+<text x="426" y="112" class="t ts">BIN1</text>
+<polyline points="420,108 402,108" class="w w-sig"/>
+<polygon points="402,108 394,99 339.9,99 339.9,117 394,117" class="box"/>
+<polygon points="402,108 394,99 339.9,99 339.9,117 394,117" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.9" y="112.5" class="t ts tc-sig tb">M2_IN1</text>
+<text x="426" y="128" class="t ts">BIN2</text>
+<polyline points="420,124 402,124" class="w w-sig"/>
+<polygon points="402,124 394,115 337.5,115 337.5,133 394,133" class="box"/>
+<polygon points="402,124 394,115 337.5,115 337.5,133 394,133" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.5" y="128.5" class="t ts tc-sig tb">M2_IN2</text>
+<text x="426" y="144" class="t ts">PWMB</text>
+<polyline points="420,140 402,140" class="w w-sig"/>
+<polygon points="402,140 394,131 326.4,131 326.4,149 394,149" class="box"/>
+<polygon points="402,140 394,131 326.4,131 326.4,149 394,149" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.4" y="144.5" class="t ts tc-sig tb">M2_PWM</text>
+<text x="426" y="160" class="t ts">STBY</text>
+<polyline points="420,156 402,156" class="w w-sig"/>
+<polygon points="402,156 394,147 349.8,147 349.8,165 394,165" class="box"/>
+<polygon points="402,156 394,147 349.8,147 349.8,165 394,165" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="160.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="64" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="80" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="106" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="122" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="142" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="158" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="174" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,138 590,138" class="w w-pwr"/>
+<polygon points="590,138 598,129 667.2,129 667.2,147 598,147" class="box"/>
+<polygon points="590,138 598,129 667.2,129 667.2,147 598,147" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="142.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,154 590,154" class="w w-3v"/>
+<polygon points="590,154 598,145 642,145 642,163 598,163" class="box"/>
+<polygon points="590,154 598,145 642,145 642,163 598,163" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="158.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,170 574,170" class="w w-gnd"/>
+<line x1="574" y1="170" x2="574" y2="173" class="w w-gnd"/>
+<line x1="565" y1="173" x2="583" y2="173" class="w w-gnd"/>
+<line x1="568" y1="177" x2="580" y2="177" class="w w-gnd"/>
+<line x1="571" y1="181" x2="577" y2="181" class="w w-gnd"/>
+<polyline points="560,60 635,60" class="w w-mot"/>
+<polyline points="560,76 635,76" class="w w-mot"/>
+<circle cx="650" cy="68" r="15" class="box"/>
+<text x="650" y="73" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="66" class="t tb">M1 · left front</text>
+<text x="673" y="82" class="t ts">enc → GP0/1</text>
+<polyline points="560,102 635,102" class="w w-mot"/>
+<polyline points="560,118 635,118" class="w w-mot"/>
+<circle cx="650" cy="110" r="15" class="box"/>
+<text x="650" y="115" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="108" class="t tb">M2 · left middle</text>
+<text x="673" y="124" class="t ts">enc → GP2/3</text>
+<rect x="420" y="190" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="209" class="t tb">DRV2 · TB6612</text>
+<text x="426" y="234" class="t ts">AIN1</text>
+<polyline points="420,230 402,230" class="w w-sig"/>
+<polygon points="402,230 394,221 339.7,221 339.7,239 394,239" class="box"/>
+<polygon points="402,230 394,221 339.7,221 339.7,239 394,239" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.7" y="234.5" class="t ts tc-sig tb">M3_IN1</text>
+<text x="426" y="250" class="t ts">AIN2</text>
+<polyline points="420,246 402,246" class="w w-sig"/>
+<polygon points="402,246 394,237 337.3,237 337.3,255 394,255" class="box"/>
+<polygon points="402,246 394,237 337.3,237 337.3,255 394,255" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.3" y="250.5" class="t ts tc-sig tb">M3_IN2</text>
+<text x="426" y="266" class="t ts">PWMA</text>
+<polyline points="420,262 402,262" class="w w-sig"/>
+<polygon points="402,262 394,253 326.2,253 326.2,271 394,271" class="box"/>
+<polygon points="402,262 394,253 326.2,253 326.2,271 394,271" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.2" y="266.5" class="t ts tc-sig tb">M3_PWM</text>
+<text x="426" y="282" class="t ts">BIN1</text>
+<polyline points="420,278 402,278" class="w w-sig"/>
+<polygon points="402,278 394,269 339.4,269 339.4,287 394,287" class="box"/>
+<polygon points="402,278 394,269 339.4,269 339.4,287 394,287" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.4" y="282.5" class="t ts tc-sig tb">M4_IN1</text>
+<text x="426" y="298" class="t ts">BIN2</text>
+<polyline points="420,294 402,294" class="w w-sig"/>
+<polygon points="402,294 394,285 337,285 337,303 394,303" class="box"/>
+<polygon points="402,294 394,285 337,285 337,303 394,303" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344" y="298.5" class="t ts tc-sig tb">M4_IN2</text>
+<text x="426" y="314" class="t ts">PWMB</text>
+<polyline points="420,310 402,310" class="w w-sig"/>
+<polygon points="402,310 394,301 325.8,301 325.8,319 394,319" class="box"/>
+<polygon points="402,310 394,301 325.8,301 325.8,319 394,319" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="332.8" y="314.5" class="t ts tc-sig tb">M4_PWM</text>
+<text x="426" y="330" class="t ts">STBY</text>
+<polyline points="420,326 402,326" class="w w-sig"/>
+<polygon points="402,326 394,317 349.8,317 349.8,335 394,335" class="box"/>
+<polygon points="402,326 394,317 349.8,317 349.8,335 394,335" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="330.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="234" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="250" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="276" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="292" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="312" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="328" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="344" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,308 590,308" class="w w-pwr"/>
+<polygon points="590,308 598,299 667.2,299 667.2,317 598,317" class="box"/>
+<polygon points="590,308 598,299 667.2,299 667.2,317 598,317" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="312.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,324 590,324" class="w w-3v"/>
+<polygon points="590,324 598,315 642,315 642,333 598,333" class="box"/>
+<polygon points="590,324 598,315 642,315 642,333 598,333" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="328.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,340 574,340" class="w w-gnd"/>
+<line x1="574" y1="340" x2="574" y2="343" class="w w-gnd"/>
+<line x1="565" y1="343" x2="583" y2="343" class="w w-gnd"/>
+<line x1="568" y1="347" x2="580" y2="347" class="w w-gnd"/>
+<line x1="571" y1="351" x2="577" y2="351" class="w w-gnd"/>
+<polyline points="560,230 635,230" class="w w-mot"/>
+<polyline points="560,246 635,246" class="w w-mot"/>
+<circle cx="650" cy="238" r="15" class="box"/>
+<text x="650" y="243" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="236" class="t tb">M3 · left rear</text>
+<text x="673" y="252" class="t ts">enc → GP4/5</text>
+<polyline points="560,272 635,272" class="w w-mot"/>
+<polyline points="560,288 635,288" class="w w-mot"/>
+<circle cx="650" cy="280" r="15" class="box"/>
+<text x="650" y="285" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="278" class="t tb">M4 · right front</text>
+<text x="673" y="294" class="t ts">enc → GP6/7</text>
+<rect x="420" y="360" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="379" class="t tb">DRV3 · TB6612</text>
+<text x="426" y="404" class="t ts">AIN1</text>
+<polyline points="420,400 402,400" class="w w-sig"/>
+<polygon points="402,400 394,391 339.8,391 339.8,409 394,409" class="box"/>
+<polygon points="402,400 394,391 339.8,391 339.8,409 394,409" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="346.8" y="404.5" class="t ts tc-sig tb">M5_IN1</text>
+<text x="426" y="420" class="t ts">AIN2</text>
+<polyline points="420,416 402,416" class="w w-sig"/>
+<polygon points="402,416 394,407 337.4,407 337.4,425 394,425" class="box"/>
+<polygon points="402,416 394,407 337.4,407 337.4,425 394,425" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.4" y="420.5" class="t ts tc-sig tb">M5_IN2</text>
+<text x="426" y="436" class="t ts">PWMA</text>
+<polyline points="420,432 402,432" class="w w-sig"/>
+<polygon points="402,432 394,423 326.3,423 326.3,441 394,441" class="box"/>
+<polygon points="402,432 394,423 326.3,423 326.3,441 394,441" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.3" y="436.5" class="t ts tc-sig tb">M5_PWM</text>
+<text x="426" y="452" class="t ts">BIN1</text>
+<polyline points="420,448 402,448" class="w w-sig"/>
+<polygon points="402,448 394,439 340.2,439 340.2,457 394,457" class="box"/>
+<polygon points="402,448 394,439 340.2,439 340.2,457 394,457" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="347.2" y="452.5" class="t ts tc-sig tb">M6_IN1</text>
+<text x="426" y="468" class="t ts">BIN2</text>
+<polyline points="420,464 402,464" class="w w-sig"/>
+<polygon points="402,464 394,455 337.8,455 337.8,473 394,473" class="box"/>
+<polygon points="402,464 394,455 337.8,455 337.8,473 394,473" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.8" y="468.5" class="t ts tc-sig tb">M6_IN2</text>
+<text x="426" y="484" class="t ts">PWMB</text>
+<polyline points="420,480 402,480" class="w w-sig"/>
+<polygon points="402,480 394,471 326.7,471 326.7,489 394,489" class="box"/>
+<polygon points="402,480 394,471 326.7,471 326.7,489 394,489" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.7" y="484.5" class="t ts tc-sig tb">M6_PWM</text>
+<text x="426" y="500" class="t ts">STBY</text>
+<polyline points="420,496 402,496" class="w w-sig"/>
+<polygon points="402,496 394,487 349.8,487 349.8,505 394,505" class="box"/>
+<polygon points="402,496 394,487 349.8,487 349.8,505 394,505" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="500.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="404" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="420" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="446" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="462" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="482" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="498" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="514" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,478 590,478" class="w w-pwr"/>
+<polygon points="590,478 598,469 667.2,469 667.2,487 598,487" class="box"/>
+<polygon points="590,478 598,469 667.2,469 667.2,487 598,487" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="482.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,494 590,494" class="w w-3v"/>
+<polygon points="590,494 598,485 642,485 642,503 598,503" class="box"/>
+<polygon points="590,494 598,485 642,485 642,503 598,503" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="498.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,510 574,510" class="w w-gnd"/>
+<line x1="574" y1="510" x2="574" y2="513" class="w w-gnd"/>
+<line x1="565" y1="513" x2="583" y2="513" class="w w-gnd"/>
+<line x1="568" y1="517" x2="580" y2="517" class="w w-gnd"/>
+<line x1="571" y1="521" x2="577" y2="521" class="w w-gnd"/>
+<polyline points="560,400 635,400" class="w w-mot"/>
+<polyline points="560,416 635,416" class="w w-mot"/>
+<circle cx="650" cy="408" r="15" class="box"/>
+<text x="650" y="413" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="406" class="t tb">M5 · right middle</text>
+<text x="673" y="422" class="t ts">enc → GP8/9</text>
+<polyline points="560,442 635,442" class="w w-mot"/>
+<polyline points="560,458 635,458" class="w w-mot"/>
+<circle cx="650" cy="450" r="15" class="box"/>
+<text x="650" y="455" class="t tb" text-anchor="middle">M</text>
+<text x="673" y="448" class="t tb">M6 · right rear</text>
+<text x="673" y="464" class="t ts">enc → GP10/11</text>
+<rect x="420" y="530" width="140" height="160" rx="3" class="box"/>
+<text x="430" y="549" class="t tb">DRV4 · TB6612</text>
+<text x="426" y="574" class="t ts">AIN1</text>
+<polyline points="420,570 402,570" class="w w-sig"/>
+<polygon points="402,570 394,561 340,561 340,579 394,579" class="box"/>
+<polygon points="402,570 394,561 340,561 340,579 394,579" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="347" y="574.5" class="t ts tc-sig tb">L16_IN1</text>
+<text x="426" y="590" class="t ts">AIN2</text>
+<polyline points="420,586 402,586" class="w w-sig"/>
+<polygon points="402,586 394,577 337.6,577 337.6,595 394,595" class="box"/>
+<polygon points="402,586 394,577 337.6,577 337.6,595 394,595" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="344.6" y="590.5" class="t ts tc-sig tb">L16_IN2</text>
+<text x="426" y="606" class="t ts">PWMA</text>
+<polyline points="420,602 402,602" class="w w-sig"/>
+<polygon points="402,602 394,593 326.5,593 326.5,611 394,611" class="box"/>
+<polygon points="402,602 394,593 326.5,593 326.5,611 394,611" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="333.5" y="606.5" class="t ts tc-sig tb">L16_PWM</text>
+<text x="426" y="622" class="t ts">BIN1</text>
+<text x="426" y="638" class="t ts">BIN2</text>
+<text x="426" y="654" class="t ts">PWMB</text>
+<text x="426" y="670" class="t ts">STBY</text>
+<polyline points="420,666 402,666" class="w w-sig"/>
+<polygon points="402,666 394,657 349.8,657 349.8,675 394,675" class="box"/>
+<polygon points="402,666 394,657 349.8,657 349.8,675 394,675" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="356.8" y="670.5" class="t ts tc-sig tb">STBY</text>
+<text x="554" y="574" class="t ts" text-anchor="end">AO1</text>
+<text x="554" y="590" class="t ts" text-anchor="end">AO2</text>
+<text x="554" y="616" class="t ts" text-anchor="end">BO1</text>
+<text x="554" y="632" class="t ts" text-anchor="end">BO2</text>
+<text x="554" y="652" class="t ts" text-anchor="end">VM</text>
+<text x="554" y="668" class="t ts" text-anchor="end">VCC</text>
+<text x="554" y="684" class="t ts" text-anchor="end">GND</text>
+<polyline points="560,648 590,648" class="w w-pwr"/>
+<polygon points="590,648 598,639 667.2,639 667.2,657 598,657" class="box"/>
+<polygon points="590,648 598,639 667.2,639 667.2,657 598,657" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="601" y="652.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<polyline points="560,664 590,664" class="w w-3v"/>
+<polygon points="590,664 598,655 642,655 642,673 598,673" class="box"/>
+<polygon points="590,664 598,655 642,655 642,673 598,673" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="601" y="668.5" class="t ts tc-3v tb">+3V3</text>
+<polyline points="560,680 574,680" class="w w-gnd"/>
+<line x1="574" y1="680" x2="574" y2="683" class="w w-gnd"/>
+<line x1="565" y1="683" x2="583" y2="683" class="w w-gnd"/>
+<line x1="568" y1="687" x2="580" y2="687" class="w w-gnd"/>
+<line x1="571" y1="691" x2="577" y2="691" class="w w-gnd"/>
+<polyline points="560,570 620,570" class="w w-mot"/>
+<polyline points="560,586 620,586" class="w w-mot"/>
+<rect x="620" y="562" width="110" height="32" rx="3" class="f-body"/>
+<rect x="730" y="574" width="30" height="8" rx="2" class="f-metal"/>
+<text x="675" y="583" class="t tb" text-anchor="middle">L16 · 12 V</text>
+<text x="620" y="612" class="t ts">saddle lift · pot → GP27 (S3)</text>
+<text x="568" y="624" class="t ts">spare</text>
+<text x="820" y="30" class="t ts tb">Wheel numbers (top view)</text>
+<rect x="856" y="60" width="100" height="170" rx="8" class="f-body"/>
+<rect x="840" y="72" width="14" height="32" rx="3" class="f-wheel"/>
+<rect x="958" y="72" width="14" height="32" rx="3" class="f-wheel"/>
+<text x="862" y="93" class="t ts tb">M1</text>
+<text x="950" y="93" class="t ts tb" text-anchor="end">M4</text>
+<rect x="840" y="134" width="14" height="32" rx="3" class="f-wheel"/>
+<rect x="958" y="134" width="14" height="32" rx="3" class="f-wheel"/>
+<text x="862" y="155" class="t ts tb">M2</text>
+<text x="950" y="155" class="t ts tb" text-anchor="end">M5</text>
+<rect x="840" y="196" width="14" height="32" rx="3" class="f-wheel"/>
+<rect x="958" y="196" width="14" height="32" rx="3" class="f-wheel"/>
+<text x="862" y="217" class="t ts tb">M3</text>
+<text x="950" y="217" class="t ts tb" text-anchor="end">M6</text>
+<polygon points="906,46 902,55 910,55" class="f-ink"/>
+<line x1="906" y1="58" x2="906" y2="46" class="w w-ink"/>
+<text x="914" y="52" class="t ts">front</text>
+<text x="820" y="278" class="t ts tb">STBY net (GP20 → DRV1–4)</text>
+<polyline points="830,300 980,300" class="w w-sig"/>
+<circle cx="900" cy="300" r="3.2" class="f-sig"/>
+<line x1="900" y1="300" x2="900" y2="313" class="w w-sig"/>
+<polyline points="900,313 906,318 894,323 906,328 894,333 906,338 900,343" class="w w-sig"/>
+<line x1="900" y1="343" x2="900" y2="356" class="w w-sig"/>
+<text x="910" y="332" class="t ts">10 kΩ</text>
+<line x1="900" y1="356" x2="900" y2="360" class="w w-gnd"/>
+<line x1="891" y1="360" x2="909" y2="360" class="w w-gnd"/>
+<line x1="894" y1="364" x2="906" y2="364" class="w w-gnd"/>
+<line x1="897" y1="368" x2="903" y2="368" class="w w-gnd"/>
+<rect x="830" y="381" width="122.1" height="15" rx="7" class="f-tag"/>
+<text x="835" y="392" class="t" style="font-size:11px;fill:#a04000">pull-down: proposed</text>
+<text x="820" y="414" class="t ts">holds every driver off while</text>
+<text x="820" y="429" class="t ts">the Pico boots or resets</text>
+<text x="820" y="476" class="t ts tb">TB6612, per channel</text>
+<text x="825" y="498" class="t ts tb">IN1</text>
+<text x="860" y="498" class="t ts tb">IN2</text>
+<text x="897" y="498" class="t ts tb">PWM</text>
+<text x="940" y="498" class="t ts tb">Out</text>
+<line x1="820" y1="504" x2="992" y2="504" class="w w-thin"/>
+<text x="825" y="522" class="t ts">H</text>
+<text x="860" y="522" class="t ts">L</text>
+<text x="897" y="522" class="t ts">PWM</text>
+<text x="940" y="522" class="t ts">forward</text>
+<text x="825" y="541" class="t ts">L</text>
+<text x="860" y="541" class="t ts">H</text>
+<text x="897" y="541" class="t ts">PWM</text>
+<text x="940" y="541" class="t ts">reverse</text>
+<text x="825" y="560" class="t ts">H</text>
+<text x="860" y="560" class="t ts">H</text>
+<text x="897" y="560" class="t ts">any</text>
+<text x="940" y="560" class="t ts">brake</text>
+<text x="825" y="579" class="t ts">L</text>
+<text x="860" y="579" class="t ts">L</text>
+<text x="897" y="579" class="t ts">H</text>
+<text x="940" y="579" class="t ts">coast</text>
+<text x="825" y="598" class="t ts">STBY</text>
+<text x="860" y="598" class="t ts">low</text>
+<text x="897" y="598" class="t ts"></text>
+<text x="940" y="598" class="t ts">all off</text>
+<text x="820" y="630" class="t ts">PWM low between pulses</text>
+<text x="820" y="645" class="t ts">= brief brake (datasheet)</text>
+</svg>

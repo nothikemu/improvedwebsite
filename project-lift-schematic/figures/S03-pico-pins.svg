@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" role="img" aria-label="Pico 2 controller pin map"><title>Pico 2 controller pin map</title><style>
+.t{font-family:Inter,'Inter Display','Liberation Sans',Arial,sans-serif;font-size:13px;fill:#14181f;font-feature-settings:'tnum'}
+.ts{font-size:12px;fill:#4a5361}
+.tb{font-weight:600}
+.th{font-size:15px;font-weight:700}
+.tx{font-size:19px;font-weight:700}
+.tw{fill:#fff}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.tc-pwr{fill:#c62828}.tc-6v{fill:#d35400}.tc-5v{fill:#7b1fa2}.tc-3v{fill:#8d6e00}
+.tc-sig{fill:#1a4fc4}.tc-i2c{fill:#137a40}.tc-usb{fill:#00727d}.tc-mot{fill:#6d4c41}.tc-dim{fill:#4a5361}
+.box{fill:#fff;stroke:#14181f;stroke-width:1.4}
+.boxa{fill:#fff;stroke:#14181f;stroke-width:1.4;stroke-dasharray:6 4}
+.boxt{fill:#eef3f8;stroke:#14181f;stroke-width:1.2}
+.boxk{fill:#14181f;stroke:#14181f}
+.zone{fill:#f4f6f9;stroke:#c9d0d9;stroke-width:1}
+.w{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.w-pwr{stroke:#c62828;stroke-width:2.6}
+.w-6v{stroke:#e8710a;stroke-width:2.6}
+.w-5v{stroke:#8e24aa;stroke-width:2.2}
+.w-3v{stroke:#b08900;stroke-width:1.8}
+.w-gnd{stroke:#14181f;stroke-width:1.8}
+.w-sig{stroke:#1e5bd8;stroke-width:1.5}
+.w-i2c{stroke:#178a4c;stroke-width:2}
+.w-usb{stroke:#00838f;stroke-width:2.4}
+.w-mot{stroke:#6d4c41;stroke-width:2}
+.w-rf{stroke:#00838f;stroke-width:1.6;stroke-dasharray:2 5}
+.w-ink{stroke:#14181f;stroke-width:1.4}
+.w-thin{stroke:#14181f;stroke-width:1}
+.w-dim{stroke:#4a5361;stroke-width:1}
+.w-ph{stroke:#5f6b7a;stroke-width:1.4;stroke-dasharray:14 4 3 4}
+.w-route{stroke:#1e5bd8;stroke-width:2.4;stroke-dasharray:9 6}
+.f-pwr{fill:#c62828}.f-6v{fill:#e8710a}.f-5v{fill:#8e24aa}.f-3v{fill:#b08900}.f-gnd{fill:#14181f}
+.f-sig{fill:#1e5bd8}.f-i2c{fill:#178a4c}.f-usb{fill:#00838f}.f-mot{fill:#6d4c41}.f-ink{fill:#14181f}.f-dim{fill:#4a5361}
+.f-white{fill:#fff}.f-paper{fill:#f4f6f9}.f-ground{fill:#e9e4dc}.f-rock{fill:#cfc6b8;stroke:#8a7f70;stroke-width:1}
+.f-metal{fill:#d9dee5;stroke:#14181f;stroke-width:1.2}.f-body{fill:#e7ecf2;stroke:#14181f;stroke-width:1.4}
+.f-mod{fill:#fbfcfd;stroke:#14181f;stroke-width:1.4}.f-wheel{fill:#3a414c;stroke:#14181f;stroke-width:1}
+.f-hub{fill:#c9d0d9}.f-foam{fill:#f6d36b;stroke:#14181f;stroke-width:1}.f-ply{fill:#e3c79a;stroke:#14181f;stroke-width:1.2}
+.f-ok{fill:#2e7d32}.f-part{fill:#e8a400}.f-gap{fill:#c62828}.f-bar{fill:#1e5bd8}.f-barq{fill:#b9c6dc}
+.f-tag{fill:#fff4e5;stroke:#e8710a;stroke-width:1}
+</style><rect y="0" width="1000" height="720" fill="#fff"/>
+<text x="500" y="24" class="t th" text-anchor="middle">U1 · Raspberry Pi Pico 2 (RP2350)</text>
+<text x="500" y="44" class="t ts tc-usb" text-anchor="middle">USB: serial link + 5 V from the Pi 5 (S6)</text>
+<rect x="475" y="56" width="50" height="20" rx="2" class="f-metal"/>
+<rect x="420" y="70" width="160" height="590" rx="6" class="box"/>
+<rect x="420" y="70" width="160" height="590" rx="6" fill="none" stroke="#14181f" stroke-width="2.2"/>
+<rect x="410" y="95" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="95" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="104" class="t ts">1</text>
+<text x="448" y="104" class="t ts tb">GP0</text>
+<text x="572" y="104" class="t ts" text-anchor="end">40</text>
+<text x="548" y="104" class="t ts tb" text-anchor="end">VBUS</text>
+<rect x="410" y="123" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="123" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="132" class="t ts">2</text>
+<text x="448" y="132" class="t ts tb">GP1</text>
+<text x="572" y="132" class="t ts" text-anchor="end">39</text>
+<text x="548" y="132" class="t ts tb" text-anchor="end">VSYS</text>
+<rect x="410" y="151" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="151" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="160" class="t ts">3</text>
+<text x="448" y="160" class="t ts tb">GND</text>
+<text x="572" y="160" class="t ts" text-anchor="end">38</text>
+<text x="548" y="160" class="t ts tb" text-anchor="end">GND</text>
+<polyline points="410,156 396,156" class="w w-gnd"/>
+<polyline points="590,156 604,156" class="w w-gnd"/>
+<rect x="410" y="179" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="179" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="188" class="t ts">4</text>
+<text x="448" y="188" class="t ts tb">GP2</text>
+<text x="572" y="188" class="t ts" text-anchor="end">37</text>
+<text x="548" y="188" class="t ts tb" text-anchor="end">3V3_EN</text>
+<rect x="410" y="207" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="207" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="216" class="t ts">5</text>
+<text x="448" y="216" class="t ts tb">GP3</text>
+<text x="572" y="216" class="t ts" text-anchor="end">36</text>
+<text x="548" y="216" class="t ts tb" text-anchor="end">3V3 OUT</text>
+<rect x="410" y="235" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="235" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="244" class="t ts">6</text>
+<text x="448" y="244" class="t ts tb">GP4</text>
+<text x="572" y="244" class="t ts" text-anchor="end">35</text>
+<text x="548" y="244" class="t ts tb" text-anchor="end">ADC_VREF</text>
+<rect x="410" y="263" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="263" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="272" class="t ts">7</text>
+<text x="448" y="272" class="t ts tb">GP5</text>
+<text x="572" y="272" class="t ts" text-anchor="end">34</text>
+<text x="548" y="272" class="t ts tb" text-anchor="end">GP28</text>
+<rect x="410" y="291" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="291" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="300" class="t ts">8</text>
+<text x="448" y="300" class="t ts tb">GND</text>
+<text x="572" y="300" class="t ts" text-anchor="end">33</text>
+<text x="548" y="300" class="t ts tb" text-anchor="end">AGND</text>
+<polyline points="410,296 396,296" class="w w-gnd"/>
+<rect x="410" y="319" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="319" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="328" class="t ts">9</text>
+<text x="448" y="328" class="t ts tb">GP6</text>
+<text x="572" y="328" class="t ts" text-anchor="end">32</text>
+<text x="548" y="328" class="t ts tb" text-anchor="end">GP27</text>
+<rect x="410" y="347" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="347" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="356" class="t ts">10</text>
+<text x="448" y="356" class="t ts tb">GP7</text>
+<text x="572" y="356" class="t ts" text-anchor="end">31</text>
+<text x="548" y="356" class="t ts tb" text-anchor="end">GP26</text>
+<rect x="410" y="375" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="375" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="384" class="t ts">11</text>
+<text x="448" y="384" class="t ts tb">GP8</text>
+<text x="572" y="384" class="t ts" text-anchor="end">30</text>
+<text x="548" y="384" class="t ts tb" text-anchor="end">RUN</text>
+<rect x="410" y="403" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="403" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="412" class="t ts">12</text>
+<text x="448" y="412" class="t ts tb">GP9</text>
+<text x="572" y="412" class="t ts" text-anchor="end">29</text>
+<text x="548" y="412" class="t ts tb" text-anchor="end">GP22</text>
+<rect x="410" y="431" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="431" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="440" class="t ts">13</text>
+<text x="448" y="440" class="t ts tb">GND</text>
+<text x="572" y="440" class="t ts" text-anchor="end">28</text>
+<text x="548" y="440" class="t ts tb" text-anchor="end">GND</text>
+<polyline points="410,436 396,436" class="w w-gnd"/>
+<polyline points="590,436 604,436" class="w w-gnd"/>
+<rect x="410" y="459" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="459" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="468" class="t ts">14</text>
+<text x="448" y="468" class="t ts tb">GP10</text>
+<text x="572" y="468" class="t ts" text-anchor="end">27</text>
+<text x="548" y="468" class="t ts tb" text-anchor="end">GP21</text>
+<rect x="410" y="487" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="487" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="496" class="t ts">15</text>
+<text x="448" y="496" class="t ts tb">GP11</text>
+<text x="572" y="496" class="t ts" text-anchor="end">26</text>
+<text x="548" y="496" class="t ts tb" text-anchor="end">GP20</text>
+<rect x="410" y="515" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="515" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="524" class="t ts">16</text>
+<text x="448" y="524" class="t ts tb">GP12</text>
+<text x="572" y="524" class="t ts" text-anchor="end">25</text>
+<text x="548" y="524" class="t ts tb" text-anchor="end">GP19</text>
+<rect x="410" y="543" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="543" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="552" class="t ts">17</text>
+<text x="448" y="552" class="t ts tb">GP13</text>
+<text x="572" y="552" class="t ts" text-anchor="end">24</text>
+<text x="548" y="552" class="t ts tb" text-anchor="end">GP18</text>
+<rect x="410" y="571" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="571" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="580" class="t ts">18</text>
+<text x="448" y="580" class="t ts tb">GND</text>
+<text x="572" y="580" class="t ts" text-anchor="end">23</text>
+<text x="548" y="580" class="t ts tb" text-anchor="end">GND</text>
+<polyline points="410,576 396,576" class="w w-gnd"/>
+<polyline points="590,576 604,576" class="w w-gnd"/>
+<rect x="410" y="599" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="599" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="608" class="t ts">19</text>
+<text x="448" y="608" class="t ts tb">GP14</text>
+<text x="572" y="608" class="t ts" text-anchor="end">22</text>
+<text x="548" y="608" class="t ts tb" text-anchor="end">GP17</text>
+<rect x="410" y="627" width="10" height="10" rx="1" class="f-metal"/>
+<rect x="580" y="627" width="10" height="10" rx="1" class="f-metal"/>
+<text x="428" y="636" class="t ts">20</text>
+<text x="448" y="636" class="t ts tb">GP15</text>
+<text x="572" y="636" class="t ts" text-anchor="end">21</text>
+<text x="548" y="636" class="t ts tb" text-anchor="end">GP16</text>
+<rect x="30" y="86" width="200" height="420" rx="3" class="boxt"/>
+<text x="40" y="108" class="t tb">Wheel encoders</text>
+<text x="40" y="126" class="t ts">2 Hall pins per motor</text>
+<text x="40" y="141" class="t ts">power 3.3 V, not 5 V</text>
+<text x="40" y="156" class="t ts">counted by PIO</text>
+<text x="40" y="171" class="t ts">(6 of 12 state machines)</text>
+<polyline points="410,100 230,100" class="w w-sig"/>
+<text x="330" y="95" class="t ts tc-sig" text-anchor="middle">M1 A</text>
+<polyline points="410,128 230,128" class="w w-sig"/>
+<text x="330" y="123" class="t ts tc-sig" text-anchor="middle">M1 B</text>
+<polyline points="410,184 230,184" class="w w-sig"/>
+<text x="330" y="179" class="t ts tc-sig" text-anchor="middle">M2 A</text>
+<polyline points="410,212 230,212" class="w w-sig"/>
+<text x="330" y="207" class="t ts tc-sig" text-anchor="middle">M2 B</text>
+<polyline points="410,240 230,240" class="w w-sig"/>
+<text x="330" y="235" class="t ts tc-sig" text-anchor="middle">M3 A</text>
+<polyline points="410,268 230,268" class="w w-sig"/>
+<text x="330" y="263" class="t ts tc-sig" text-anchor="middle">M3 B</text>
+<polyline points="410,324 230,324" class="w w-sig"/>
+<text x="330" y="319" class="t ts tc-sig" text-anchor="middle">M4 A</text>
+<polyline points="410,352 230,352" class="w w-sig"/>
+<text x="330" y="347" class="t ts tc-sig" text-anchor="middle">M4 B</text>
+<polyline points="410,380 230,380" class="w w-sig"/>
+<text x="330" y="375" class="t ts tc-sig" text-anchor="middle">M5 A</text>
+<polyline points="410,408 230,408" class="w w-sig"/>
+<text x="330" y="403" class="t ts tc-sig" text-anchor="middle">M5 B</text>
+<polyline points="410,464 230,464" class="w w-sig"/>
+<text x="330" y="459" class="t ts tc-sig" text-anchor="middle">M6 A</text>
+<polyline points="410,492 230,492" class="w w-sig"/>
+<text x="330" y="487" class="t ts tc-sig" text-anchor="middle">M6 B</text>
+<rect x="196" y="91" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="118" class="t ts tb" text-anchor="middle">M1</text>
+<rect x="196" y="175" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="202" class="t ts tb" text-anchor="middle">M2</text>
+<rect x="196" y="231" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="258" class="t ts tb" text-anchor="middle">M3</text>
+<rect x="196" y="315" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="342" class="t ts tb" text-anchor="middle">M4</text>
+<rect x="196" y="371" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="398" class="t ts tb" text-anchor="middle">M5</text>
+<rect x="196" y="455" width="34" height="46" rx="2" class="box"/>
+<text x="213" y="482" class="t ts tb" text-anchor="middle">M6</text>
+<polyline points="250,520 250,638" class="w w-gnd"/>
+<line x1="250" y1="638" x2="250" y2="642" class="w w-gnd"/>
+<line x1="241" y1="642" x2="259" y2="642" class="w w-gnd"/>
+<line x1="244" y1="646" x2="256" y2="646" class="w w-gnd"/>
+<line x1="247" y1="650" x2="253" y2="650" class="w w-gnd"/>
+<polyline points="250,520 270,520" class="w w-gnd"/>
+<line x1="270" y1="520" x2="280" y2="520" class="w w-sig"/>
+<line x1="320" y1="520" x2="330" y2="520" class="w w-sig"/>
+<circle cx="280" cy="520" r="2.6" class="box"/>
+<circle cx="320" cy="520" r="2.6" class="box"/>
+<line x1="282" y1="518" x2="318" y2="509" class="w w-ink"/>
+<polyline points="330,520 410,520" class="w w-sig"/>
+<text x="240" y="524" class="t ts" text-anchor="end">claw closed</text>
+<circle cx="250" cy="520" r="3.2" class="f-gnd"/>
+<polyline points="250,548 270,548" class="w w-gnd"/>
+<line x1="270" y1="548" x2="280" y2="548" class="w w-sig"/>
+<line x1="320" y1="548" x2="330" y2="548" class="w w-sig"/>
+<circle cx="280" cy="548" r="2.6" class="box"/>
+<circle cx="320" cy="548" r="2.6" class="box"/>
+<line x1="282" y1="546" x2="318" y2="537" class="w w-ink"/>
+<polyline points="330,548 410,548" class="w w-sig"/>
+<text x="240" y="552" class="t ts" text-anchor="end">clamp 1 closed</text>
+<circle cx="250" cy="548" r="3.2" class="f-gnd"/>
+<polyline points="250,604 270,604" class="w w-gnd"/>
+<line x1="270" y1="604" x2="280" y2="604" class="w w-sig"/>
+<line x1="320" y1="604" x2="330" y2="604" class="w w-sig"/>
+<circle cx="280" cy="604" r="2.6" class="box"/>
+<circle cx="320" cy="604" r="2.6" class="box"/>
+<line x1="282" y1="602" x2="318" y2="593" class="w w-ink"/>
+<polyline points="330,604 410,604" class="w w-sig"/>
+<text x="240" y="608" class="t ts" text-anchor="end">clamp 2 closed</text>
+<circle cx="250" cy="604" r="3.2" class="f-gnd"/>
+<polyline points="250,632 270,632" class="w w-gnd"/>
+<line x1="270" y1="632" x2="280" y2="632" class="w w-sig"/>
+<line x1="320" y1="632" x2="330" y2="632" class="w w-sig"/>
+<circle cx="280" cy="632" r="2.6" class="box"/>
+<circle cx="320" cy="632" r="2.6" class="box"/>
+<line x1="282" y1="630" x2="318" y2="621" class="w w-ink"/>
+<polyline points="330,632 410,632" class="w w-sig"/>
+<text x="240" y="636" class="t ts" text-anchor="end">module seated</text>
+<text x="30" y="684" class="t ts">Switches close to GND with the Pico&#x27;s internal pull-ups on:</text>
+<text x="30" y="699" class="t ts">a closed switch reads 0. This avoids the RP2350-E9 pull-down erratum.</text>
+<polyline points="590,100 640,100" class="w w-5v"/>
+<polygon points="640,100 648,91 745.8,91 745.8,109 648,109" class="box"/>
+<polygon points="640,100 648,91 745.8,91 745.8,109 648,109" fill="none" class="w w-5v" style="stroke-width:1.3"/>
+<text x="651" y="104.5" class="t ts tc-5v tb">USB 5 V ← Pi 5</text>
+<polyline points="590,212 780,212" class="w w-3v"/>
+<polygon points="780,212 788,203 864.8,203 864.8,221 788,221" class="box"/>
+<polygon points="780,212 788,203 864.8,203 864.8,221 788,221" fill="none" class="w w-3v" style="stroke-width:1.3"/>
+<text x="791" y="216.5" class="t ts tc-3v tb">+3V3 → S2</text>
+<text x="600" y="206" class="t ts tc-3v">3.3 V out · ≈100 mA of 300 mA</text>
+<text x="600" y="272" class="t ts">spare</text>
+<polyline points="590,296 690,296" class="w w-gnd"/>
+<circle cx="690" cy="212" r="3.2" class="f-3v"/>
+<line x1="690" y1="212" x2="690" y2="239" class="w w-sig"/>
+<polyline points="690,239 696,244 684,249 696,254 684,259 696,264 690,269" class="w w-sig"/>
+<line x1="690" y1="269" x2="690" y2="296" class="w w-sig"/>
+<polyline points="740,254 740,324 590,324" class="w w-sig"/>
+<polyline points="740,254 699,254" class="w w-sig"/>
+<polygon points="699,254 707,257.6 707,250.4" class="f-sig"/>
+<text x="750" y="258" class="t ts">L16 position pot</text>
+<text x="600" y="318" class="t ts tc-sig">ADC1 ← L16 wiper</text>
+<polyline points="590,352 660,352" class="w w-sig"/>
+<polygon points="660,352 668,343 789.2,343 789.2,361 668,361" class="box"/>
+<polygon points="660,352 668,343 789.2,343 789.2,361 668,361" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="671" y="356.5" class="t ts tc-sig tb">VBAT_SENSE ← S2</text>
+<text x="600" y="346" class="t ts tc-sig">ADC0</text>
+<text x="600" y="412" class="t ts">spare</text>
+<text x="600" y="468" class="t ts">spare (UART1 RX)</text>
+<polyline points="590,492 650,492" class="w w-sig"/>
+<polygon points="650,492 658,483 735.5,483 735.5,501 658,501" class="box"/>
+<polygon points="650,492 658,483 735.5,483 735.5,501 658,501" fill="none" class="w w-sig" style="stroke-width:1.3"/>
+<text x="661" y="496.5" class="t ts tc-sig tb">STBY → S4</text>
+<polyline points="590,520 680,520" class="w w-sig"/>
+<line x1="680" y1="520" x2="690" y2="520" class="w w-sig"/>
+<line x1="730" y1="520" x2="740" y2="520" class="w w-sig"/>
+<circle cx="690" cy="520" r="2.6" class="box"/>
+<circle cx="730" cy="520" r="2.6" class="box"/>
+<line x1="692" y1="518" x2="728" y2="509" class="w w-ink"/>
+<polyline points="740,520 760,520" class="w w-gnd"/>
+<text x="598" y="514" class="t ts">nose bump R</text>
+<polyline points="590,548 680,548" class="w w-sig"/>
+<line x1="680" y1="548" x2="690" y2="548" class="w w-sig"/>
+<line x1="730" y1="548" x2="740" y2="548" class="w w-sig"/>
+<circle cx="690" cy="548" r="2.6" class="box"/>
+<circle cx="730" cy="548" r="2.6" class="box"/>
+<line x1="692" y1="546" x2="728" y2="537" class="w w-ink"/>
+<polyline points="740,548 760,548" class="w w-gnd"/>
+<text x="598" y="542" class="t ts">nose bump L</text>
+<polyline points="760,520 760,552" class="w w-gnd"/>
+<line x1="760" y1="552" x2="760" y2="556" class="w w-gnd"/>
+<line x1="751" y1="556" x2="769" y2="556" class="w w-gnd"/>
+<line x1="754" y1="560" x2="766" y2="560" class="w w-gnd"/>
+<line x1="757" y1="564" x2="763" y2="564" class="w w-gnd"/>
+<circle cx="760" cy="520" r="3.2" class="f-gnd"/>
+<polyline points="590,604 805,604" class="w w-i2c"/>
+<polyline points="590,632 815,632" class="w w-i2c"/>
+<text x="600" y="598" class="t ts tc-i2c">I2C0 SCL · 400 kHz</text>
+<text x="600" y="626" class="t ts tc-i2c">I2C0 SDA</text>
+<rect x="840" y="440" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="460" class="t tb">PCA9685 #1</text>
+<text x="850" y="477" class="t ts">0x40 · servos, S5</text>
+<polyline points="805,458 840,458" class="w w-i2c"/>
+<circle cx="805" cy="458" r="3.2" class="f-i2c"/>
+<polyline points="815,474 840,474" class="w w-i2c"/>
+<circle cx="815" cy="474" r="3.2" class="f-i2c"/>
+<rect x="840" y="505" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="525" class="t tb">PCA9685 #2</text>
+<text x="850" y="542" class="t ts">0x41 · A0 bridged, S4</text>
+<polyline points="805,523 840,523" class="w w-i2c"/>
+<circle cx="805" cy="523" r="3.2" class="f-i2c"/>
+<polyline points="815,539 840,539" class="w w-i2c"/>
+<circle cx="815" cy="539" r="3.2" class="f-i2c"/>
+<rect x="840" y="570" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="590" class="t tb">BNO085 IMU</text>
+<text x="850" y="607" class="t ts">0x4A · tilt</text>
+<polyline points="805,588 840,588" class="w w-i2c"/>
+<circle cx="805" cy="588" r="3.2" class="f-i2c"/>
+<polyline points="815,604 840,604" class="w w-i2c"/>
+<circle cx="815" cy="604" r="3.2" class="f-i2c"/>
+<rect x="840" y="635" width="150" height="52" rx="3" class="box"/>
+<text x="850" y="655" class="t tb">INA226</text>
+<text x="850" y="672" class="t ts">0x45 · A0, A1 to VS, S2</text>
+<polyline points="805,653 840,653" class="w w-i2c"/>
+<circle cx="805" cy="653" r="3.2" class="f-i2c"/>
+<polyline points="815,669 840,669" class="w w-i2c"/>
+<circle cx="815" cy="669" r="3.2" class="f-i2c"/>
+<polyline points="805,458 805,604" class="w w-i2c"/>
+<polyline points="805,604 805,653" class="w w-i2c"/>
+<circle cx="805" cy="604" r="3.2" class="f-i2c"/>
+<polyline points="815,474 815,669" class="w w-i2c"/>
+<circle cx="815" cy="632" r="3.2" class="f-i2c"/>
+<text x="990" y="706" class="t ts" text-anchor="end">pull-ups on the breakout boards</text>
+</svg>

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 670" width="1000" height="670" role="img" aria-label="System block diagram"><title>System block diagram</title><style>
+.t{font-family:Inter,'Inter Display','Liberation Sans',Arial,sans-serif;font-size:13px;fill:#14181f;font-feature-settings:'tnum'}
+.ts{font-size:12px;fill:#4a5361}
+.tb{font-weight:600}
+.th{font-size:15px;font-weight:700}
+.tx{font-size:19px;font-weight:700}
+.tw{fill:#fff}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.tc-pwr{fill:#c62828}.tc-6v{fill:#d35400}.tc-5v{fill:#7b1fa2}.tc-3v{fill:#8d6e00}
+.tc-sig{fill:#1a4fc4}.tc-i2c{fill:#137a40}.tc-usb{fill:#00727d}.tc-mot{fill:#6d4c41}.tc-dim{fill:#4a5361}
+.box{fill:#fff;stroke:#14181f;stroke-width:1.4}
+.boxa{fill:#fff;stroke:#14181f;stroke-width:1.4;stroke-dasharray:6 4}
+.boxt{fill:#eef3f8;stroke:#14181f;stroke-width:1.2}
+.boxk{fill:#14181f;stroke:#14181f}
+.zone{fill:#f4f6f9;stroke:#c9d0d9;stroke-width:1}
+.w{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.w-pwr{stroke:#c62828;stroke-width:2.6}
+.w-6v{stroke:#e8710a;stroke-width:2.6}
+.w-5v{stroke:#8e24aa;stroke-width:2.2}
+.w-3v{stroke:#b08900;stroke-width:1.8}
+.w-gnd{stroke:#14181f;stroke-width:1.8}
+.w-sig{stroke:#1e5bd8;stroke-width:1.5}
+.w-i2c{stroke:#178a4c;stroke-width:2}
+.w-usb{stroke:#00838f;stroke-width:2.4}
+.w-mot{stroke:#6d4c41;stroke-width:2}
+.w-rf{stroke:#00838f;stroke-width:1.6;stroke-dasharray:2 5}
+.w-ink{stroke:#14181f;stroke-width:1.4}
+.w-thin{stroke:#14181f;stroke-width:1}
+.w-dim{stroke:#4a5361;stroke-width:1}
+.w-ph{stroke:#5f6b7a;stroke-width:1.4;stroke-dasharray:14 4 3 4}
+.w-route{stroke:#1e5bd8;stroke-width:2.4;stroke-dasharray:9 6}
+.f-pwr{fill:#c62828}.f-6v{fill:#e8710a}.f-5v{fill:#8e24aa}.f-3v{fill:#b08900}.f-gnd{fill:#14181f}
+.f-sig{fill:#1e5bd8}.f-i2c{fill:#178a4c}.f-usb{fill:#00838f}.f-mot{fill:#6d4c41}.f-ink{fill:#14181f}.f-dim{fill:#4a5361}
+.f-white{fill:#fff}.f-paper{fill:#f4f6f9}.f-ground{fill:#e9e4dc}.f-rock{fill:#cfc6b8;stroke:#8a7f70;stroke-width:1}
+.f-metal{fill:#d9dee5;stroke:#14181f;stroke-width:1.2}.f-body{fill:#e7ecf2;stroke:#14181f;stroke-width:1.4}
+.f-mod{fill:#fbfcfd;stroke:#14181f;stroke-width:1.4}.f-wheel{fill:#3a414c;stroke:#14181f;stroke-width:1}
+.f-hub{fill:#c9d0d9}.f-foam{fill:#f6d36b;stroke:#14181f;stroke-width:1}.f-ply{fill:#e3c79a;stroke:#14181f;stroke-width:1.2}
+.f-ok{fill:#2e7d32}.f-part{fill:#e8a400}.f-gap{fill:#c62828}.f-bar{fill:#1e5bd8}.f-barq{fill:#b9c6dc}
+.f-tag{fill:#fff4e5;stroke:#e8710a;stroke-width:1}
+</style><rect y="0" width="1000" height="670" fill="#fff"/>
+<rect x="20" y="30" width="190" height="50" rx="3" class="box"/>
+<text x="29" y="49" class="t tb">Solar panel · 10 W</text>
+<text x="29" y="66" class="t ts">stands upright</text>
+<rect x="20" y="104" width="190" height="50" rx="3" class="box"/>
+<text x="29" y="123" class="t tb">CN3722 MPPT charger</text>
+<text x="29" y="140" class="t ts">set to 12.6 V (3S)</text>
+<rect x="20" y="178" width="190" height="64" rx="3" class="box"/>
+<text x="29" y="197" class="t tb">3S LiPo + 3S BMS</text>
+<text x="29" y="214" class="t ts">11.1 V nominal, 12.6 V full</text>
+<text x="29" y="229" class="t ts">24.4 Wh</text>
+<rect x="20" y="266" width="190" height="64" rx="3" class="box"/>
+<text x="29" y="285" class="t tb">Fuse · INA226 shunt</text>
+<text x="29" y="302" class="t ts">kill switch</text>
+<text x="29" y="317" class="t ts">every amp is measured</text>
+<polyline points="115,80 115,104" class="w w-pwr"/>
+<polygon points="115,104 118.6,96 111.4,96" class="f-pwr"/>
+<polyline points="115,154 115,178" class="w w-pwr"/>
+<polygon points="115,178 118.6,170 111.4,170" class="f-pwr"/>
+<polyline points="115,242 115,266" class="w w-pwr"/>
+<polygon points="115,266 118.6,258 111.4,258" class="f-pwr"/>
+<polyline points="210,298 232,298" class="w w-pwr"/>
+<polyline points="232,124 232,616" class="w w-pwr"/>
+<circle cx="232" cy="298" r="3.2" class="f-pwr"/>
+<text x="224" y="470" class="t ts tc-pwr tb" text-anchor="middle" transform="rotate(-90 224 470)">12 V bus · 9.0–12.6 V</text>
+<rect x="255" y="98" width="170" height="52" rx="3" class="boxa"/>
+<text x="264" y="117" class="t tb">5 V · 5 A buck</text>
+<text x="264" y="134" class="t ts">for the Pi 5</text>
+<polyline points="232,124 255,124" class="w w-pwr"/>
+<polygon points="255,124 247,120.4 247,127.6" class="f-pwr"/>
+<polyline points="425,124 470,124" class="w w-5v"/>
+<polygon points="470,124 462,120.4 462,127.6" class="f-5v"/>
+<rect x="255" y="590" width="170" height="52" rx="3" class="box"/>
+<text x="264" y="609" class="t tb">6 V · 20 A buck</text>
+<text x="264" y="626" class="t ts">servo rail</text>
+<polyline points="232,616 255,616" class="w w-pwr"/>
+<polygon points="255,616 247,612.4 247,619.6" class="f-pwr"/>
+<polyline points="425,616 760,616" class="w w-6v"/>
+<polygon points="760,616 752,612.4 752,619.6" class="f-6v"/>
+<polyline points="232,548 470,548" class="w w-pwr"/>
+<polygon points="470,548 462,544.4 462,551.6" class="f-pwr"/>
+<circle cx="232" cy="548" r="3.2" class="f-pwr"/>
+<rect x="470" y="40" width="230" height="120" rx="3" class="box"/>
+<text x="479" y="59" class="t tb">Raspberry Pi 5</text>
+<text x="479" y="76" class="t ts">mission steps, marker reader</text>
+<text x="479" y="91" class="t ts">stereo hazard check, lidar</text>
+<text x="479" y="106" class="t ts">LoRa, habitat web page</text>
+<text x="479" y="121" class="t ts">data log</text>
+<rect x="470" y="300" width="230" height="110" rx="3" class="box"/>
+<text x="479" y="319" class="t tb">Raspberry Pi Pico 2</text>
+<text x="479" y="336" class="t ts">encoders counted by PIO</text>
+<text x="479" y="351" class="t ts">motor + servo commands</text>
+<text x="479" y="366" class="t ts">switches, tilt, current</text>
+<text x="479" y="381" class="t ts">STBY stop line</text>
+<polyline points="585,160 585,300" class="w w-usb"/>
+<polygon points="585,300 588.6,292 581.4,292" class="f-usb"/>
+<polygon points="585,160 581.4,168 588.6,168" class="f-usb"/>
+<text x="597" y="222" class="t ts tc-usb">USB serial</text>
+<text x="597" y="238" class="t ts tc-usb">commands down,</text>
+<text x="597" y="254" class="t ts tc-usb">sensor data up</text>
+<rect x="255" y="300" width="180" height="110" rx="3" class="boxt"/>
+<text x="264" y="319" class="t tb">Into the Pico</text>
+<text x="264" y="336" class="t ts">6 wheel encoders (A/B)</text>
+<text x="264" y="351" class="t ts">4 limit switches</text>
+<text x="264" y="366" class="t ts">2 nose bump switches</text>
+<text x="264" y="381" class="t ts">battery V, L16 position</text>
+<polyline points="435,355 470,355" class="w w-sig"/>
+<polygon points="470,355 462,351.4 462,358.6" class="f-sig"/>
+<rect x="760" y="290" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="312" class="t tb">BNO085 IMU</text>
+<text x="970" y="312" class="t ts tc-i2c tb" text-anchor="end">0x4A</text>
+<polyline points="730,307 760,307" class="w w-i2c"/>
+<circle cx="730" cy="307" r="3.2" class="f-i2c"/>
+<rect x="760" y="330" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="352" class="t tb">INA226 current</text>
+<text x="970" y="352" class="t ts tc-i2c tb" text-anchor="end">0x45</text>
+<polyline points="730,347 760,347" class="w w-i2c"/>
+<circle cx="730" cy="347" r="3.2" class="f-i2c"/>
+<rect x="760" y="370" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="392" class="t tb">PCA9685 #2</text>
+<text x="970" y="392" class="t ts tc-i2c tb" text-anchor="end">0x41</text>
+<polyline points="730,387 760,387" class="w w-i2c"/>
+<circle cx="730" cy="387" r="3.2" class="f-i2c"/>
+<rect x="760" y="410" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="432" class="t tb">PCA9685 #1</text>
+<text x="970" y="432" class="t ts tc-i2c tb" text-anchor="end">0x40</text>
+<polyline points="730,427 760,427" class="w w-i2c"/>
+<circle cx="730" cy="427" r="3.2" class="f-i2c"/>
+<polyline points="700,355 730,355" class="w w-i2c"/>
+<polyline points="730,307 730,427" class="w w-i2c"/>
+<text x="705" y="348" class="t ts tc-i2c tb">I2C</text>
+<rect x="760" y="30" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="50" class="t tb">Pi camera · CSI · turret</text>
+<polyline points="700,45 760,45" class="w w-sig"/>
+<rect x="760" y="68" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="88" class="t tb">Stereo camera · USB</text>
+<polyline points="730,83 760,83" class="w w-usb"/>
+<circle cx="730" cy="83" r="3.2" class="f-usb"/>
+<rect x="760" y="106" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="126" class="t tb">RPLIDAR C1 · USB</text>
+<polyline points="730,121 760,121" class="w w-usb"/>
+<circle cx="730" cy="121" r="3.2" class="f-usb"/>
+<rect x="760" y="144" width="220" height="30" rx="3" class="box"/>
+<text x="770" y="164" class="t tb">LoRa radio #1 · USB</text>
+<polyline points="730,159 760,159" class="w w-usb"/>
+<circle cx="730" cy="159" r="3.2" class="f-usb"/>
+<polyline points="700,120 730,120" class="w w-usb"/>
+<polyline points="730,83 730,159" class="w w-usb"/>
+<rect x="760" y="196" width="220" height="64" rx="3" class="box"/>
+<text x="769" y="215" class="t tb">Habitat station</text>
+<text x="769" y="232" class="t ts">laptop: live view + override</text>
+<text x="769" y="247" class="t ts">LoRa radio #2</text>
+<polyline points="870,174 870,196" class="w w-rf"/>
+<text x="878" y="190" class="t ts tc-usb">LoRa</text>
+<polyline points="700,150 715,150 715,228 760,228" class="w w-rf"/>
+<text x="719" y="220" class="t ts tc-usb">Wi-Fi</text>
+<rect x="470" y="520" width="230" height="56" rx="3" class="box"/>
+<text x="479" y="539" class="t tb">4 × TB6612 drivers</text>
+<text x="479" y="556" class="t ts">12 V motor supply</text>
+<polyline points="520,410 520,520" class="w w-sig"/>
+<text x="526" y="470" class="t ts tc-sig tb">STBY</text>
+<polyline points="870,444 870,470 630,470" class="w w-sig"/>
+<polyline points="630,470 630,520" class="w w-sig"/>
+<polygon points="630,520 633.6,512 626.4,512" class="f-sig"/>
+<text x="640" y="492" class="t ts tc-sig">speed + direction</text>
+<rect x="760" y="490" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="512" class="t tb">6 wheel motors + encoders</text>
+<rect x="760" y="534" width="220" height="34" rx="3" class="box"/>
+<text x="770" y="556" class="t tb">Actuonix L16 · saddle lift</text>
+<polyline points="700,535 730,535 730,507" class="w w-mot"/>
+<polyline points="730,507 760,507" class="w w-mot"/>
+<polygon points="760,507 752,503.4 752,510.6" class="f-mot"/>
+<polyline points="730,535 730,551" class="w w-mot"/>
+<polyline points="730,551 760,551" class="w w-mot"/>
+<polygon points="760,551 752,547.4 752,554.6" class="f-mot"/>
+<rect x="760" y="596" width="220" height="52" rx="3" class="box"/>
+<text x="769" y="615" class="t tb">8 servos</text>
+<text x="769" y="632" class="t ts">arm, claw, clamps</text>
+<polyline points="980,427 992,427 992,622" class="w w-sig"/>
+<polyline points="992,622 980,622" class="w w-sig"/>
+<polygon points="980,622 988,625.6 988,618.4" class="f-sig"/>
+<text x="20" y="372" class="t ts tb">Line key</text>
+<line x1="20" y1="387" x2="42" y2="387" class="w w-pwr"/>
+<text x="50" y="391" class="t ts">12 V battery bus</text>
+<line x1="20" y1="404" x2="42" y2="404" class="w w-6v"/>
+<text x="50" y="408" class="t ts">6 V servo rail</text>
+<line x1="20" y1="421" x2="42" y2="421" class="w w-5v"/>
+<text x="50" y="425" class="t ts">5 V</text>
+<line x1="20" y1="438" x2="42" y2="438" class="w w-3v"/>
+<text x="50" y="442" class="t ts">3.3 V logic</text>
+<line x1="20" y1="455" x2="42" y2="455" class="w w-gnd"/>
+<text x="50" y="459" class="t ts">ground</text>
+<line x1="20" y1="472" x2="42" y2="472" class="w w-sig"/>
+<text x="50" y="476" class="t ts">signal / PWM</text>
+<line x1="20" y1="489" x2="42" y2="489" class="w w-i2c"/>
+<text x="50" y="493" class="t ts">I2C</text>
+<line x1="20" y1="506" x2="42" y2="506" class="w w-usb"/>
+<text x="50" y="510" class="t ts">USB</text>
+<line x1="20" y1="523" x2="42" y2="523" class="w w-mot"/>
+<text x="50" y="527" class="t ts">motor leads</text>
+<line x1="20" y1="540" x2="42" y2="540" class="w w-rf"/>
+<text x="50" y="544" class="t ts">radio link</text>
+<rect x="20" y="551" width="22" height="12" rx="2" class="boxa"/>
+<text x="50" y="561" class="t ts">proposed, not in check</text>
+</svg>

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Docking port section and interlock"><title>Docking port section and interlock</title><style>
+.t{font-family:Inter,'Inter Display','Liberation Sans',Arial,sans-serif;font-size:13px;fill:#14181f;font-feature-settings:'tnum'}
+.ts{font-size:12px;fill:#4a5361}
+.tb{font-weight:600}
+.th{font-size:15px;font-weight:700}
+.tx{font-size:19px;font-weight:700}
+.tw{fill:#fff}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.tc-pwr{fill:#c62828}.tc-6v{fill:#d35400}.tc-5v{fill:#7b1fa2}.tc-3v{fill:#8d6e00}
+.tc-sig{fill:#1a4fc4}.tc-i2c{fill:#137a40}.tc-usb{fill:#00727d}.tc-mot{fill:#6d4c41}.tc-dim{fill:#4a5361}
+.box{fill:#fff;stroke:#14181f;stroke-width:1.4}
+.boxa{fill:#fff;stroke:#14181f;stroke-width:1.4;stroke-dasharray:6 4}
+.boxt{fill:#eef3f8;stroke:#14181f;stroke-width:1.2}
+.boxk{fill:#14181f;stroke:#14181f}
+.zone{fill:#f4f6f9;stroke:#c9d0d9;stroke-width:1}
+.w{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.w-pwr{stroke:#c62828;stroke-width:2.6}
+.w-6v{stroke:#e8710a;stroke-width:2.6}
+.w-5v{stroke:#8e24aa;stroke-width:2.2}
+.w-3v{stroke:#b08900;stroke-width:1.8}
+.w-gnd{stroke:#14181f;stroke-width:1.8}
+.w-sig{stroke:#1e5bd8;stroke-width:1.5}
+.w-i2c{stroke:#178a4c;stroke-width:2}
+.w-usb{stroke:#00838f;stroke-width:2.4}
+.w-mot{stroke:#6d4c41;stroke-width:2}
+.w-rf{stroke:#00838f;stroke-width:1.6;stroke-dasharray:2 5}
+.w-ink{stroke:#14181f;stroke-width:1.4}
+.w-thin{stroke:#14181f;stroke-width:1}
+.w-dim{stroke:#4a5361;stroke-width:1}
+.w-ph{stroke:#5f6b7a;stroke-width:1.4;stroke-dasharray:14 4 3 4}
+.w-route{stroke:#1e5bd8;stroke-width:2.4;stroke-dasharray:9 6}
+.f-pwr{fill:#c62828}.f-6v{fill:#e8710a}.f-5v{fill:#8e24aa}.f-3v{fill:#b08900}.f-gnd{fill:#14181f}
+.f-sig{fill:#1e5bd8}.f-i2c{fill:#178a4c}.f-usb{fill:#00838f}.f-mot{fill:#6d4c41}.f-ink{fill:#14181f}.f-dim{fill:#4a5361}
+.f-white{fill:#fff}.f-paper{fill:#f4f6f9}.f-ground{fill:#e9e4dc}.f-rock{fill:#cfc6b8;stroke:#8a7f70;stroke-width:1}
+.f-metal{fill:#d9dee5;stroke:#14181f;stroke-width:1.2}.f-body{fill:#e7ecf2;stroke:#14181f;stroke-width:1.4}
+.f-mod{fill:#fbfcfd;stroke:#14181f;stroke-width:1.4}.f-wheel{fill:#3a414c;stroke:#14181f;stroke-width:1}
+.f-hub{fill:#c9d0d9}.f-foam{fill:#f6d36b;stroke:#14181f;stroke-width:1}.f-ply{fill:#e3c79a;stroke:#14181f;stroke-width:1.2}
+.f-ok{fill:#2e7d32}.f-part{fill:#e8a400}.f-gap{fill:#c62828}.f-bar{fill:#1e5bd8}.f-barq{fill:#b9c6dc}
+.f-tag{fill:#fff4e5;stroke:#e8710a;stroke-width:1}
+</style><rect y="0" width="1000" height="560" fill="#fff"/>
+<text x="20" y="26" class="t th">Section through the port (module backing in from the left)</text>
+<rect x="40" y="160" width="320" height="160" rx="6" class="f-mod"/>
+<line x1="200" y1="160" x2="200" y2="320" class="w w-thin"/>
+<rect x="360" y="168" width="34" height="37" rx="2" class="f-metal"/>
+<rect x="360" y="275" width="34" height="37" rx="2" class="f-metal"/>
+<rect x="390" y="174" width="5" height="22" rx="0" class="f-ink"/>
+<rect x="390" y="284" width="5" height="22" rx="0" class="f-ink"/>
+<rect x="395" y="174" width="9" height="24" rx="1" class="f-foam"/>
+<rect x="395" y="282" width="9" height="24" rx="1" class="f-foam"/>
+<rect x="404" y="168" width="26" height="36" rx="2" class="f-metal"/>
+<rect x="404" y="276" width="26" height="36" rx="2" class="f-metal"/>
+<rect x="406" y="176" width="6" height="20" rx="0" class="f-pwr"/>
+<rect x="406" y="284" width="6" height="20" rx="0" class="f-pwr"/>
+<rect x="430" y="50" width="16" height="154" rx="0" class="f-ply"/>
+<rect x="430" y="276" width="16" height="144" rx="0" class="f-ply"/>
+<rect x="446" y="200" width="6" height="80" rx="1" class="f-body"/>
+<path d="M452,200 A80,80 0 0 1 521.3,240.0" class="w w-dim"/>
+<text x="470" y="455" class="t ts tb">habitat side</text>
+<text x="380" y="455" class="t ts tb" text-anchor="end">outside</text>
+<rect x="370" y="142" width="20" height="14" rx="2" class="box"/>
+<line x1="390" y1="149" x2="404" y2="164" class="w w-ink"/>
+<polyline points="370,149 300,149 300,120" class="w w-sig"/>
+<text x="300" y="114" class="t ts tb tc-sig" text-anchor="middle">seated switch → GP15</text>
+<circle cx="300" cy="332" r="2.2" class="f-rock"/>
+<circle cx="337" cy="355" r="2.2" class="f-rock"/>
+<circle cx="374" cy="348" r="2.2" class="f-rock"/>
+<circle cx="316" cy="341" r="2.2" class="f-rock"/>
+<circle cx="353" cy="334" r="2.2" class="f-rock"/>
+<circle cx="390" cy="357" r="2.2" class="f-rock"/>
+<circle cx="332" cy="350" r="2.2" class="f-rock"/>
+<circle cx="369" cy="343" r="2.2" class="f-rock"/>
+<circle cx="311" cy="336" r="2.2" class="f-rock"/>
+<circle cx="348" cy="359" r="2.2" class="f-rock"/>
+<circle cx="385" cy="352" r="2.2" class="f-rock"/>
+<circle cx="327" cy="345" r="2.2" class="f-rock"/>
+<circle cx="364" cy="338" r="2.2" class="f-rock"/>
+<circle cx="306" cy="361" r="2.2" class="f-rock"/>
+<circle cx="343" cy="354" r="2.2" class="f-rock"/>
+<circle cx="380" cy="347" r="2.2" class="f-rock"/>
+<circle cx="322" cy="340" r="2.2" class="f-rock"/>
+<circle cx="359" cy="333" r="2.2" class="f-rock"/>
+<circle cx="301" cy="356" r="2.2" class="f-rock"/>
+<circle cx="338" cy="349" r="2.2" class="f-rock"/>
+<circle cx="375" cy="342" r="2.2" class="f-rock"/>
+<circle cx="317" cy="335" r="2.2" class="f-rock"/>
+<circle cx="354" cy="358" r="2.2" class="f-rock"/>
+<circle cx="391" cy="351" r="2.2" class="f-rock"/>
+<circle cx="333" cy="344" r="2.2" class="f-rock"/>
+<circle cx="370" cy="337" r="2.2" class="f-rock"/>
+<polyline points="330,340 388,304" class="w w-pwr"/>
+<polygon points="388,304 379.3,305.2 383.1,311.3" class="f-pwr"/>
+<text x="420" y="378" class="t ts" text-anchor="end">sand is stopped</text>
+<text x="420" y="393" class="t ts" text-anchor="end">by the squeezed foam</text>
+<polyline points="120,350 220,350" class="w w-sig"/>
+<polygon points="220,350 212,346.4 212,353.6" class="f-sig"/>
+<text x="120" y="368" class="t ts tb tc-sig">rover backs in</text>
+<line x1="377" y1="240" x2="300" y2="52" class="w w-dim"/>
+<circle cx="377" cy="240" r="2.2" class="f-dim"/>
+<text x="296" y="56" class="t ts halo" text-anchor="end">docking collar on the module</text>
+<text x="300" y="68" class="t ts" text-anchor="end">3.5 in hatch = 1.06 m full size</text>
+<line x1="399" y1="188" x2="470" y2="120" class="w w-dim"/>
+<circle cx="399" cy="188" r="2.2" class="f-dim"/>
+<text x="474" y="124" class="t ts halo">foam seal</text>
+<line x1="409" y1="292" x2="470" y2="360" class="w w-dim"/>
+<circle cx="409" cy="292" r="2.2" class="f-dim"/>
+<text x="474" y="364" class="t ts halo">magnets in the port flange</text>
+<line x1="438" y1="80" x2="470" y2="70" class="w w-dim"/>
+<circle cx="438" cy="80" r="2.2" class="f-dim"/>
+<text x="474" y="74" class="t ts halo">airlock wall (plywood)</text>
+<text x="474" y="90" class="t ts halo">with a 3.6 in hole</text>
+<line x1="449" y1="240" x2="520" y2="200" class="w w-dim"/>
+<circle cx="449" cy="240" r="2.2" class="f-dim"/>
+<text x="524" y="204" class="t ts halo">hatch, opens inward</text>
+<text x="660" y="26" class="t th">Interlock sequence</text>
+<rect x="660" y="44" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="66" r="11" class="f-sig"/>
+<text x="684" y="70.5" class="t ts tw tb" text-anchor="middle">1</text>
+<text x="704" y="71" class="t ">Habitat sends PORT READY (LoRa)</text>
+<polyline points="820,88 820,108" class="w w-sig"/>
+<polygon points="820,108 823.6,100 816.4,100" class="f-sig"/>
+<rect x="660" y="108" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="130" r="11" class="f-sig"/>
+<text x="684" y="134.5" class="t ts tw tb" text-anchor="middle">2</text>
+<text x="704" y="135" class="t ">Rover lines up on the port markers</text>
+<polyline points="820,152 820,172" class="w w-sig"/>
+<polygon points="820,172 823.6,164 816.4,164" class="f-sig"/>
+<rect x="660" y="172" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="194" r="11" class="f-sig"/>
+<text x="684" y="198.5" class="t ts tw tb" text-anchor="middle">3</text>
+<text x="704" y="199" class="t ">Backs in slowly, square to the wall</text>
+<polyline points="820,216 820,236" class="w w-sig"/>
+<polygon points="820,236 823.6,228 816.4,228" class="f-sig"/>
+<rect x="660" y="236" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="258" r="11" class="f-sig"/>
+<text x="684" y="262.5" class="t ts tw tb" text-anchor="middle">4</text>
+<text x="704" y="263" class="t ">Magnets pull the collar in, foam squeezes</text>
+<polyline points="820,280 820,300" class="w w-sig"/>
+<polygon points="820,300 823.6,292 816.4,292" class="f-sig"/>
+<rect x="660" y="300" width="320" height="44" rx="6" class="box"/>
+<circle cx="684" cy="322" r="11" class="f-sig"/>
+<text x="684" y="326.5" class="t ts tw tb" text-anchor="middle">5</text>
+<text x="704" y="327" class="t ">Seated switch closes, rover sends SEATED</text>
+<polyline points="820,344 820,364" class="w w-sig"/>
+<polygon points="820,364 823.6,356 816.4,356" class="f-sig"/>
+<rect x="660" y="364" width="320" height="44" rx="6" class="boxt"/>
+<circle cx="684" cy="386" r="11" class="f-sig"/>
+<text x="684" y="390.5" class="t ts tw tb" text-anchor="middle">6</text>
+<text x="704" y="391" class="t tb">Hatch opens</text>
+<rect x="660" y="440" width="320" height="60" rx="6" class="f-tag"/>
+<text x="674" y="464" class="t tb">If SEATED drops at any time:</text>
+<text x="674" y="484" class="t ">hatch closes, rover holds still</text>
+<line x1="40" y1="520" x2="60" y2="520" class="w w-ink"/>
+<line x1="40" y1="514" x2="40" y2="526" class="w w-ink"/>
+<line x1="60" y1="514" x2="60" y2="526" class="w w-ink"/>
+<text x="68" y="524" class="t ts">1 in. Port, hatch and module diameter to scale; module length shortened.</text>
+</svg>

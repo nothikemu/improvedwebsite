@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" role="img" aria-label="Servo schematic"><title>Servo schematic</title><style>
+.t{font-family:Inter,'Inter Display','Liberation Sans',Arial,sans-serif;font-size:13px;fill:#14181f;font-feature-settings:'tnum'}
+.ts{font-size:12px;fill:#4a5361}
+.tb{font-weight:600}
+.th{font-size:15px;font-weight:700}
+.tx{font-size:19px;font-weight:700}
+.tw{fill:#fff}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.tc-pwr{fill:#c62828}.tc-6v{fill:#d35400}.tc-5v{fill:#7b1fa2}.tc-3v{fill:#8d6e00}
+.tc-sig{fill:#1a4fc4}.tc-i2c{fill:#137a40}.tc-usb{fill:#00727d}.tc-mot{fill:#6d4c41}.tc-dim{fill:#4a5361}
+.box{fill:#fff;stroke:#14181f;stroke-width:1.4}
+.boxa{fill:#fff;stroke:#14181f;stroke-width:1.4;stroke-dasharray:6 4}
+.boxt{fill:#eef3f8;stroke:#14181f;stroke-width:1.2}
+.boxk{fill:#14181f;stroke:#14181f}
+.zone{fill:#f4f6f9;stroke:#c9d0d9;stroke-width:1}
+.w{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.w-pwr{stroke:#c62828;stroke-width:2.6}
+.w-6v{stroke:#e8710a;stroke-width:2.6}
+.w-5v{stroke:#8e24aa;stroke-width:2.2}
+.w-3v{stroke:#b08900;stroke-width:1.8}
+.w-gnd{stroke:#14181f;stroke-width:1.8}
+.w-sig{stroke:#1e5bd8;stroke-width:1.5}
+.w-i2c{stroke:#178a4c;stroke-width:2}
+.w-usb{stroke:#00838f;stroke-width:2.4}
+.w-mot{stroke:#6d4c41;stroke-width:2}
+.w-rf{stroke:#00838f;stroke-width:1.6;stroke-dasharray:2 5}
+.w-ink{stroke:#14181f;stroke-width:1.4}
+.w-thin{stroke:#14181f;stroke-width:1}
+.w-dim{stroke:#4a5361;stroke-width:1}
+.w-ph{stroke:#5f6b7a;stroke-width:1.4;stroke-dasharray:14 4 3 4}
+.w-route{stroke:#1e5bd8;stroke-width:2.4;stroke-dasharray:9 6}
+.f-pwr{fill:#c62828}.f-6v{fill:#e8710a}.f-5v{fill:#8e24aa}.f-3v{fill:#b08900}.f-gnd{fill:#14181f}
+.f-sig{fill:#1e5bd8}.f-i2c{fill:#178a4c}.f-usb{fill:#00838f}.f-mot{fill:#6d4c41}.f-ink{fill:#14181f}.f-dim{fill:#4a5361}
+.f-white{fill:#fff}.f-paper{fill:#f4f6f9}.f-ground{fill:#e9e4dc}.f-rock{fill:#cfc6b8;stroke:#8a7f70;stroke-width:1}
+.f-metal{fill:#d9dee5;stroke:#14181f;stroke-width:1.2}.f-body{fill:#e7ecf2;stroke:#14181f;stroke-width:1.4}
+.f-mod{fill:#fbfcfd;stroke:#14181f;stroke-width:1.4}.f-wheel{fill:#3a414c;stroke:#14181f;stroke-width:1}
+.f-hub{fill:#c9d0d9}.f-foam{fill:#f6d36b;stroke:#14181f;stroke-width:1}.f-ply{fill:#e3c79a;stroke:#14181f;stroke-width:1.2}
+.f-ok{fill:#2e7d32}.f-part{fill:#e8a400}.f-gap{fill:#c62828}.f-bar{fill:#1e5bd8}.f-barq{fill:#b9c6dc}
+.f-tag{fill:#fff4e5;stroke:#e8710a;stroke-width:1}
+</style><rect y="0" width="1000" height="690" fill="#fff"/>
+<rect x="40" y="40" width="200" height="470" rx="3" class="box"/>
+<text x="49" y="59" class="t tb">U2 · PCA9685 #1</text>
+<text x="49" y="76" class="t ts">0x40 · 50 Hz</text>
+<text x="49" y="91" class="t ts">SDA, SCL ← S3</text>
+<text x="49" y="106" class="t ts">VCC ← +3V3</text>
+<text x="49" y="121" class="t ts">OE → GND (on)</text>
+<text x="50" y="490" class="t ts tc-sig tb">CH8–15 → S4</text>
+<text x="234" y="104" class="t ts" text-anchor="end">CH0</text>
+<rect x="240" y="97" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,100 530,100" class="w w-sig"/>
+<polyline points="480,110 530,110" class="w w-6v"/>
+<circle cx="480" cy="110" r="3.2" class="f-6v"/>
+<polyline points="495,120 530,120" class="w w-gnd"/>
+<circle cx="495" cy="120" r="3.2" class="f-gnd"/>
+<rect x="530" y="90" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="110" r="7" class="f-metal"/>
+<polyline points="588,110 588,93" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="114" class="t tb" text-anchor="middle">S0</text>
+<text x="615" y="108" class="t tb">S0 · turret (base)</text>
+<text x="615" y="124" class="t ts">on lazy Susan bearing</text>
+<text x="234" y="156" class="t ts" text-anchor="end">CH1</text>
+<rect x="240" y="149" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,152 530,152" class="w w-sig"/>
+<polyline points="480,162 530,162" class="w w-6v"/>
+<circle cx="480" cy="162" r="3.2" class="f-6v"/>
+<polyline points="495,172 530,172" class="w w-gnd"/>
+<circle cx="495" cy="172" r="3.2" class="f-gnd"/>
+<rect x="530" y="142" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="162" r="7" class="f-metal"/>
+<polyline points="588,162 588,145" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="166" class="t tb" text-anchor="middle">S1</text>
+<text x="615" y="166" class="t tb">S1 · shoulder</text>
+<text x="234" y="208" class="t ts" text-anchor="end">CH2</text>
+<rect x="240" y="201" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,204 530,204" class="w w-sig"/>
+<polyline points="480,214 530,214" class="w w-6v"/>
+<circle cx="480" cy="214" r="3.2" class="f-6v"/>
+<polyline points="495,224 530,224" class="w w-gnd"/>
+<circle cx="495" cy="224" r="3.2" class="f-gnd"/>
+<rect x="530" y="194" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="214" r="7" class="f-metal"/>
+<polyline points="588,214 588,197" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="218" class="t tb" text-anchor="middle">S2</text>
+<text x="615" y="218" class="t tb">S2 · elbow</text>
+<text x="234" y="260" class="t ts" text-anchor="end">CH3</text>
+<rect x="240" y="253" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,256 530,256" class="w w-sig"/>
+<polyline points="480,266 530,266" class="w w-6v"/>
+<circle cx="480" cy="266" r="3.2" class="f-6v"/>
+<polyline points="495,276 530,276" class="w w-gnd"/>
+<circle cx="495" cy="276" r="3.2" class="f-gnd"/>
+<rect x="530" y="246" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="266" r="7" class="f-metal"/>
+<polyline points="588,266 588,249" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="270" class="t tb" text-anchor="middle">S3</text>
+<text x="615" y="270" class="t tb">S3 · wrist</text>
+<text x="234" y="312" class="t ts" text-anchor="end">CH4</text>
+<rect x="240" y="305" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,308 530,308" class="w w-sig"/>
+<polyline points="480,318 530,318" class="w w-6v"/>
+<circle cx="480" cy="318" r="3.2" class="f-6v"/>
+<polyline points="495,328 530,328" class="w w-gnd"/>
+<circle cx="495" cy="328" r="3.2" class="f-gnd"/>
+<rect x="530" y="298" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="318" r="7" class="f-metal"/>
+<polyline points="588,318 588,301" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="322" class="t tb" text-anchor="middle">S4</text>
+<text x="615" y="316" class="t tb">S4 · claw</text>
+<text x="615" y="332" class="t ts">closed switch → GP12</text>
+<text x="234" y="364" class="t ts" text-anchor="end">CH5</text>
+<rect x="240" y="357" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,360 530,360" class="w w-sig"/>
+<polyline points="480,370 530,370" class="w w-6v"/>
+<circle cx="480" cy="370" r="3.2" class="f-6v"/>
+<polyline points="495,380 530,380" class="w w-gnd"/>
+<circle cx="495" cy="380" r="3.2" class="f-gnd"/>
+<rect x="530" y="350" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="370" r="7" class="f-metal"/>
+<polyline points="588,370 588,353" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="374" class="t tb" text-anchor="middle">S5</text>
+<text x="615" y="368" class="t tb">S5 · clamp 1</text>
+<text x="615" y="384" class="t ts">closed switch → GP13</text>
+<text x="234" y="416" class="t ts" text-anchor="end">CH6</text>
+<rect x="240" y="409" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,412 530,412" class="w w-sig"/>
+<polyline points="480,422 530,422" class="w w-6v"/>
+<circle cx="480" cy="422" r="3.2" class="f-6v"/>
+<polyline points="495,432 530,432" class="w w-gnd"/>
+<circle cx="495" cy="432" r="3.2" class="f-gnd"/>
+<rect x="530" y="402" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="422" r="7" class="f-metal"/>
+<polyline points="588,422 588,405" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="426" class="t tb" text-anchor="middle">S6</text>
+<text x="615" y="420" class="t tb">S6 · clamp 2</text>
+<text x="615" y="436" class="t ts">closed switch → GP14</text>
+<text x="234" y="468" class="t ts" text-anchor="end">CH7</text>
+<rect x="240" y="461" width="6" height="6" rx="0" class="f-ink"/>
+<polyline points="240,464 530,464" class="w w-sig"/>
+<polyline points="480,474 530,474" class="w w-6v"/>
+<circle cx="480" cy="474" r="3.2" class="f-6v"/>
+<polyline points="495,484 530,484" class="w w-gnd"/>
+<circle cx="495" cy="484" r="3.2" class="f-gnd"/>
+<rect x="530" y="454" width="70" height="40" rx="4" class="f-body"/>
+<circle cx="588" cy="474" r="7" class="f-metal"/>
+<polyline points="588,474 588,457" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="478" class="t tb" text-anchor="middle">S7</text>
+<text x="615" y="472" class="t tb">S7 · balance rack</text>
+<text x="615" y="488" class="t ts">or spare</text>
+<text x="470" y="74" class="t ts tc-6v tb" text-anchor="end">+6 V</text>
+<text x="500" y="74" class="t ts tb">GND</text>
+<polyline points="480,110 480,620 470,620" class="w w-6v"/>
+<polyline points="495,120 495,652 470,652" class="w w-gnd"/>
+<line x1="495" y1="652" x2="495" y2="658" class="w w-gnd"/>
+<line x1="486" y1="658" x2="504" y2="658" class="w w-gnd"/>
+<line x1="489" y1="662" x2="501" y2="662" class="w w-gnd"/>
+<line x1="492" y1="666" x2="498" y2="666" class="w w-gnd"/>
+<polyline points="480,560 440,560" class="w w-6v"/>
+<circle cx="480" cy="560" r="3.2" class="f-6v"/>
+<line x1="440" y1="560" x2="440" y2="572" class="w w-6v"/>
+<line x1="430" y1="572" x2="450" y2="572" class="w w-ink"/>
+<path d="M430,580 Q440,575 450,580" class="w w-ink"/>
+<line x1="440" y1="579" x2="440" y2="585" class="w w-gnd"/>
+<line x1="431" y1="585" x2="449" y2="585" class="w w-gnd"/>
+<line x1="434" y1="589" x2="446" y2="589" class="w w-gnd"/>
+<line x1="437" y1="593" x2="443" y2="593" class="w w-gnd"/>
+<text x="434" y="572" class="t ts" text-anchor="end">C2 1000 µF</text>
+<rect x="290" y="598" width="180" height="70" rx="3" class="box"/>
+<text x="299" y="617" class="t tb">U7 · 6 V buck</text>
+<text x="299" y="634" class="t ts">20 A · 14 AWG out</text>
+<polyline points="290,633 270,633" class="w w-pwr"/>
+<polygon points="270,633 262,624 192.8,624 192.8,642 262,642" class="box"/>
+<polygon points="270,633 262,624 192.8,624 192.8,642 262,642" fill="none" class="w w-pwr" style="stroke-width:1.3"/>
+<text x="199.8" y="637.5" class="t ts tc-pwr tb">VBAT_SW</text>
+<rect x="540" y="533" width="215.1" height="15" rx="7" class="f-tag"/>
+<text x="545" y="544" class="t" style="font-size:11px;fill:#a04000">servo roles: proposed, match firmware</text>
+<text x="790" y="40" class="t ts tb">Arm joints (schematic)</text>
+<rect x="800" y="250" width="90" height="14" rx="2" class="f-ply"/>
+<rect x="815" y="236" width="60" height="14" rx="3" class="f-metal"/>
+<text x="895" y="248" class="t ts">lazy Susan</text>
+<text x="895" y="262" class="t ts">bearing</text>
+<polyline points="845,236 845,222" fill="none" stroke="#14181f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="845,222 845,160 925,120 965,160" fill="none" stroke="#c9d0d9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="845,222 845,160 925,120 965,160" fill="none" stroke="#14181f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="845" cy="222" r="8" class="box"/>
+<circle cx="845" cy="160" r="8" class="box"/>
+<circle cx="925" cy="120" r="8" class="box"/>
+<circle cx="965" cy="160" r="8" class="box"/>
+<text x="830" y="226" class="t ts tb" text-anchor="end">S0</text>
+<text x="830" y="164" class="t ts tb" text-anchor="end">S1</text>
+<text x="925" y="104" class="t ts tb" text-anchor="middle">S2</text>
+<text x="980" y="152" class="t ts tb">S3</text>
+<polyline points="965,168 958,196" fill="none" stroke="#e8710a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="965,168 976,194" fill="none" stroke="#e8710a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="978" y="210" class="t ts tb">S4</text>
+<text x="790" y="300" class="t ts">camera rides on the turret</text>
+<text x="790" y="340" class="t ts tb">Saddle clamps (front view)</text>
+<polyline points="861,482.8 814.9,550.2" fill="none" stroke="#5f6b7a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="811.1" y="550.2" width="7.5" height="2.2" rx="1" class="f-metal"/>
+<polyline points="909,482.8 955.1,550.2" fill="none" stroke="#5f6b7a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="951.4" y="550.2" width="7.5" height="2.2" rx="1" class="f-metal"/>
+<rect x="826.1" y="530.8" width="9.8" height="29.2" rx="1.9" class="f-wheel"/>
+<rect x="835.9" y="520.2" width="1.9" height="4.5" rx="0" class="f-metal"/>
+<rect x="934.1" y="530.8" width="9.8" height="29.2" rx="1.9" class="f-wheel"/>
+<rect x="932.2" y="520.2" width="1.9" height="4.5" rx="0" class="f-metal"/>
+<rect x="837.8" y="510.5" width="94.5" height="17.2" rx="3" class="f-body"/>
+<rect x="862.5" y="490.2" width="45" height="20.3" rx="1.5" class="f-metal"/>
+<circle cx="885" cy="460.2" r="30" class="f-mod"/>
+<circle cx="885" cy="460.2" r="25.5" class="w w-thin"/>
+<polyline points="863.2,490.2 854.2,478.2 858,462.5" fill="none" stroke="#e8710a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="906.8,490.2 915.8,478.2 912,462.5" fill="none" stroke="#e8710a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="925" y1="452" x2="960" y2="420" class="w w-dim"/>
+<circle cx="925" cy="452" r="2.2" class="f-dim"/>
+<text x="964" y="424" class="t ts tb halo">S6</text>
+<line x1="845" y1="452" x2="812" y2="420" class="w w-dim"/>
+<circle cx="845" cy="452" r="2.2" class="f-dim"/>
+<text x="808" y="424" class="t ts tb halo" text-anchor="end">S5</text>
+<rect x="780" y="590" width="210" height="84" rx="3" class="boxt"/>
+<text x="790" y="612" class="t ts tb">Worst case: all 8 stalled</text>
+<text x="790" y="628" class="t ts">≈ 16.6 A, under the 20 A</text>
+<text x="790" y="644" class="t ts">converter (Nov 16 check)</text>
+</svg>
