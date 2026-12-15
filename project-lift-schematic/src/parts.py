@@ -65,10 +65,12 @@ def module_side(s, X, Y, sc, belly, legs=True):
         marker(s, X(mx), Y(belly + MOD_R + 0.9), 1.8 * sc)
 
 
-def rover_side(s, x0, yg, sc, state=None, ghost=False):
+def rover_side(s, x0, yg, sc, state=None, ghost=False, shift=0.0):
     """Side view, rear at x0, ground at yg, front toward +x.
-    state: None (no module), 'rest' (module on its legs over the rover) or 'lifted'."""
+    state: None (no module), 'rest' (module on its legs over the rover) or 'lifted'.
+    shift: how far (in) the trim slide has moved the saddle and module forward."""
     X = lambda u: x0 + u * sc
+    XS = lambda u: x0 + (u + shift) * sc
     Y = lambda v: yg - v * sc
     if ghost:
         s.add('<g opacity="0.35">')
@@ -77,8 +79,8 @@ def rover_side(s, x0, yg, sc, state=None, ghost=False):
         # legs first so the wheels draw over them
         foot = belly - 8.3
         for ax, fx in ((0.6, -1.4), (19.4, 21.4)):
-            bar(s, [(X(ax), Y(belly + 1.0)), (X(fx), Y(foot + 0.3))], max(1.3, 0.35 * sc), "#5f6b7a")
-            s.rect(X(fx) - 0.6 * sc, Y(foot + 0.3), 1.2 * sc, 0.3 * sc, "f-metal", 1)
+            bar(s, [(XS(ax), Y(belly + 1.0)), (XS(fx), Y(foot + 0.3))], max(1.3, 0.35 * sc), "#5f6b7a")
+            s.rect(XS(fx) - 0.6 * sc, Y(foot + 0.3), 1.2 * sc, 0.3 * sc, "f-metal", 1)
     bw = max(1.8, 0.5 * sc)
     bar(s, [(X(2), Y(1.95)), (X(6), Y(3.7)), (X(10), Y(1.95))], bw)
     bar(s, [(X(6), Y(3.7)), (X(11.5), Y(5.0)), (X(18), Y(1.95))], bw)
@@ -86,17 +88,17 @@ def rover_side(s, x0, yg, sc, state=None, ghost=False):
     s.circle(X(11.5), Y(5.0), max(1.5, 0.35 * sc), "f-hub")
     for wx in (2, 10, 18):
         wheel_side(s, X(wx), Y(1.95), sc)
-    s.rect(X(7.0), Y(saddle), 6 * sc, (saddle - 6.6) * sc, "f-metal", 0.2 * sc)
+    s.rect(XS(7.0), Y(saddle), 6 * sc, (saddle - 6.6) * sc, "f-metal", 0.2 * sc)
     s.rect(X(15.4), Y(7.3), 3.0 * sc, 0.7 * sc, "f-metal", 0.2 * sc)
     bar(s, [(X(16.9), Y(7.55)), (X(13.9), Y(7.65))], max(1.4, 0.45 * sc))
     bar(s, [(X(13.9), Y(7.65)), (X(13.4), Y(7.4))], max(1.2, 0.3 * sc))
     s.rect(X(19.0), Y(5.7), 1.4 * sc, 0.6 * sc, "f-ink", 0.2 * sc)
     if state:
-        s.rect(X(-1.4), Y(belly + 2 * MOD_R), 23.4 * sc, 2 * MOD_R * sc, "f-mod", 0.7 * sc)
-        s.line(X(10.3), Y(belly + 2 * MOD_R), X(10.3), Y(belly), "w w-thin")
-        s.rect(X(-2.0), Y(belly + 2 * MOD_R - 0.6), 0.6 * sc, (2 * MOD_R - 1.2) * sc, "f-metal", 0.15 * sc)
+        s.rect(XS(-1.4), Y(belly + 2 * MOD_R), 23.4 * sc, 2 * MOD_R * sc, "f-mod", 0.7 * sc)
+        s.line(XS(10.3), Y(belly + 2 * MOD_R), XS(10.3), Y(belly), "w w-thin")
+        s.rect(XS(-2.0), Y(belly + 2 * MOD_R - 0.6), 0.6 * sc, (2 * MOD_R - 1.2) * sc, "f-metal", 0.15 * sc)
         for mx in (3.0, 15.5):
-            marker(s, X(mx), Y(belly + MOD_R + 0.9), 1.8 * sc)
+            marker(s, XS(mx), Y(belly + MOD_R + 0.9), 1.8 * sc)
     if ghost:
         s.add("</g>")
 

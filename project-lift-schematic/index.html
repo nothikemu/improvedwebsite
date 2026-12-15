@@ -1,5 +1,5 @@
 <title>L.I.F.T. schematic set</title>
-<meta name="claude:search" content="A numbered engineering drawing set for a 1:12 lunar cargo rover built for a student design program: system block diagram, power, pin map, motor and servo schematics, mechanical views, loading and tipping analysis, docking interlock, mission states and a requirement check. Sheets sit on white paper under a sky-blue header with key figures, like a printed CDR drawing package or wiring diagram set.">
+<meta name="claude:search" content="A numbered engineering drawing set for a 1:12 lunar cargo rover built for a student design program: system block diagram, power, pin map, motor and servo schematics, mechanical views, loading and tipping analysis, a weight-shift slide, docking interlock, mission states and a requirement check. Sheets sit on white paper under a sky-blue header with key figures, like a printed CDR drawing package or wiring diagram set.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -132,7 +132,7 @@ h3{font-size:18px;margin:0 0 10px}
 <div class="top"><div>
 <h1>Project L.I.F.T. schematic set</h1>
 <p class="lede">A 1:12 rocker-bogie rover drives between the cargo module&#x27;s legs, lifts it about 1 in on a saddle, carries it over rocks and a 10° slope, and backs it into a sealed habitat port.</p>
-<p class="by">NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026) · Rev A · 2026-12-11 · from the team's Nov 16 design check · <a href="Project-LIFT-Schematic.pdf" style="color:inherit">printable PDF</a></p>
+<p class="by">NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026) · Rev B · 2026-12-15 · from the team's Nov 16 design check · <a href="Project-LIFT-Schematic.pdf" style="color:inherit">printable PDF</a></p>
 </div>
 <div class="figs"><div class="fig"><b>3.74 kg</b><span>rover with electronics, CG 9.5 in from the rear</span></div><div class="fig"><b>1.0 in</b><span>clearance each side: 15.7 in rover, legs ≥ 17.7 in apart</span></div><div class="fig"><b>27°</b><span>worst tip angle with the module on the saddle</span></div><div class="fig"><b>19 N</b><span>drive force against ≈ 6 N needed on loose sand</span></div><div class="fig"><b>24.4 Wh</b><span>3S LiPo, ≈ 35 min of driving</span></div><div class="fig"><b>13 of 22</b><span>HUNCH requirements covered by a design feature</span></div></div></div>
 <div class="paper dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 95 1000 375" width="1000" height="375" role="img" aria-label="Mission route from landing pad to habitat"><title>Mission route from landing pad to habitat</title>
@@ -262,8 +262,8 @@ h3{font-size:18px;margin:0 0 10px}
 </svg></div>
 </div></header>
 <section class="band"><div class="wrap">
-<h2><span>Thirteen sheets, from wiring to the requirement check</span></h2>
-<ol class="index"><li><a href="#s1"><b>S1</b><span>System block diagram<small>Two computers split the work: the Pi 5 plans, the Pico 2 moves</small></span></a></li><li><a href="#s2"><b>S2</b><span>Power distribution<small>Every amp passes one fuse, one current sensor and one kill switch</small></span></a></li><li><a href="#s3"><b>S3</b><span>Pico 2 pin map<small>23 of the Pico 2&#x27;s 26 GPIO pins are used, with 3 spare</small></span></a></li><li><a href="#s4"><b>S4</b><span>Motor drives<small>Four TB6612 drivers run six wheels and the saddle lift</small></span></a></li><li><a href="#s5"><b>S5</b><span>Servos, arm and clamps<small>Eight servos share one 6 V, 20 A rail; all stalled at once they draw ≈ 16.6 A</small></span></a></li><li><a href="#s6"><b>S6</b><span>Pi 5, cameras and radios<small>The Pi 5 uses all four USB ports, so setup and override run over Wi-Fi</small></span></a></li><li><a href="#s7"><b>S7</b><span>Mechanical arrangement<small>The rover fits between the module&#x27;s legs with 1 in to spare on each side</small></span></a></li><li><a href="#s8"><b>S8</b><span>Loading from underneath<small>Lifting from underneath keeps the worst tip angle at 27°, well above the 10° course slope</small></span></a></li><li><a href="#s9"><b>S9</b><span>Stability and drive physics<small>Tipping depends on the mass ratio, not on gravity, so the heavy module is the honest test</small></span></a></li><li><a href="#s10"><b>S10</b><span>Docking port and interlock<small>The hatch opens only after the seated switch proves the seal is closed</small></span></a></li><li><a href="#s11"><b>S11</b><span>Mission states and software<small>Every step can be taken over by hand, and any fault drops STBY to stop the motors</small></span></a></li><li><a href="#s12"><b>S12</b><span>Requirements coverage<small>13 of 22 HUNCH requirements are covered; self-parking is the only gap</small></span></a></li><li><a href="#s13"><b>S13</b><span>Items to confirm and sources<small>Values marked proposed need a team decision before CDR</small></span></a></li></ol>
+<h2><span>Fourteen sheets, from wiring to the requirement check</span></h2>
+<ol class="index"><li><a href="#s1"><b>S1</b><span>System block diagram<small>Two computers split the work: the Pi 5 plans, the Pico 2 moves</small></span></a></li><li><a href="#s2"><b>S2</b><span>Power distribution<small>Every amp passes one fuse, one current sensor and one kill switch</small></span></a></li><li><a href="#s3"><b>S3</b><span>Pico 2 pin map<small>23 of the Pico 2&#x27;s 26 GPIO pins are used, with 3 spare</small></span></a></li><li><a href="#s4"><b>S4</b><span>Motor drives<small>Four TB6612 drivers run six wheels and the saddle lift</small></span></a></li><li><a href="#s5"><b>S5</b><span>Servos, arm and clamps<small>Eight servos share one 6 V, 20 A rail; all stalled at once they draw ≈ 16.6 A</small></span></a></li><li><a href="#s6"><b>S6</b><span>Pi 5, cameras and radios<small>The Pi 5 uses all four USB ports, so setup and override run over Wi-Fi</small></span></a></li><li><a href="#s7"><b>S7</b><span>Mechanical arrangement<small>The rover fits between the module&#x27;s legs with 1 in to spare on each side</small></span></a></li><li><a href="#s8"><b>S8</b><span>Loading from underneath<small>Lifting from underneath keeps the worst tip angle at 27°, well above the 10° course slope</small></span></a></li><li><a href="#s9"><b>S9</b><span>Stability and drive physics<small>Tipping depends on the mass ratio, not on gravity, so the heavy module is the honest test</small></span></a></li><li><a href="#s10"><b>S10</b><span>Weight-shift trim slide<small>The trim slide moves the module itself, the only mass on board heavy enough to shift the balance</small></span></a></li><li><a href="#s11"><b>S11</b><span>Docking port and interlock<small>The hatch opens only after the seated switch proves the seal is closed</small></span></a></li><li><a href="#s12"><b>S12</b><span>Mission states and software<small>Every step can be taken over by hand, and any fault drops STBY to stop the motors</small></span></a></li><li><a href="#s13"><b>S13</b><span>Requirements coverage<small>13 of 22 HUNCH requirements are covered; self-parking is the only gap</small></span></a></li><li><a href="#s14"><b>S14</b><span>Items to confirm and sources<small>Values marked proposed need a team decision before CDR</small></span></a></li></ol>
 </div></section>
 
 <section class="sheet band" id="s1"><div class="wrap">
@@ -1542,8 +1542,8 @@ h3{font-size:18px;margin:0 0 10px}
 <circle cx="588" cy="474" r="7" class="f-metal"/>
 <polyline points="588,474 588,457" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="552" y="478" class="t tb" text-anchor="middle">S7</text>
-<text x="615" y="472" class="t tb">S7 · balance rack</text>
-<text x="615" y="488" class="t ts">or spare</text>
+<text x="615" y="472" class="t tb">S7 · trim slide</text>
+<text x="615" y="488" class="t ts">MG996R, see S10</text>
 <text x="470" y="74" class="t ts tc-6v tb" text-anchor="end">+6 V</text>
 <text x="500" y="74" class="t ts tb">GND</text>
 <polyline points="480,110 480,620 470,620" class="w w-6v"/>
@@ -1617,7 +1617,7 @@ h3{font-size:18px;margin:0 0 10px}
 <text x="790" y="628" class="t ts">≈ 16.6 A, under the 20 A</text>
 <text x="790" y="644" class="t ts">converter (Nov 16 check)</text>
 </svg></div>
-<aside class="notes"><p class="sname">Servos, arm and clamps</p><p>PCA9685 #1 (0x40) runs at 50 Hz for the servos on CH0 to CH7.</p><p>The turret sits on a lazy Susan bearing so the arm's tipping load doesn't bend the servo shaft. The Pi camera rides on the turret.</p><p>Clamps S5 and S6 hold the module on the saddle. Their switches (GP13, GP14) must read closed before the rover drives off.</p><p>C2 (1000 µF) on the rail absorbs servo start-up surges.</p></aside></div>
+<aside class="notes"><p class="sname">Servos, arm and clamps</p><p>PCA9685 #1 (0x40) runs at 50 Hz for the servos on CH0 to CH7.</p><p>The turret sits on a lazy Susan bearing so the arm's tipping load doesn't bend the servo shaft. The Pi camera rides on the turret.</p><p>Clamps S5 and S6 hold the module on the saddle. Their switches (GP13, GP14) must read closed before the rover drives off.</p><p>C2 (1000 µF) on the rail absorbs servo start-up surges.</p><p>S7 drives the trim slide on S10. It needs an MG996R (the old rack's MG90S is too weak); check one is free. Even on top of the 16.6 A, its 2.5 A stall keeps the rail under 20 A.</p></aside></div>
 </div></section>
 <section class="sheet band" id="s6"><div class="wrap">
 <h2><span class="sn">S6</span><span>The Pi 5 uses all four USB ports, so setup and override run over Wi-Fi</span></h2>
@@ -2319,7 +2319,282 @@ h3{font-size:18px;margin:0 0 10px}
 <aside class="notes"><p class="sname">Stability and drive physics</p><p><b>A.</b> On a side slope the rover tips when the vertical through its CG passes the downhill wheel: tan θ = d ÷ h. Every row of the tip table implies a CG 200 to 245 mm high, so the numbers agree.</p><p><b>B.</b> Both weights scale with g. Full size on the Moon the rover and module weigh 10,530 N and 9,720 N; the 7 lb 11 oz test module keeps that ratio at 1:12.</p><p><b>C.</b> Needed force ≈ 6 N rolling plus W sin θ, with W = 42.3 N for the rover and light module on Earth. It meets the 19 N available near 18°, which is why the check calls 15° borderline.</p><p><b>D.</b> Worked numbers behind the speed, torque, run time and recharge figures.</p></aside></div>
 </div></section>
 <section class="sheet band" id="s10"><div class="wrap">
-<h2><span class="sn">S10</span><span>The hatch opens only after the seated switch proves the seal is closed</span></h2>
+<h2><span class="sn">S10</span><span>The trim slide moves the module itself, the only mass on board heavy enough to shift the balance</span></h2>
+<div class="sgrid"><div class="paper dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" role="img" aria-label="Weight-shift trim slide"><title>Weight-shift trim slide</title>
+<text x="20" y="26" class="t th">A  Side view, module lifted: saddle and module slide together</text>
+<line x1="30" y1="360" x2="590" y2="360" class="w w-ink"/>
+<line x1="36" y1="360" x2="28" y2="368" class="w w-thin"/>
+<line x1="56" y1="360" x2="48" y2="368" class="w w-thin"/>
+<line x1="76" y1="360" x2="68" y2="368" class="w w-thin"/>
+<line x1="96" y1="360" x2="88" y2="368" class="w w-thin"/>
+<line x1="116" y1="360" x2="108" y2="368" class="w w-thin"/>
+<line x1="136" y1="360" x2="128" y2="368" class="w w-thin"/>
+<line x1="156" y1="360" x2="148" y2="368" class="w w-thin"/>
+<line x1="176" y1="360" x2="168" y2="368" class="w w-thin"/>
+<line x1="196" y1="360" x2="188" y2="368" class="w w-thin"/>
+<line x1="216" y1="360" x2="208" y2="368" class="w w-thin"/>
+<line x1="236" y1="360" x2="228" y2="368" class="w w-thin"/>
+<line x1="256" y1="360" x2="248" y2="368" class="w w-thin"/>
+<line x1="276" y1="360" x2="268" y2="368" class="w w-thin"/>
+<line x1="296" y1="360" x2="288" y2="368" class="w w-thin"/>
+<line x1="316" y1="360" x2="308" y2="368" class="w w-thin"/>
+<line x1="336" y1="360" x2="328" y2="368" class="w w-thin"/>
+<line x1="356" y1="360" x2="348" y2="368" class="w w-thin"/>
+<line x1="376" y1="360" x2="368" y2="368" class="w w-thin"/>
+<line x1="396" y1="360" x2="388" y2="368" class="w w-thin"/>
+<line x1="416" y1="360" x2="408" y2="368" class="w w-thin"/>
+<line x1="436" y1="360" x2="428" y2="368" class="w w-thin"/>
+<line x1="456" y1="360" x2="448" y2="368" class="w w-thin"/>
+<line x1="476" y1="360" x2="468" y2="368" class="w w-thin"/>
+<line x1="496" y1="360" x2="488" y2="368" class="w w-thin"/>
+<line x1="516" y1="360" x2="508" y2="368" class="w w-thin"/>
+<line x1="536" y1="360" x2="528" y2="368" class="w w-thin"/>
+<line x1="556" y1="360" x2="548" y2="368" class="w w-thin"/>
+<line x1="576" y1="360" x2="568" y2="368" class="w w-thin"/>
+<polyline points="102.6,195.2 70.6,339.2" fill="none" stroke="#5f6b7a" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="61" y="339.2" width="19.2" height="4.8" rx="1" class="f-metal"/>
+<polyline points="403.4,195.2 435.4,339.2" fill="none" stroke="#5f6b7a" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="425.8" y="339.2" width="19.2" height="4.8" rx="1" class="f-metal"/>
+<polyline points="125,328.8 189,300.8 253,328.8" fill="none" stroke="#14181f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="189,300.8 277,280 381,328.8" fill="none" stroke="#14181f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="109" y="254.4" width="288" height="36.8" rx="6.4" class="f-body"/>
+<circle cx="277" cy="280" r="5.6" class="f-hub"/>
+<circle cx="125" cy="328.8" r="31.2" class="f-wheel"/>
+<line x1="156.2" y1="328.8" x2="159.1" y2="328.8" class="w w-ink"/>
+<line x1="152" y1="344.4" x2="154.5" y2="345.8" class="w w-ink"/>
+<line x1="140.6" y1="355.8" x2="142" y2="358.3" class="w w-ink"/>
+<line x1="125" y1="360" x2="125" y2="362.9" class="w w-ink"/>
+<line x1="109.4" y1="355.8" x2="108" y2="358.3" class="w w-ink"/>
+<line x1="98" y1="344.4" x2="95.5" y2="345.8" class="w w-ink"/>
+<line x1="93.8" y1="328.8" x2="90.9" y2="328.8" class="w w-ink"/>
+<line x1="98" y1="313.2" x2="95.5" y2="311.8" class="w w-ink"/>
+<line x1="109.4" y1="301.8" x2="108" y2="299.3" class="w w-ink"/>
+<line x1="125" y1="297.6" x2="125" y2="294.7" class="w w-ink"/>
+<line x1="140.6" y1="301.8" x2="142" y2="299.3" class="w w-ink"/>
+<line x1="152" y1="313.2" x2="154.5" y2="311.8" class="w w-ink"/>
+<circle cx="125" cy="328.8" r="9.6" class="f-hub"/>
+<circle cx="253" cy="328.8" r="31.2" class="f-wheel"/>
+<line x1="284.2" y1="328.8" x2="287.1" y2="328.8" class="w w-ink"/>
+<line x1="280" y1="344.4" x2="282.5" y2="345.8" class="w w-ink"/>
+<line x1="268.6" y1="355.8" x2="270" y2="358.3" class="w w-ink"/>
+<line x1="253" y1="360" x2="253" y2="362.9" class="w w-ink"/>
+<line x1="237.4" y1="355.8" x2="236" y2="358.3" class="w w-ink"/>
+<line x1="226" y1="344.4" x2="223.5" y2="345.8" class="w w-ink"/>
+<line x1="221.8" y1="328.8" x2="218.9" y2="328.8" class="w w-ink"/>
+<line x1="226" y1="313.2" x2="223.5" y2="311.8" class="w w-ink"/>
+<line x1="237.4" y1="301.8" x2="236" y2="299.3" class="w w-ink"/>
+<line x1="253" y1="297.6" x2="253" y2="294.7" class="w w-ink"/>
+<line x1="268.6" y1="301.8" x2="270" y2="299.3" class="w w-ink"/>
+<line x1="280" y1="313.2" x2="282.5" y2="311.8" class="w w-ink"/>
+<circle cx="253" cy="328.8" r="9.6" class="f-hub"/>
+<circle cx="381" cy="328.8" r="31.2" class="f-wheel"/>
+<line x1="412.2" y1="328.8" x2="415.1" y2="328.8" class="w w-ink"/>
+<line x1="408" y1="344.4" x2="410.5" y2="345.8" class="w w-ink"/>
+<line x1="396.6" y1="355.8" x2="398" y2="358.3" class="w w-ink"/>
+<line x1="381" y1="360" x2="381" y2="362.9" class="w w-ink"/>
+<line x1="365.4" y1="355.8" x2="364" y2="358.3" class="w w-ink"/>
+<line x1="354" y1="344.4" x2="351.5" y2="345.8" class="w w-ink"/>
+<line x1="349.8" y1="328.8" x2="346.9" y2="328.8" class="w w-ink"/>
+<line x1="354" y1="313.2" x2="351.5" y2="311.8" class="w w-ink"/>
+<line x1="365.4" y1="301.8" x2="364" y2="299.3" class="w w-ink"/>
+<line x1="381" y1="297.6" x2="381" y2="294.7" class="w w-ink"/>
+<line x1="396.6" y1="301.8" x2="398" y2="299.3" class="w w-ink"/>
+<line x1="408" y1="313.2" x2="410.5" y2="311.8" class="w w-ink"/>
+<circle cx="381" cy="328.8" r="9.6" class="f-hub"/>
+<rect x="205" y="211.2" width="96" height="43.2" rx="3.2" class="f-metal"/>
+<rect x="339.4" y="243.2" width="48" height="11.2" rx="3.2" class="f-metal"/>
+<polyline points="363.4,239.2 315.4,237.6" fill="none" stroke="#14181f" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="315.4,237.6 307.4,241.6" fill="none" stroke="#14181f" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="397" y="268.8" width="22.4" height="9.6" rx="3.2" class="f-ink"/>
+<rect x="70.6" y="83.2" width="374.4" height="128" rx="11.2" class="f-mod"/>
+<line x1="257.8" y1="83.2" x2="257.8" y2="211.2" class="w w-thin"/>
+<rect x="61" y="92.8" width="9.6" height="108.8" rx="2.4" class="f-metal"/>
+<rect x="141" y="132.8" width="28.8" height="28.8" rx="0" class="f-ink"/>
+<rect x="148.2" y="140" width="7.2" height="7.2" rx="0" class="f-white"/>
+<rect x="155.4" y="147.2" width="7.2" height="7.2" rx="0" class="f-white"/>
+<rect x="341" y="132.8" width="28.8" height="28.8" rx="0" class="f-ink"/>
+<rect x="348.2" y="140" width="7.2" height="7.2" rx="0" class="f-white"/>
+<rect x="355.4" y="147.2" width="7.2" height="7.2" rx="0" class="f-white"/>
+<rect x="181" y="211.2" width="96" height="43.2" rx="0" class="w w-ph"/>
+<rect x="229" y="211.2" width="96" height="43.2" rx="0" class="w w-ph"/>
+<polyline points="233.8,66 281.8,66" class="w w-sig"/>
+<polygon points="281.8,66 273.8,62.4 273.8,69.6" class="f-sig"/>
+<polygon points="233.8,66 241.8,69.6 241.8,62.4" class="f-sig"/>
+<text x="257.8" y="52" class="t ts tb tc-sig" text-anchor="middle">±1.5 in</text>
+<line x1="296.2" y1="225.6" x2="452" y2="225.6" class="w w-dim"/>
+<circle cx="296.2" cy="225.6" r="2.2" class="f-dim"/>
+<text x="456" y="229.6" class="t ts halo">saddle on the slide</text>
+<text x="456" y="245.6" class="t ts">(detail B)</text>
+<line x1="325" y1="249.6" x2="452" y2="296" class="w w-dim"/>
+<circle cx="325" cy="249.6" r="2.2" class="f-dim"/>
+<text x="456" y="300" class="t ts halo">dashed: ends of travel.</text>
+<text x="456" y="316" class="t ts">Check in CAD that the</text>
+<text x="456" y="332" class="t ts">stowed arm clears it.</text>
+<text x="615" y="26" class="t th">B  Slide detail (section on the centre line)</text>
+<rect x="620" y="250" width="364.8" height="68.4" rx="0" class="f-body"/>
+<rect x="758.7" y="250" width="95" height="60.8" rx="0" class="f-white"/>
+<polyline points="758.7,250 758.7,310.8 853.7,310.8 853.7,250" class="w w-ink"/>
+<line x1="620" y1="250" x2="984.8" y2="250" class="w w-ink"/>
+<rect x="918.3" y="250" width="11.4" height="57" rx="1" class="f-metal"/>
+<rect x="620" y="240.5" width="140.6" height="9.5" rx="1" class="f-metal"/>
+<rect x="851.8" y="240.5" width="133" height="9.5" rx="1" class="f-metal"/>
+<rect x="620" y="231" width="364.8" height="9.5" rx="0" class="zone"/>
+<rect x="621.9" y="217.7" width="7.6" height="22.8" rx="1" class="f-ink"/>
+<rect x="975.3" y="217.7" width="7.6" height="22.8" rx="1" class="f-ink"/>
+<rect x="688.4" y="219.6" width="228" height="11.4" rx="1" class="f-metal"/>
+<rect x="699.8" y="196.8" width="205.2" height="22.8" rx="2" class="f-metal"/>
+<rect x="711.2" y="229.1" width="182.4" height="1.9" rx="0" class="f-ink"/>
+<polyline points="711.2,231 713.1,238.6 715.9,238.6 717.8,231 720.6,231 722.5,238.6 725.3,238.6 727.2,231 730,231 731.9,238.6 734.7,238.6 736.6,231 739.4,231 741.3,238.6 744.1,238.6 746,231 748.8,231 750.7,238.6 753.5,238.6 755.4,231 758.2,231 760.1,238.6 762.9,238.6 764.8,231 767.6,231 769.5,238.6 772.3,238.6 774.2,231 777,231 778.9,238.6 781.7,238.6 783.6,231 786.4,231 788.3,238.6 791.1,238.6 793,231 795.8,231 797.7,238.6 800.5,238.6 802.4,231 805.2,231 807.1,238.6 809.9,238.6 811.8,231 814.6,231 816.5,238.6 819.3,238.6 821.2,231 824,231 825.9,238.6 828.7,238.6 830.6,231 833.4,231 835.3,238.6 838.1,238.6 840,231 842.8,231 844.7,238.6 847.5,238.6 849.4,231 852.2,231 854.1,238.6 856.9,238.6 858.8,231 861.6,231 863.5,238.6 866.3,238.6 868.2,231 871,231 872.9,238.6 875.7,238.6 877.6,231 880.4,231 882.3,238.6 885.1,238.6 887,231 889.8,231 891.7,238.6 894.5,238.6 896.4,231" class="w w-ink"/>
+<rect x="789.1" y="255.9" width="60.8" height="29.6" rx="2" class="boxa"/>
+<circle cx="802.4" cy="270.7" r="35.9" class="f-metal"/>
+<line x1="835.3" y1="270.7" x2="841.3" y2="270.7" class="w w-ink"/>
+<line x1="834.2" y1="279.2" x2="840" y2="280.8" class="w w-ink"/>
+<line x1="830.9" y1="287.2" x2="836.1" y2="290.2" class="w w-ink"/>
+<line x1="825.7" y1="294" x2="829.9" y2="298.2" class="w w-ink"/>
+<line x1="818.9" y1="299.2" x2="821.9" y2="304.4" class="w w-ink"/>
+<line x1="810.9" y1="302.5" x2="812.5" y2="308.3" class="w w-ink"/>
+<line x1="802.4" y1="303.6" x2="802.4" y2="309.6" class="w w-ink"/>
+<line x1="793.9" y1="302.5" x2="792.3" y2="308.3" class="w w-ink"/>
+<line x1="785.9" y1="299.2" x2="782.9" y2="304.4" class="w w-ink"/>
+<line x1="779.1" y1="294" x2="774.9" y2="298.2" class="w w-ink"/>
+<line x1="773.9" y1="287.2" x2="768.7" y2="290.2" class="w w-ink"/>
+<line x1="770.6" y1="279.2" x2="764.8" y2="280.8" class="w w-ink"/>
+<line x1="769.5" y1="270.7" x2="763.5" y2="270.7" class="w w-ink"/>
+<line x1="770.6" y1="262.2" x2="764.8" y2="260.6" class="w w-ink"/>
+<line x1="773.9" y1="254.3" x2="768.7" y2="251.3" class="w w-ink"/>
+<line x1="779.1" y1="247.4" x2="774.9" y2="243.2" class="w w-ink"/>
+<line x1="785.9" y1="242.2" x2="782.9" y2="237" class="w w-ink"/>
+<line x1="793.9" y1="238.9" x2="792.3" y2="233.1" class="w w-ink"/>
+<line x1="802.4" y1="237.8" x2="802.4" y2="231.8" class="w w-ink"/>
+<line x1="810.9" y1="238.9" x2="812.5" y2="233.1" class="w w-ink"/>
+<line x1="818.9" y1="242.2" x2="821.9" y2="237" class="w w-ink"/>
+<line x1="825.7" y1="247.4" x2="829.9" y2="243.2" class="w w-ink"/>
+<line x1="830.9" y1="254.3" x2="836.1" y2="251.3" class="w w-ink"/>
+<line x1="834.2" y1="262.2" x2="840" y2="260.6" class="w w-ink"/>
+<circle cx="802.4" cy="270.7" r="6" class="f-hub"/>
+<line x1="620" y1="196.8" x2="984.8" y2="196.8" class="w w-ph"/>
+<polyline points="745.4,182.8 859.4,182.8" class="w w-sig"/>
+<polygon points="859.4,182.8 851.4,179.2 851.4,186.4" class="f-sig"/>
+<polygon points="745.4,182.8 753.4,186.4 753.4,179.2" class="f-sig"/>
+<text x="802.4" y="174.8" class="t ts tb tc-sig" text-anchor="middle">±1.5 in travel</text>
+<line x1="722.6" y1="208.2" x2="640" y2="92" class="w w-dim"/>
+<circle cx="722.6" cy="208.2" r="2.2" class="f-dim"/>
+<text x="644" y="96" class="t ts halo">saddle cradle under the module belly</text>
+<line x1="726.4" y1="236.3" x2="640" y2="114" class="w w-dim"/>
+<circle cx="726.4" cy="236.3" r="2.2" class="f-dim"/>
+<text x="644" y="118" class="t ts halo">rack under the carriage</text>
+<line x1="639" y1="245.4" x2="636" y2="136" class="w w-dim"/>
+<circle cx="639" cy="245.4" r="2.2" class="f-dim"/>
+<text x="640" y="140" class="t ts halo">lift plate</text>
+<line x1="893.6" y1="225.3" x2="980" y2="92" class="w w-dim"/>
+<circle cx="893.6" cy="225.3" r="2.2" class="f-dim"/>
+<text x="976" y="96" class="t ts halo" text-anchor="end">carriage</text>
+<line x1="943" y1="235.6" x2="980" y2="114" class="w w-dim"/>
+<circle cx="943" cy="235.6" r="2.2" class="f-dim"/>
+<text x="976" y="118" class="t ts halo" text-anchor="end">printed rails, greased</text>
+<line x1="979.1" y1="221.5" x2="980" y2="136" class="w w-dim"/>
+<circle cx="979.1" cy="221.5" r="2.2" class="f-dim"/>
+<text x="976" y="140" class="t ts halo" text-anchor="end">hard stops at ±1.55 in</text>
+<line x1="777" y1="296.1" x2="636" y2="346" class="w w-dim"/>
+<circle cx="777" cy="296.1" r="2.2" class="f-dim"/>
+<text x="640" y="350" class="t ts halo">pinion: 24 teeth, module 2, Ø 48 mm</text>
+<line x1="768.2" y1="310.8" x2="636" y2="368" class="w w-dim"/>
+<circle cx="768.2" cy="310.8" r="2.2" class="f-dim"/>
+<text x="640" y="372" class="t ts halo">sealed pocket (dust-tight)</text>
+<line x1="924" y1="305.1" x2="985" y2="364" class="w w-dim"/>
+<circle cx="924" cy="305.1" r="2.2" class="f-dim"/>
+<text x="981" y="368" class="t ts halo" text-anchor="end">L16 lifts the whole stack ≈ 1 in</text>
+<line x1="848" y1="278.5" x2="985" y2="386" class="w w-dim"/>
+<circle cx="848" cy="278.5" r="2.2" class="f-dim"/>
+<text x="981" y="390" class="t ts halo" text-anchor="end">S7 servo (MG996R) behind it</text>
+<text x="20" y="432" class="t th">C  How far each option moves the loaded rover&#x27;s CG</text>
+<text x="20" y="452" class="t ts">Dashed lines: how far a 10° slope moves it.</text>
+<line x1="425.5" y1="470" x2="425.5" y2="640" class="w w-dim" style="stroke-dasharray:4 4"/>
+<line x1="459.2" y1="470" x2="459.2" y2="640" class="w w-sig" style="stroke-dasharray:4 4"/>
+<text x="442.3" y="466" class="t ts tb" text-anchor="middle">10° slope</text>
+<text x="200" y="494" class="t ts" text-anchor="end">Old balance rack</text>
+<text x="200" y="510" class="t ts" text-anchor="end">6 oz battery, 1.9 in</text>
+<rect x="210" y="482" width="11.4" height="14" rx="2" class="f-barq"/>
+<text x="227.4" y="493" class="t ts">1.9 mm</text>
+<rect x="210" y="499" width="6.8" height="14" rx="2" class="f-bar"/>
+<text x="222.8" y="510" class="t ts tb">1.1 mm</text>
+<text x="200" y="546" class="t ts" text-anchor="end">Added 1 kg weight</text>
+<text x="200" y="562" class="t ts" text-anchor="end">slid 1.5 in</text>
+<rect x="210" y="534" width="43.1" height="14" rx="2" class="f-barq"/>
+<text x="259.1" y="545" class="t ts">7.2 mm</text>
+<rect x="210" y="551" width="27.8" height="14" rx="2" class="f-bar"/>
+<text x="243.8" y="562" class="t ts tb">4.6 mm</text>
+<text x="200" y="598" class="t ts tb" text-anchor="end">Trim slide</text>
+<text x="200" y="614" class="t ts" text-anchor="end">the module, slid 1.5 in</text>
+<rect x="210" y="586" width="30.1" height="14" rx="2" class="f-barq"/>
+<text x="246.1" y="597" class="t ts">5.0 mm</text>
+<rect x="210" y="603" width="110.3" height="14" rx="2" class="f-bar"/>
+<text x="326.3" y="614" class="t ts tb">18.4 mm</text>
+<line x1="210" y1="640" x2="480" y2="640" class="w w-ink"/>
+<line x1="210" y1="640" x2="210" y2="645" class="w w-ink"/>
+<text x="210" y="658" class="t ts" text-anchor="middle">0</text>
+<line x1="270" y1="640" x2="270" y2="645" class="w w-ink"/>
+<text x="270" y="658" class="t ts" text-anchor="middle">10</text>
+<line x1="330" y1="640" x2="330" y2="645" class="w w-ink"/>
+<text x="330" y="658" class="t ts" text-anchor="middle">20</text>
+<line x1="390" y1="640" x2="390" y2="645" class="w w-ink"/>
+<text x="390" y="658" class="t ts" text-anchor="middle">30</text>
+<line x1="450" y1="640" x2="450" y2="645" class="w w-ink"/>
+<text x="450" y="658" class="t ts" text-anchor="middle">40</text>
+<text x="486" y="644" class="t ts">mm</text>
+<rect x="20" y="668" width="14" height="12" rx="2" class="f-barq"/>
+<text x="40" y="679" class="t ts">light module aboard (1 lb 4 oz)</text>
+<rect x="250" y="668" width="14" height="12" rx="2" class="f-bar"/>
+<text x="270" y="679" class="t ts">heavy module (7 lb 11 oz, Moon ratio)</text>
+<rect x="20" y="694" width="460" height="52" rx="3" class="boxt"/>
+<text x="32" y="716" class="t tb">CG shift = mass moved × distance ÷ total mass</text>
+<text x="32" y="735" class="t ts">Heavy module: 3.49 kg × 38 mm ÷ 7.23 kg = 18.4 mm</text>
+<text x="515" y="432" class="t th">D  Sizing and when it moves (proposed values)</text>
+<text x="515" y="458" class="t ts tb">Pinion</text>
+<text x="625" y="458" class="t ts">24 teeth, module 2, Ø 48 mm: 0.42 mm per degree</text>
+<line x1="515" y1="464" x2="980" y2="464" class="w w-thin"/>
+<text x="515" y="478" class="t ts tb">Travel</text>
+<text x="625" y="478" class="t ts">180° → 75 mm (±1.5 in); a 120° servo gives ±1.0 in</text>
+<line x1="515" y1="484" x2="980" y2="484" class="w w-thin"/>
+<text x="515" y="498" class="t ts tb">Servo</text>
+<text x="625" y="498" class="t ts">MG996R on S7: 11 kg·cm at 6 V → 45 N at stall</text>
+<line x1="515" y1="504" x2="980" y2="504" class="w w-thin"/>
+<text x="515" y="518" class="t ts tb">Force needed</text>
+<text x="625" y="518" class="t ts">up 10°, μ 0.3: light 4.0 N, heavy 17.4 N</text>
+<line x1="515" y1="524" x2="980" y2="524" class="w w-thin"/>
+<text x="515" y="538" class="t ts tb">Speed</text>
+<text x="625" y="538" class="t ts">1° every 20 ms → 21 mm/s, 3.6 s end to end</text>
+<line x1="515" y1="544" x2="980" y2="544" class="w w-thin"/>
+<text x="515" y="558" class="t ts tb">6 V rail</text>
+<text x="625" y="558" class="t ts">16.6 A + 2.5 A stall = 19.1 A, under 20 A</text>
+<line x1="515" y1="564" x2="980" y2="564" class="w w-thin"/>
+<rect x="515" y="590" width="228" height="50" rx="6" class="box"/>
+<circle cx="535" cy="615" r="10" class="f-sig"/>
+<text x="535" y="619.5" class="t ts tw tb" text-anchor="middle">1</text>
+<text x="553" y="611" class="t ts tb">Pick up</text>
+<text x="553" y="628" class="t ts">centre under it, then lift</text>
+<rect x="752" y="590" width="228" height="50" rx="6" class="box"/>
+<circle cx="772" cy="615" r="10" class="f-sig"/>
+<text x="772" y="619.5" class="t ts tw tb" text-anchor="middle">2</text>
+<text x="790" y="611" class="t ts tb">On the flat</text>
+<text x="790" y="628" class="t ts">set by the kitchen-scale test</text>
+<rect x="515" y="650" width="228" height="50" rx="6" class="box"/>
+<circle cx="535" cy="675" r="10" class="f-sig"/>
+<text x="535" y="679.5" class="t ts tw tb" text-anchor="middle">3</text>
+<text x="553" y="671" class="t ts tb">Before a slope</text>
+<text x="553" y="688" class="t ts">stop, slide uphill, climb</text>
+<rect x="752" y="650" width="228" height="50" rx="6" class="box"/>
+<circle cx="772" cy="675" r="10" class="f-sig"/>
+<text x="772" y="679.5" class="t ts tw tb" text-anchor="middle">4</text>
+<text x="790" y="671" class="t ts tb">Docking</text>
+<text x="790" y="688" class="t ts">back to trim, then back in</text>
+<text x="515" y="728" class="t ts">Kill switch off: the servo goes limp and the hard stops</text>
+<text x="515" y="744" class="t ts">catch the saddle. Values here are proposed, not tested.</text>
+</svg></div>
+<aside class="notes"><p class="sname">Weight-shift trim slide</p><p><b>Proposed.</b> It replaces the battery balance rack. The saddle rides on a printed rack and pinion with ±1.5 in of travel, driven by servo S7 (PCA9685 #1, CH7), so it needs no new wiring or pins.</p><p>CG shift = mass moved × distance ÷ total mass. Sliding the 7 lb 11 oz module 1.5 in moves the CG 18 mm, about 44 % of what a 10° slope does. A 1 kg weight slid as far moves it less than 5 mm and makes every climb harder.</p><p>A port straddle carrier needs no counterweight because the container hangs between its wheels. Lifting from underneath works the same way, upside down.</p><p>Uses: centre the saddle under the module at pickup (the rover can stop up to 1.5 in off), even out the wheel loads on the flat with a kitchen scale under each wheel, and shift uphill before the slope.</p><p>The light module already tips only past 36°, so the slide matters most in the heavy-module tests.</p></aside></div>
+</div></section>
+<section class="sheet band" id="s11"><div class="wrap">
+<h2><span class="sn">S11</span><span>The hatch opens only after the seated switch proves the seal is closed</span></h2>
 <div class="sgrid"><div class="paper dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Docking port section and interlock"><title>Docking port section and interlock</title>
 <text x="20" y="26" class="t th">Section through the port (module backing in from the left)</text>
 <rect x="40" y="160" width="320" height="160" rx="6" class="f-mod"/>
@@ -2439,8 +2714,8 @@ h3{font-size:18px;margin:0 0 10px}
 </svg></div>
 <aside class="notes"><p class="sname">Docking port and interlock</p><p>The rover backs the module's collar into a flat wall port. Magnets in the flange pull it in and the foam ring squeezes shut.</p><p>3.5 in hatch (1.06 m full size) in a plywood wall with a 3.6 in hole.</p><p>The seated switch (GP15) must close before the rover sends SEATED and the hatch opens. Closing the hatch if SEATED drops is proposed.</p><p>Proof at CDR: switch log during docking, and sand poured around the seal with the inside checked.</p><p>Agree with the Project 3 team which way the module enters the port.</p></aside></div>
 </div></section>
-<section class="sheet band" id="s11"><div class="wrap">
-<h2><span class="sn">S11</span><span>Every step can be taken over by hand, and any fault drops STBY to stop the motors</span></h2>
+<section class="sheet band" id="s12"><div class="wrap">
+<h2><span class="sn">S12</span><span>Every step can be taken over by hand, and any fault drops STBY to stop the motors</span></h2>
 <div class="sgrid"><div class="paper dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="Mission states and software"><title>Mission states and software</title>
 <rect x="20" y="40" width="122" height="62" rx="8" class="boxt"/>
 <text x="30" y="66" class="t tb">Idle</text>
@@ -2543,8 +2818,8 @@ h3{font-size:18px;margin:0 0 10px}
 <aside class="notes"><p class="sname">Mission states and software</p><p>The mission runs as a chain of states, one per HUNCH mission. Loading and docking have their own checked sub-steps.</p><p>Override from the habitat page (Wi-Fi) or by LoRa; resuming returns to the same step.</p><p>Safe stop is handled by the Pico, so it works even if the Pi hangs. The 15° tilt limit and 0.5 s heartbeat are proposed.</p><p>Status on Nov 16: only the stereo hazard check was written (14 tests pass). The rest is still to write.</p></aside></div>
 </div></section>
 
-<section class="sheet band" id="s12"><div class="wrap">
-<h2><span class="sn">S12</span><span>13 of 22 HUNCH requirements are covered; self-parking is the only gap</span></h2>
+<section class="sheet band" id="s13"><div class="wrap">
+<h2><span class="sn">S13</span><span>13 of 22 HUNCH requirements are covered; self-parking is the only gap</span></h2>
 <div class="paper dwg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="img" aria-label="Requirement coverage tally"><title>Requirement coverage tally</title>
 <rect x="20" y="12" width="564.3" height="30" rx="3" class="f-ok"/>
 <rect x="587.3" y="12" width="346.1" height="30" rx="3" class="f-part"/>
@@ -2579,8 +2854,8 @@ h3{font-size:18px;margin:0 0 10px}
 <tr><td data-l="From the prompt">High school: module fits a 24 in cube</td><td data-l="Our design">24.0 in long with the docking ring</td><td data-l="Proof at CDR">Measure it</td><td data-l="Coverage"><span class="cov ok">Covered</span></td></tr></tbody></table></div>
 </div></section>
 
-<section class="sheet band" id="s13"><div class="wrap">
-<h2><span class="sn">S13</span><span>Values marked proposed need a team decision before CDR</span></h2>
+<section class="sheet band" id="s14"><div class="wrap">
+<h2><span class="sn">S14</span><span>Values marked proposed need a team decision before CDR</span></h2>
 <div class="two"><div>
 <h3>Values the drawings use that the check doesn't give <span class="pill">proposed</span></h3>
 <div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Value used in the drawings</th><th>Sheet</th></tr></thead>
@@ -2594,9 +2869,10 @@ h3{font-size:18px;margin:0 0 10px}
 <tr><td data-l="Item">Motor PWM</td><td data-l="Value used">PCA9685 #2 at ≈ 1 kHz; channel order and wheel-to-driver mapping as drawn</td><td data-l="Sheet">S4</td></tr>
 <tr><td data-l="Item">Wheel motor current</td><td data-l="Value used">Check stall current against the TB6612&#x27;s 1.2 A per channel</td><td data-l="Sheet">S4</td></tr>
 <tr><td data-l="Item">L16 wiring</td><td data-l="Value used">Wire colours differ between sources: wire by the datasheet. Pot powered from 3.3 V</td><td data-l="Sheet">S4</td></tr>
-<tr><td data-l="Item">Servo roles</td><td data-l="Value used">S0 turret, S1 shoulder, S2 elbow, S3 wrist, S4 claw, S5/S6 clamps, S7 rack or spare</td><td data-l="Sheet">S5</td></tr>
-<tr><td data-l="Item">Pi and Pico messages</td><td data-l="Value used">20 per second each way; 0.5 s heartbeat timeout</td><td data-l="Sheet">S6, S11</td></tr>
-<tr><td data-l="Item">Safe stop limits</td><td data-l="Value used">15° tilt; hatch closes if SEATED drops</td><td data-l="Sheet">S10, S11</td></tr>
+<tr><td data-l="Item">Servo roles</td><td data-l="Value used">S0 turret, S1 shoulder, S2 elbow, S3 wrist, S4 claw, S5/S6 clamps, S7 trim slide</td><td data-l="Sheet">S5</td></tr>
+<tr><td data-l="Item">Trim slide</td><td data-l="Value used">±1.5 in travel; 24-tooth module-2 pinion (Ø 48 mm) on an MG996R; printed rails. Force figures assume a 0.3 kg carriage and friction μ ≤ 0.3. Check the stowed arm clears the saddle&#x27;s path</td><td data-l="Sheet">S10</td></tr>
+<tr><td data-l="Item">Pi and Pico messages</td><td data-l="Value used">20 per second each way; 0.5 s heartbeat timeout</td><td data-l="Sheet">S6, S12</td></tr>
+<tr><td data-l="Item">Safe stop limits</td><td data-l="Value used">15° tilt; hatch closes if SEATED drops</td><td data-l="Sheet">S11, S12</td></tr>
 <tr><td data-l="Item">Geometry</td><td data-l="Value used">Rover length ≈ 20 in; heights, module diameter, turret, mast and panel positions</td><td data-l="Sheet">S7</td></tr></tbody></table></div></div>
 <div><h3>Sources</h3><ul class="src"><li>Project L.I.F.T. full project check and CDR plan, Nov 16, 2026 (team document)</li><li><a href="https://toshiba.semicon-storage.com/info/docget.jsp?did=10660">Toshiba TB6612FNG datasheet</a></li><li><a href="https://www.ti.com/lit/gpn/ina226">TI INA226 datasheet</a></li><li><a href="https://cdn.robotshop.com/media/F/Fir/RB-Fir-111/pdf/ActuonixL16Datasheet.pdf">Actuonix L16 datasheet</a></li><li><a href="https://pip-assets.raspberrypi.com/categories/685-app-notes-guides-whitepapers/documents/RP-009856-WP-1-USB%20Power%20delivery%20on%20Raspberry%20Pi%205.pdf">Raspberry Pi 5 USB power delivery white paper</a></li><li><a href="https://waveshare.com/wiki/RPLIDAR_C1">RPLIDAR C1 wiki (Waveshare)</a></li><li><a href="https://learn.adafruit.com/adafruit-9-dof-orientation-imu-fusion-breakout-bno085">Adafruit BNO085 guide</a></li><li><a href="https://www.mikrocontroller.net/attachment/563792/CN3722-CONSONANCE.pdf">CN3722 datasheet</a></li><li><a href="https://robotshop.com/products/e-s-motor-12v-micro-metal-gearmotor-w-encoder-cable-105rpm">Wheel gearmotor, 12 V 105 rpm with encoder (RobotShop)</a></li><li><a href="https://hackaday.com/2024/09/04/the-worsening-raspberry-pi-rp2350-e9-erratum-situation/">RP2350-E9 erratum overview (Hackaday)</a></li></ul><p class="cap">Not consulted: the CAD files, the parts spreadsheets, the project website and the HUNCH project page were not reachable when these drawings were made.</p>
 <h3 style="margin-top:24px">Reading the drawings</h3><ul class="src"><li>Line colours: red 12 V battery bus, orange 6 V servo rail, purple 5 V, gold 3.3 V, black ground, blue signals, green I2C, teal USB, brown motor leads, dotted teal radio.</li><li>A flag-shaped net label joins wires with the same name; “→ S4” means the net continues on sheet S4.</li><li>A dashed box or an orange “proposed” tag marks a part or value that isn’t in the Nov 16 check.</li><li>U, DRV, R, C, F, SW and J are the usual reference designators: chips, drivers, resistors, capacitors, fuse, switch, connector.</li></ul></div></div>

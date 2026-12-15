@@ -37,13 +37,15 @@ SHEETS = [
     (7, M.s7, "mechanical", "Mechanical arrangement"),
     (8, M.s8, "loading", "Loading from underneath"),
     (9, M.s9, "physics", "Stability and drive physics"),
-    (10, M.s10, "docking", "Docking port and interlock"),
-    (11, M.s11, "mission-software", "Mission states and software"),
-    (12, M.s12, "requirements", "Requirements coverage"),
+    (10, M.s_trim, "trim-slide", "Weight-shift trim slide"),
+    (11, M.s10, "docking", "Docking port and interlock"),
+    (12, M.s11, "mission-software", "Mission states and software"),
+    (13, M.s12, "requirements", "Requirements coverage"),
 ]
-LAST = 13
+REQ = 13      # requirement table sheet
+LAST = 14     # items to confirm and sources
 NAMES = {n: name for n, _, _, name in SHEETS}
-NAMES[13] = "Items to confirm and sources"
+NAMES[LAST] = "Items to confirm and sources"
 PDF_NAME = "Project-LIFT-Schematic.pdf"
 esc = html.escape
 
@@ -213,7 +215,7 @@ def web_page(svgs):
         for n in range(1, LAST + 1))
     sections = []
     for n, _, slug, name in SHEETS[1:]:
-        if n == 12:
+        if n == REQ:
             continue
         sections.append(f"""
 <section class="sheet band" id="s{n}"><div class="wrap">
@@ -222,15 +224,15 @@ def web_page(svgs):
 <aside class="notes"><p class="sname">{esc(name)}</p>{notes_html(n)}</aside></div>
 </div></section>""")
     req = f"""
-<section class="sheet band" id="s12"><div class="wrap">
-<h2><span class="sn">S12</span><span>{esc(C.NOTES[12][0])}</span></h2>
-<div class="paper dwg">{inline(svgs[12])}</div>
+<section class="sheet band" id="s{REQ}"><div class="wrap">
+<h2><span class="sn">S{REQ}</span><span>{esc(C.NOTES[REQ][0])}</span></h2>
+<div class="paper dwg">{inline(svgs[REQ])}</div>
 <div class="scroll" style="margin-top:18px"><table class="stack"><thead><tr><th>From the HUNCH prompt</th><th>Our design</th><th>How we prove it at CDR</th><th>Coverage</th></tr></thead>
 <tbody>{req_rows()}</tbody></table></div>
 </div></section>"""
     last = f"""
-<section class="sheet band" id="s13"><div class="wrap">
-<h2><span class="sn">S13</span><span>{esc(C.NOTES[13][0])}</span></h2>
+<section class="sheet band" id="s{LAST}"><div class="wrap">
+<h2><span class="sn">S{LAST}</span><span>{esc(C.NOTES[LAST][0])}</span></h2>
 <div class="two"><div>
 <h3>Values the drawings use that the check doesn't give <span class="pill">proposed</span></h3>
 <div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Value used in the drawings</th><th>Sheet</th></tr></thead>
@@ -240,7 +242,7 @@ def web_page(svgs):
 </div></section>"""
     search = ("A numbered engineering drawing set for a 1:12 lunar cargo rover built for a student design program: "
               "system block diagram, power, pin map, motor and servo schematics, mechanical views, loading and "
-              "tipping analysis, docking interlock, mission states and a requirement check. Sheets sit on white "
+              "tipping analysis, a weight-shift slide, docking interlock, mission states and a requirement check. Sheets sit on white "
               "paper under a sky-blue header with key figures, like a printed CDR drawing package or wiring "
               "diagram set.")
     return f"""<title>L.I.F.T. schematic set</title>
@@ -261,7 +263,7 @@ def web_page(svgs):
 <div class="paper dwg">{inline(svgs[0])}</div>
 </div></header>
 <section class="band"><div class="wrap">
-<h2><span>Thirteen sheets, from wiring to the requirement check</span></h2>
+<h2><span>Fourteen sheets, from wiring to the requirement check</span></h2>
 <ol class="index">{index}</ol>
 </div></section>
 {''.join(sections)}
@@ -357,7 +359,7 @@ def print_page(svgs):
 </div>
 {title_block(0)}
 </section>""")
-    for n, _, slug, name in SHEETS[1:12]:
+    for n, _, slug, name in SHEETS[1:REQ]:
         pages.append(f"""<section class="page">
 <div class="ph"><span class="sn">S{n}</span><h2>{esc(C.NOTES[n][0])}</h2></div>
 <div class="pb"><div class="dw dwg">{inline(svgs[n])}</div>
@@ -365,21 +367,21 @@ def print_page(svgs):
 {title_block(n)}
 </section>""")
     pages.append(f"""<section class="page">
-<div class="ph"><span class="sn">S12</span><h2>{esc(C.NOTES[12][0])}</h2></div>
-<div class="rq"><div class="tally dwg">{inline(svgs[12])}</div>
+<div class="ph"><span class="sn">S{REQ}</span><h2>{esc(C.NOTES[REQ][0])}</h2></div>
+<div class="rq"><div class="tally dwg">{inline(svgs[REQ])}</div>
 <table><thead><tr><th style="width:27%">From the HUNCH prompt</th><th style="width:33%">Our design</th><th>How we prove it at CDR</th><th>Coverage</th></tr></thead>
 <tbody>{req_rows(False)}</tbody></table></div>
-{title_block(12)}
+{title_block(REQ)}
 </section>""")
     pages.append(f"""<section class="page">
-<div class="ph"><span class="sn">S13</span><h2>{esc(C.NOTES[13][0])}</h2></div>
+<div class="ph"><span class="sn">S{LAST}</span><h2>{esc(C.NOTES[LAST][0])}</h2></div>
 <div class="two"><div><h3>Values the drawings use that the check doesn't give <span class="tag">proposed</span></h3>
 <table><thead><tr><th style="width:24%">Item</th><th>Value used in the drawings</th><th style="width:13%">Sheet</th></tr></thead>
 <tbody>{confirm_rows(False)}</tbody></table></div>
 <div><h3>Sources</h3>{sources_html()}<p class="small">{esc(C.NOT_SEEN)}</p>
 <p class="small">PNG and SVG copies of every drawing are in the images and figures folders.</p>
 <h3 style="margin-top:.2in">Reading the drawings</h3>{KEY_HTML}</div></div>
-{title_block(13)}
+{title_block(LAST)}
 </section>""")
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">

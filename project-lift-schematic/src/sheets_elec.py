@@ -412,7 +412,7 @@ def s4():
 # ---------------------------------------------------------------- S5
 SERVOS = [("S0", "turret (base)", "on lazy Susan bearing"), ("S1", "shoulder", ""), ("S2", "elbow", ""),
           ("S3", "wrist", ""), ("S4", "claw", "closed switch → GP12"), ("S5", "clamp 1", "closed switch → GP13"),
-          ("S6", "clamp 2", "closed switch → GP14"), ("S7", "balance rack", "or spare")]
+          ("S6", "clamp 2", "closed switch → GP14"), ("S7", "trim slide", "MG996R, see S10")]
 
 
 def s5():

@@ -8,7 +8,7 @@ or names a datasheet.
 
 PROJECT = "Project L.I.F.T."
 PROGRAM = "NASA HUNCH · LLASO Project 2 (LLASO-P2-XPORT-2026)"
-REV = "Rev A · 2026-12-11"
+REV = "Rev B · 2026-12-15"
 SOURCE = "Source: Nov 16, 2026 project check"
 TEAM = "Viraj Maheshwari (lead design) · Lohitaksh (mechanics) · Nikhilesh (electronics) · advisor Mr. Berry"
 CREDIT = "Drawings generated with Claude from the team's Nov 16 design data. Schematic, not CAD; no test results shown."
@@ -30,8 +30,8 @@ NOTES = {
     0: ("Six missions, one route: pad to cargo to habitat port",
         ["The course follows the six HUNCH missions: leave the landing zone, find the cargo, pick it up, "
          "carry it over rocks and a 10° slope, place it at the receiving zone, and log the whole cycle.",
-         "Sheets S1 to S6 are the electronics, S7 to S10 the mechanics and physics, S11 the software, "
-         "S12 the requirement check and S13 what still needs a decision."]),
+         "Sheets S1 to S6 are the electronics, S7 to S11 the mechanics and physics, S12 the software, "
+         "S13 the requirement check and S14 what still needs a decision."]),
     1: ("Two computers split the work: the Pi 5 plans, the Pico 2 moves",
         ["The <b>Pi 5</b> runs the mission steps, lidar, cameras, LoRa and the habitat web page, and sends "
          "targets to the Pico 2 over USB serial.",
@@ -68,7 +68,9 @@ NOTES = {
          "The Pi camera rides on the turret.",
          "Clamps S5 and S6 hold the module on the saddle. Their switches (GP13, GP14) must read closed before "
          "the rover drives off.",
-         "C2 (1000 µF) on the rail absorbs servo start-up surges."]),
+         "C2 (1000 µF) on the rail absorbs servo start-up surges.",
+         "S7 drives the trim slide on S10. It needs an MG996R (the old rack's MG90S is too weak); check one is "
+         "free. Even on top of the 16.6 A, its 2.5 A stall keeps the rail under 20 A."]),
     6: ("The Pi 5 uses all four USB ports, so setup and override run over Wi-Fi",
         ["USB: Pico 2, RPLIDAR C1 (UART at 460800 baud through its USB adapter; 5 V, 230 mA), stereo camera, "
          "LoRa radio. Together ≈ 0.6 A of the Pi's 1.6 A.",
@@ -99,7 +101,18 @@ NOTES = {
          "<b>C.</b> Needed force ≈ 6 N rolling plus W sin θ, with W = 42.3 N for the rover and light module on "
          "Earth. It meets the 19 N available near 18°, which is why the check calls 15° borderline.",
          "<b>D.</b> Worked numbers behind the speed, torque, run time and recharge figures."]),
-    10: ("The hatch opens only after the seated switch proves the seal is closed",
+    10: ("The trim slide moves the module itself, the only mass on board heavy enough to shift the balance",
+         ["<b>Proposed.</b> It replaces the battery balance rack. The saddle rides on a printed rack and pinion "
+          "with ±1.5 in of travel, driven by servo S7 (PCA9685 #1, CH7), so it needs no new wiring or pins.",
+          "CG shift = mass moved × distance ÷ total mass. Sliding the 7 lb 11 oz module 1.5 in moves the CG "
+          "18 mm, about 44 % of what a 10° slope does. A 1 kg weight slid as far moves it less than 5 mm and "
+          "makes every climb harder.",
+          "A port straddle carrier needs no counterweight because the container hangs between its wheels. "
+          "Lifting from underneath works the same way, upside down.",
+          "Uses: centre the saddle under the module at pickup (the rover can stop up to 1.5 in off), even out "
+          "the wheel loads on the flat with a kitchen scale under each wheel, and shift uphill before the slope.",
+          "The light module already tips only past 36°, so the slide matters most in the heavy-module tests."]),
+    11: ("The hatch opens only after the seated switch proves the seal is closed",
          ["The rover backs the module's collar into a flat wall port. Magnets in the flange pull it in and the "
           "foam ring squeezes shut.",
           "3.5 in hatch (1.06 m full size) in a plywood wall with a 3.6 in hole.",
@@ -107,17 +120,17 @@ NOTES = {
           "Closing the hatch if SEATED drops is proposed.",
           "Proof at CDR: switch log during docking, and sand poured around the seal with the inside checked.",
           "Agree with the Project 3 team which way the module enters the port."]),
-    11: ("Every step can be taken over by hand, and any fault drops STBY to stop the motors",
+    12: ("Every step can be taken over by hand, and any fault drops STBY to stop the motors",
          ["The mission runs as a chain of states, one per HUNCH mission. Loading and docking have their own "
           "checked sub-steps.",
           "Override from the habitat page (Wi-Fi) or by LoRa; resuming returns to the same step.",
           "Safe stop is handled by the Pico, so it works even if the Pi hangs. The 15° tilt limit and 0.5 s "
           "heartbeat are proposed.",
           "Status on Nov 16: only the stereo hazard check was written (14 tests pass). The rest is still to write."]),
-    12: ("13 of 22 HUNCH requirements are covered; self-parking is the only gap",
+    13: ("13 of 22 HUNCH requirements are covered; self-parking is the only gap",
          ["Covered means a part of the design answers the requirement. It is not yet tested.",
           "Seven of the eight partly-covered rows wait on the loading fix or the current sensor."]),
-    13: ("Values marked proposed need a team decision before CDR",
+    14: ("Values marked proposed need a team decision before CDR",
          []),
 }
 
@@ -170,9 +183,11 @@ CONFIRM = [
     ("Motor PWM", "PCA9685 #2 at ≈ 1 kHz; channel order and wheel-to-driver mapping as drawn", "S4"),
     ("Wheel motor current", "Check stall current against the TB6612's 1.2 A per channel", "S4"),
     ("L16 wiring", "Wire colours differ between sources: wire by the datasheet. Pot powered from 3.3 V", "S4"),
-    ("Servo roles", "S0 turret, S1 shoulder, S2 elbow, S3 wrist, S4 claw, S5/S6 clamps, S7 rack or spare", "S5"),
-    ("Pi and Pico messages", "20 per second each way; 0.5 s heartbeat timeout", "S6, S11"),
-    ("Safe stop limits", "15° tilt; hatch closes if SEATED drops", "S10, S11"),
+    ("Servo roles", "S0 turret, S1 shoulder, S2 elbow, S3 wrist, S4 claw, S5/S6 clamps, S7 trim slide", "S5"),
+    ("Trim slide", "±1.5 in travel; 24-tooth module-2 pinion (Ø 48 mm) on an MG996R; printed rails. Force figures "
+     "assume a 0.3 kg carriage and friction μ ≤ 0.3. Check the stowed arm clears the saddle's path", "S10"),
+    ("Pi and Pico messages", "20 per second each way; 0.5 s heartbeat timeout", "S6, S12"),
+    ("Safe stop limits", "15° tilt; hatch closes if SEATED drops", "S11, S12"),
     ("Geometry", "Rover length ≈ 20 in; heights, module diameter, turret, mast and panel positions", "S7"),
 ]
 

@@ -144,8 +144,8 @@
 <circle cx="588" cy="474" r="7" class="f-metal"/>
 <polyline points="588,474 588,457" fill="none" stroke="#14181f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="552" y="478" class="t tb" text-anchor="middle">S7</text>
-<text x="615" y="472" class="t tb">S7 · balance rack</text>
-<text x="615" y="488" class="t ts">or spare</text>
+<text x="615" y="472" class="t tb">S7 · trim slide</text>
+<text x="615" y="488" class="t ts">MG996R, see S10</text>
 <text x="470" y="74" class="t ts tc-6v tb" text-anchor="end">+6 V</text>
 <text x="500" y="74" class="t ts tb">GND</text>
 <polyline points="480,110 480,620 470,620" class="w w-6v"/>

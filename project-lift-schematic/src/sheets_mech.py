@@ -1,4 +1,7 @@
-"""Cover route map and sheets S7-S12 of the Project L.I.F.T. drawing set."""
+"""Cover route map and sheets S7-S13 of the Project L.I.F.T. drawing set.
+
+Function names keep the Rev A numbers (s10 docking, s11 software, s12 tally);
+build.py maps them to the Rev B sheet numbers."""
 import math
 from kit import Svg, block, tw, f
 from parts import (rover_side, rover_top, module_top, module_alone, front_view, bar, cg_mark,
@@ -302,7 +305,164 @@ def s9():
     return s
 
 
-# ---------------------------------------------------------------- S10
+# ---------------------------------------------------------------- S10 trim slide
+OZ = 0.0283495
+TRIM = {
+    "rover": 3.74, "light": 20 * OZ, "heavy": 123 * OZ, "batt": 6 * OZ,
+    "travel": 1.5,          # in, each way (proposed)
+    "pitch_d": 48.0,        # mm, 24 teeth x module 2 (proposed)
+}
+
+
+def trim_numbers():
+    """CG shifts in mm for the options compared on S10, from the Nov 16 check's masses."""
+    t = TRIM
+    ml, mh = t["rover"] + t["light"], t["rover"] + t["heavy"]
+    s = t["travel"] * 25.4
+    h_l = 148 / math.tan(math.radians(36))
+    h_h = 120 / math.tan(math.radians(27))
+    k = math.tan(math.radians(10))
+    return {
+        "rack": (t["batt"] * 1.9 * 25.4 / ml, t["batt"] * 1.9 * 25.4 / mh),
+        "weight": (1.0 * s / (ml + 1.0), 1.0 * s / (mh + 1.0)),
+        "slide": (t["light"] * s / ml, t["heavy"] * s / mh),
+        "slope": (h_l * k, h_h * k),
+        "ml": ml, "mh": mh, "s": s,
+    }
+
+
+def s_trim():
+    s = Svg(1000, 760, "s10t", "Weight-shift trim slide")
+    N = trim_numbers()
+    # ---- A: side view, module lifted
+    s.text(20, 26, "A  Side view, module lifted: saddle and module slide together", "th")
+    sc, x0, yg = 16, 93, 360
+    X = lambda u: x0 + u * sc
+    Y = lambda v: yg - v * sc
+    s.line(30, yg, 590, yg, "w w-ink")
+    for i in range(28):
+        s.line(36 + i * 20, yg, 28 + i * 20, yg + 8, "w w-thin")
+    rover_side(s, x0, yg, sc, state="lifted")
+    for d in (-1.5, 1.5):
+        s.rect(X(7.0 + d), Y(9.3), 6 * sc, 2.7 * sc, "w w-ph", 0)
+    s.arrow([(X(10.3 - 1.5), 66), (X(10.3 + 1.5), 66)], "sig", both=True)
+    s.text(X(10.3), 52, "±1.5 in", "ts tb tc-sig", "middle")
+    s.leader(X(12.7), Y(8.4), 452, Y(8.4), "saddle on the slide", cls="ts")
+    s.text(456, Y(8.4) + 20, "(detail B)", "ts")
+    s.leader(X(14.5), Y(6.9), 452, 296, "dashed: ends of travel.", cls="ts")
+    s.lines(456, 316, ["Check in CAD that the", "stowed arm clears it."], "ts", dy=16)
+    # ---- B: slide detail, section along the rover centre line
+    s.text(615, 26, "B  Slide detail (section on the centre line)", "th")
+    sd, xb, yl = 38, 620, 250
+    XB = lambda u: xb + (u + 1.8) * sd
+    YB = lambda v: yl - v * sd
+    s.rect(XB(-1.8), YB(0), 9.6 * sd, 1.8 * sd, "f-body", 0)
+    s.rect(XB(1.85), YB(0), 2.5 * sd, 1.6 * sd, "f-white", 0)
+    s.poly([(XB(1.85), YB(0)), (XB(1.85), YB(-1.6)), (XB(4.35), YB(-1.6)), (XB(4.35), YB(0))], "w w-ink")
+    s.line(XB(-1.8), YB(0), XB(7.8), YB(0), "w w-ink")
+    # L16 rod under the plate
+    s.rect(XB(6.05), YB(0), 0.3 * sd, 1.5 * sd, "f-metal", 1)
+    # lift plate with a slot for the pinion
+    s.rect(XB(-1.8), YB(0.25), 3.7 * sd, 0.25 * sd, "f-metal", 1)
+    s.rect(XB(4.3), YB(0.25), 3.5 * sd, 0.25 * sd, "f-metal", 1)
+    s.rect(XB(-1.8), YB(0.5), 9.6 * sd, 0.25 * sd, "zone", 0)
+    for u in (-1.75, 7.55):
+        s.rect(XB(u), YB(0.85), 0.2 * sd, 0.6 * sd, "f-ink", 1)
+    # carriage, cradle, rack
+    s.rect(XB(0), YB(0.8), 6 * sd, 0.3 * sd, "f-metal", 1)
+    s.rect(XB(0.3), YB(1.4), 5.4 * sd, 0.6 * sd, "f-metal", 2)
+    pitch = 2 * math.pi / 25.4          # module 2: circular pitch in inches
+    pts, u = [], 0.6
+    while u < 5.4:
+        pts += [(XB(u), YB(0.5)), (XB(u + pitch * 0.2), YB(0.3)), (XB(u + pitch * 0.5), YB(0.3)), (XB(u + pitch * 0.7), YB(0.5))]
+        u += pitch
+    s.rect(XB(0.6), YB(0.55), 4.8 * sd, 0.05 * sd, "f-ink", 0)
+    s.poly(pts, "w w-ink")
+    # pinion and servo
+    r = TRIM["pitch_d"] / 2 / 25.4
+    pcx, pcy = XB(3.0), YB(0.4 - r)
+    s.rect(XB(2.65), YB(-0.155), 1.6 * sd, 0.78 * sd, "boxa", 2)
+    s.circle(pcx, pcy, r * sd, "f-metal")
+    for i in range(24):
+        a = math.radians(i * 15)
+        s.line(pcx + (r * sd - 3) * math.cos(a), pcy + (r * sd - 3) * math.sin(a),
+               pcx + (r * sd + 3) * math.cos(a), pcy + (r * sd + 3) * math.sin(a), "w w-ink")
+    s.circle(pcx, pcy, 6, "f-hub")
+    s.line(XB(-1.8), YB(1.4), XB(7.8), YB(1.4), "w w-ph")
+    s.arrow([(XB(1.5), YB(1.4) - 14), (XB(4.5), YB(1.4) - 14)], "sig", both=True)
+    s.text(XB(3.0), YB(1.4) - 22, "±1.5 in travel", "ts tb tc-sig", "middle")
+    # leaders above
+    s.leader(XB(0.9), YB(1.1), 640, 92, "saddle cradle under the module belly", cls="ts")
+    s.leader(XB(1.0), YB(0.36), 640, 114, "rack under the carriage", cls="ts")
+    s.leader(XB(-1.3), YB(0.12), 636, 136, "lift plate", cls="ts")
+    s.leader(XB(5.4), YB(0.65), 980, 92, "carriage", "end", cls="ts")
+    s.leader(XB(6.7), YB(0.38), 980, 114, "printed rails, greased", "end", cls="ts")
+    s.leader(XB(7.65), YB(0.75), 980, 136, "hard stops at ±1.55 in", "end", cls="ts")
+    # leaders below
+    s.leader(pcx - 0.707 * r * sd, pcy + 0.707 * r * sd, 636, 346, "pinion: 24 teeth, module 2, Ø 48 mm", cls="ts")
+    s.leader(XB(2.1), YB(-1.6), 636, 368, "sealed pocket (dust-tight)", cls="ts")
+    s.leader(XB(6.2), YB(-1.45), 985, 364, "L16 lifts the whole stack ≈ 1 in", "end", cls="ts")
+    s.leader(XB(4.2), YB(-0.75), 985, 386, "S7 servo (MG996R) behind it", "end", cls="ts")
+    # ---- C: chart
+    s.text(20, 432, "C  How far each option moves the loaded rover's CG", "th")
+    s.text(20, 452, "Dashed lines: how far a 10° slope moves it.", "ts")
+    cx0, k = 210, 6.0
+    rows = [("Old balance rack", "6 oz battery, 1.9 in", N["rack"]),
+            ("Added 1 kg weight", "slid 1.5 in", N["weight"]),
+            ("Trim slide", "the module, slid 1.5 in", N["slide"])]
+    gy0, gy1 = 470, 640
+    for v, cls, lab in ((N["slope"][0], "w w-dim", f"{N['slope'][0]:.0f}"), (N["slope"][1], "w w-sig", f"{N['slope'][1]:.0f}")):
+        x = cx0 + v * k
+        s.add(f'<line x1="{f(x)}" y1="{gy0}" x2="{f(x)}" y2="{gy1}" class="w {cls.split()[1]}" style="stroke-dasharray:4 4"/>')
+    s.text(cx0 + (N["slope"][0] + N["slope"][1]) / 2 * k, gy0 - 4, "10° slope", "ts tb", "middle")
+    for i, (a, b, (vl, vh)) in enumerate(rows):
+        y = 482 + i * 52
+        s.text(200, y + 12, a, "ts tb" if i == 2 else "ts", "end")
+        s.text(200, y + 28, b, "ts", "end")
+        s.rect(cx0, y, max(vl * k, 2), 14, "f-barq", 2)
+        s.text(cx0 + vl * k + 6, y + 11, f"{vl:.1f} mm", "ts")
+        s.rect(cx0, y + 17, max(vh * k, 2), 14, "f-bar", 2)
+        s.text(cx0 + vh * k + 6, y + 28, f"{vh:.1f} mm", "ts tb")
+    s.line(cx0, gy1, cx0 + 45 * k, gy1, "w w-ink")
+    for v in range(0, 41, 10):
+        s.line(cx0 + v * k, gy1, cx0 + v * k, gy1 + 5, "w w-ink")
+        s.text(cx0 + v * k, gy1 + 18, f"{v}", "ts", "middle")
+    s.text(cx0 + 45 * k + 6, gy1 + 4, "mm", "ts")
+    s.rect(20, 668, 14, 12, "f-barq", 2); s.text(40, 679, "light module aboard (1 lb 4 oz)", "ts")
+    s.rect(250, 668, 14, 12, "f-bar", 2); s.text(270, 679, "heavy module (7 lb 11 oz, Moon ratio)", "ts")
+    s.rect(20, 694, 460, 52, "boxt")
+    s.text(32, 716, "CG shift = mass moved × distance ÷ total mass", "tb")
+    s.text(32, 735, f"Heavy module: {TRIM['heavy']:.2f} kg × {N['s']:.0f} mm ÷ {N['mh']:.2f} kg = {N['slide'][1]:.1f} mm", "ts")
+    # ---- D: sizing and use
+    s.text(515, 432, "D  Sizing and when it moves (proposed values)", "th")
+    spec = [("Pinion", "24 teeth, module 2, Ø 48 mm: 0.42 mm per degree"),
+            ("Travel", "180° → 75 mm (±1.5 in); a 120° servo gives ±1.0 in"),
+            ("Servo", "MG996R on S7: 11 kg·cm at 6 V → 45 N at stall"),
+            ("Force needed", "up 10°, μ 0.3: light 4.0 N, heavy 17.4 N"),
+            ("Speed", "1° every 20 ms → 21 mm/s, 3.6 s end to end"),
+            ("6 V rail", "16.6 A + 2.5 A stall = 19.1 A, under 20 A")]
+    for i, (a, b) in enumerate(spec):
+        y = 458 + i * 20
+        s.text(515, y, a, "ts tb")
+        s.text(625, y, b, "ts")
+        s.line(515, y + 6, 980, y + 6, "w w-thin")
+    steps = [("Pick up", "centre under it, then lift"),
+             ("On the flat", "set by the kitchen-scale test"),
+             ("Before a slope", "stop, slide uphill, climb"),
+             ("Docking", "back to trim, then back in")]
+    for i, (a, b) in enumerate(steps):
+        bx, by = 515 + (i % 2) * 237, 590 + (i // 2) * 60
+        s.rect(bx, by, 228, 50, "box", 6)
+        s.circle(bx + 20, by + 25, 10, "f-sig")
+        s.text(bx + 20, by + 29.5, str(i + 1), "ts tw tb", "middle")
+        s.text(bx + 38, by + 21, a, "ts tb")
+        s.text(bx + 38, by + 38, b, "ts")
+    s.text(515, 728, "Kill switch off: the servo goes limp and the hard stops", "ts")
+    s.text(515, 744, "catch the saddle. Values here are proposed, not tested.", "ts")
+    return s
+
+
+# ---------------------------------------------------------------- S11 docking
 def s10():
     s = Svg(1000, 560, "s10", "Docking port section and interlock")
     s.text(20, 26, "Section through the port (module backing in from the left)", "th")
@@ -366,7 +526,7 @@ def s10():
     return s
 
 
-# ---------------------------------------------------------------- S11
+# ---------------------------------------------------------------- S12 software
 def s11():
     s = Svg(1000, 640, "s11", "Mission states and software")
     flow = [("Idle", "self-check passes"), ("M1 Leave pad", "avoid the lander"), ("M2 Find cargo", "markers, lidar"),
@@ -419,7 +579,7 @@ def s11():
     return s
 
 
-# ---------------------------------------------------------------- S12 tally
+# ---------------------------------------------------------------- S13 tally
 def s12():
     s = Svg(1000, 90, "s12", "Requirement coverage tally")
     parts = [(13, "f-ok", "13 covered by a design feature"), (8, "f-part", "8 partly done"),
